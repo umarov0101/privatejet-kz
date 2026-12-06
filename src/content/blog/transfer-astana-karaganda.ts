@@ -11,26 +11,26 @@ export const transferAstanaKaraganda: Post = {
   minutes: 5,
   related: ["transfer-astana-borovoe", "transfer-astana-kokshetau", "vstrecha-v-aeroportu-nqz"],
   service: "services",
-  directionSlug: "transfer-astana-karaganda",
+  orderSlugs: ["transfer-astana-karaganda", "transfer-astana-temirtau"],
   t: {
     ru: {
       title: "Дорога Астана — Караганда: сколько ехать, остановки и советы",
-      tldr: "Трансфер Астана — Караганда на Hyundai Staria LUXE с водителем: ~220 км, около 2,5–3 часов. Цена — от 200 ₸/км, итог туда-обратно фиксируем в WhatsApp заранее. В поездку входят остановки по запросу, помощь с багажом и вода в салоне.",
+      tldr: "Трансфер Астана — Караганда на Hyundai Staria LUXE с водителем: ~220 км, около 2,5–3 часов. Цена — от 500 ₸/км, итог туда-обратно фиксируем в WhatsApp заранее. В поездку входят остановки по запросу, помощь с багажом и вода в салоне.",
       description:
         "Дорога Астана — Караганда: ~220 км, 2,5–3 часа в пути, где остановиться и как съездить туда-обратно за день с водителем на Hyundai Staria LUXE.",
       body: [
         {
           type: "p",
-          text: "Дорога из Астаны в Караганду — около 220 км и 2,5–3 часов по трассе. Поездка на Hyundai Staria LUXE с водителем стоит от 200 ₸/км; точную сумму туда-обратно фиксируем при бронировании в WhatsApp, без доплат в пути.",
+          text: "Дорога из Астаны в Караганду — около 220 км и 2,5–3 часов по трассе. Поездка на Hyundai Staria LUXE с водителем стоит от 500 ₸/км; точную сумму туда-обратно фиксируем при бронировании в WhatsApp, без доплат в пути.",
         },
         { type: "h2", text: "Расстояние и время" },
         {
           type: "table",
           head: ["Направление", "Расстояние", "Время в пути", "Цена"],
           rows: [
-            ["Караганда", "~220 км", "2,5–3 ч", "от 200 ₸/км"],
-            ["Боровое (Бурабай)", "~240 км", "~3 ч", "от 200 ₸/км"],
-            ["Кокшетау", "~270 км", "3–3,5 ч", "от 200 ₸/км"],
+            ["Караганда", "~220 км", "2,5–3 ч", "от 500 ₸/км"],
+            ["Боровое (Бурабай)", "~240 км", "~3 ч", "от 500 ₸/км"],
+            ["Кокшетау", "~270 км", "3–3,5 ч", "от 500 ₸/км"],
           ],
         },
         {
@@ -66,7 +66,7 @@ export const transferAstanaKaraganda: Post = {
       faq: [
         {
           q: "Сколько стоит трансфер Астана — Караганда?",
-          a: "От 200 ₸ за километр. При ~220 км в одну сторону итоговую сумму туда-обратно фиксируем при бронировании в WhatsApp.",
+          a: "От 500 ₸ за километр. При ~220 км в одну сторону итоговую сумму туда-обратно фиксируем при бронировании в WhatsApp.",
         },
         {
           q: "Сколько ехать до Караганды?",
@@ -80,22 +80,22 @@ export const transferAstanaKaraganda: Post = {
     },
     kz: {
       title: "Астана — Қарағанды трансфері: бағасы мен жол уақыты",
-      tldr: "Астана — Қарағанды трансфері Hyundai Staria LUXE-те жүргізушімен: ~220 км, шамамен 2,5–3 сағат. Баға — 200 ₸/км бастап, барып-қайту қорытындысын WhatsApp-та алдын ала бекітеміз. Сапарға сұраныс бойынша аялдамалар, багажға көмек және су кіреді.",
+      tldr: "Астана — Қарағанды трансфері Hyundai Staria LUXE-те жүргізушімен: ~220 км, шамамен 2,5–3 сағат. Баға — 500 ₸/км бастап, барып-қайту қорытындысын WhatsApp-та алдын ала бекітеміз. Сапарға сұраныс бойынша аялдамалар, багажға көмек және су кіреді.",
       description:
-        "Астана — Қарағанды трансфері Hyundai Staria LUXE-те: ~220 км, 2,5–3 сағат, 200 ₸/км бастап. Сапарға не кіреді және барып-қайтуды қалай брондау керек.",
+        "Астана — Қарағанды трансфері Hyundai Staria LUXE-те: ~220 км, 2,5–3 сағат, 500 ₸/км бастап. Сапарға не кіреді және барып-қайтуды қалай брондау керек.",
       body: [
         {
           type: "p",
-          text: "Астанадан Қарағандыға дейінгі жол — шамамен 220 км және трасса бойынша 2,5–3 сағат. Жүргізушімен Hyundai Staria LUXE сапары 200 ₸/км бастап; нақты барып-қайту соманы WhatsApp-та брондау кезінде бекітеміз, жолда қосымша ақысыз.",
+          text: "Астанадан Қарағандыға дейінгі жол — шамамен 220 км және трасса бойынша 2,5–3 сағат. Жүргізушімен Hyundai Staria LUXE сапары 500 ₸/км бастап; нақты барып-қайту соманы WhatsApp-та брондау кезінде бекітеміз, жолда қосымша ақысыз.",
         },
         { type: "h2", text: "Қашықтық пен уақыт" },
         {
           type: "table",
           head: ["Бағыт", "Қашықтық", "Жол уақыты", "Баға"],
           rows: [
-            ["Қарағанды", "~220 км", "2,5–3 сағ", "200 ₸/км бастап"],
-            ["Бурабай (Боровое)", "~240 км", "~3 сағ", "200 ₸/км бастап"],
-            ["Көкшетау", "~270 км", "3–3,5 сағ", "200 ₸/км бастап"],
+            ["Қарағанды", "~220 км", "2,5–3 сағ", "500 ₸/км бастап"],
+            ["Бурабай (Боровое)", "~240 км", "~3 сағ", "500 ₸/км бастап"],
+            ["Көкшетау", "~270 км", "3–3,5 сағ", "500 ₸/км бастап"],
           ],
         },
         {
@@ -131,7 +131,7 @@ export const transferAstanaKaraganda: Post = {
       faq: [
         {
           q: "Астана — Қарағанды трансфері қанша тұрады?",
-          a: "Шақырымына 200 ₸ бастап. Бір жаққа ~220 км болғанда барып-қайту сомасын WhatsApp-та брондау кезінде бекітеміз.",
+          a: "Шақырымына 500 ₸ бастап. Бір жаққа ~220 км болғанда барып-қайту сомасын WhatsApp-та брондау кезінде бекітеміз.",
         },
         {
           q: "Қарағандыға дейін қанша уақыт?",
@@ -145,22 +145,22 @@ export const transferAstanaKaraganda: Post = {
     },
     en: {
       title: "Astana to Karaganda Transfer: Price and Travel Time",
-      tldr: "Astana–Karaganda transfer in the Hyundai Staria LUXE with a driver: ~220 km, about 2.5–3 hours. From 200 ₸/km; we fix the round-trip total on WhatsApp in advance. The trip includes stops on request, luggage help and water on board.",
+      tldr: "Astana–Karaganda transfer in the Hyundai Staria LUXE with a driver: ~220 km, about 2.5–3 hours. From 500 ₸/km; we fix the round-trip total on WhatsApp in advance. The trip includes stops on request, luggage help and water on board.",
       description:
-        "Astana to Karaganda transfer in the Hyundai Staria LUXE with a driver: ~220 km, 2.5–3 hours, from 200 ₸/km. What's included and how to book a round trip.",
+        "Astana to Karaganda transfer in the Hyundai Staria LUXE with a driver: ~220 km, 2.5–3 hours, from 500 ₸/km. What's included and how to book a round trip.",
       body: [
         {
           type: "p",
-          text: "The drive from Astana to Karaganda is about 220 km and 2.5–3 hours by highway. A chauffeured Hyundai Staria LUXE trip costs from 200 ₸/km; we fix the round-trip total at booking on WhatsApp, with no surcharges on the way.",
+          text: "The drive from Astana to Karaganda is about 220 km and 2.5–3 hours by highway. A chauffeured Hyundai Staria LUXE trip costs from 500 ₸/km; we fix the round-trip total at booking on WhatsApp, with no surcharges on the way.",
         },
         { type: "h2", text: "Distance and time" },
         {
           type: "table",
           head: ["Destination", "Distance", "Travel time", "Price"],
           rows: [
-            ["Karaganda", "~220 km", "2.5–3 h", "from 200 ₸/km"],
-            ["Borovoe (Burabay)", "~240 km", "~3 h", "from 200 ₸/km"],
-            ["Kokshetau", "~270 km", "3–3.5 h", "from 200 ₸/km"],
+            ["Karaganda", "~220 km", "2.5–3 h", "from 500 ₸/km"],
+            ["Borovoe (Burabay)", "~240 km", "~3 h", "from 500 ₸/km"],
+            ["Kokshetau", "~270 km", "3–3.5 h", "from 500 ₸/km"],
           ],
         },
         {
@@ -196,7 +196,7 @@ export const transferAstanaKaraganda: Post = {
       faq: [
         {
           q: "How much is an Astana–Karaganda transfer?",
-          a: "From 200 ₸ per kilometre. With ~220 km one way, we fix the round-trip total at booking on WhatsApp.",
+          a: "From 500 ₸ per kilometre. With ~220 km one way, we fix the round-trip total at booking on WhatsApp.",
         },
         {
           q: "How long is the drive to Karaganda?",

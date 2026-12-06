@@ -3,12 +3,15 @@ import { withLocale } from "../i18n/path";
 import { LOCALES, type Locale } from "../i18n/dictionaries";
 import { allPosts } from "./blog";
 import { allDirections } from "../content/directions";
+import { directionLocales } from "../content/directions-i18n";
 
 // hreflang-коды (казахский = kk)
 const HREFLANG: Record<Locale, string> = { ru: "ru", kz: "kk", en: "en" };
 
 // Дата последнего обновления статических страниц.
 const SITE_UPDATED = "2026-06-16";
+// Дата обновления посадочных направлений и коммерческих страниц.
+const LANDINGS_UPDATED = "2026-12-06";
 
 type PageDef = {
   path: string; // базовый путь без языкового префикса
@@ -27,8 +30,8 @@ const STATIC_PAGES: PageDef[] = [
   { path: "/contact", changefreq: "yearly", priority: 0.7, lastmod: SITE_UPDATED },
 ];
 
-function altLinks(basePath: string): string {
-  const alts = LOCALES.map(
+function altLinks(basePath: string, locales: readonly Locale[] = LOCALES): string {
+  const alts = locales.map(
     (l) =>
       `    <xhtml:link rel="alternate" hreflang="${HREFLANG[l]}" href="${SITE_URL}${withLocale(l, basePath)}"/>`,
   );
@@ -44,6 +47,7 @@ function urlEntry(
   lastmod: string,
   changefreq: string,
   priority: number,
+  locales: readonly Locale[] = LOCALES,
 ): string {
   const loc = `${SITE_URL}${withLocale(locale, basePath)}`;
   const prio = (locale === "ru" ? priority : Math.max(0.1, priority - 0.1)).toFixed(1);
@@ -53,7 +57,7 @@ function urlEntry(
     `    <lastmod>${lastmod}</lastmod>`,
     `    <changefreq>${changefreq}</changefreq>`,
     `    <priority>${prio}</priority>`,
-    altLinks(basePath),
+    altLinks(basePath, locales),
     "  </url>",
   ].join("\n");
 }
@@ -86,10 +90,18 @@ export function buildSitemap(): string {
     }
   }
 
-  // Межгородские посадочные (RU, без локалей)
-  entries.push(urlSimple("/directions", SITE_UPDATED, "weekly", "0.8"));
+  // Хаб направлений: ru + kz
+  const hubLocales: Locale[] = ["ru", "kz"];
+  for (const locale of hubLocales) {
+    entries.push(urlEntry("/directions", locale, LANDINGS_UPDATED, "weekly", 0.8, hubLocales));
+  }
+
+  // Межгородские посадочные: ru + kz (Боровое ещё en), с hreflang-альтернативами
   for (const d of allDirections()) {
-    entries.push(urlSimple(`/${d.slug}`, SITE_UPDATED, "monthly", "0.8"));
+    const locales = directionLocales(d);
+    for (const locale of locales) {
+      entries.push(urlEntry(`/${d.slug}`, locale, LANDINGS_UPDATED, "monthly", 0.8, locales));
+    }
   }
 
   return `<?xml version="1.0" encoding="UTF-8"?>

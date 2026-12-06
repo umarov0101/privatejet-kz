@@ -9,6 +9,9 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as TransferAstanaTemirtauRouteImport } from './routes/transfer-astana-temirtau'
+import { Route as TransferAstanaStepnogorskRouteImport } from './routes/transfer-astana-stepnogorsk'
+import { Route as TransferAstanaShchuchinskRouteImport } from './routes/transfer-astana-shchuchinsk'
 import { Route as TransferAstanaPetropavlovskRouteImport } from './routes/transfer-astana-petropavlovsk'
 import { Route as TransferAstanaPavlodarRouteImport } from './routes/transfer-astana-pavlodar'
 import { Route as TransferAstanaOmskRouteImport } from './routes/transfer-astana-omsk'
@@ -16,6 +19,7 @@ import { Route as TransferAstanaMagnitogorskRouteImport } from './routes/transfe
 import { Route as TransferAstanaKostanayRouteImport } from './routes/transfer-astana-kostanay'
 import { Route as TransferAstanaKokshetauRouteImport } from './routes/transfer-astana-kokshetau'
 import { Route as TransferAstanaKaragandaRouteImport } from './routes/transfer-astana-karaganda'
+import { Route as TransferAstanaEkibastuzRouteImport } from './routes/transfer-astana-ekibastuz'
 import { Route as TransferAstanaChelyabinskRouteImport } from './routes/transfer-astana-chelyabinsk'
 import { Route as TransferAstanaBorovoeRouteImport } from './routes/transfer-astana-borovoe'
 import { Route as TransferAstanaBarnaulRouteImport } from './routes/transfer-astana-barnaul'
@@ -28,10 +32,26 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as KzIndexRouteImport } from './routes/kz/index'
 import { Route as EnIndexRouteImport } from './routes/en/index'
 import { Route as BlogIndexRouteImport } from './routes/blog/index'
+import { Route as KzTransferAstanaTemirtauRouteImport } from './routes/kz/transfer-astana-temirtau'
+import { Route as KzTransferAstanaStepnogorskRouteImport } from './routes/kz/transfer-astana-stepnogorsk'
+import { Route as KzTransferAstanaShchuchinskRouteImport } from './routes/kz/transfer-astana-shchuchinsk'
+import { Route as KzTransferAstanaPetropavlovskRouteImport } from './routes/kz/transfer-astana-petropavlovsk'
+import { Route as KzTransferAstanaPavlodarRouteImport } from './routes/kz/transfer-astana-pavlodar'
+import { Route as KzTransferAstanaOmskRouteImport } from './routes/kz/transfer-astana-omsk'
+import { Route as KzTransferAstanaMagnitogorskRouteImport } from './routes/kz/transfer-astana-magnitogorsk'
+import { Route as KzTransferAstanaKostanayRouteImport } from './routes/kz/transfer-astana-kostanay'
+import { Route as KzTransferAstanaKokshetauRouteImport } from './routes/kz/transfer-astana-kokshetau'
+import { Route as KzTransferAstanaKaragandaRouteImport } from './routes/kz/transfer-astana-karaganda'
+import { Route as KzTransferAstanaEkibastuzRouteImport } from './routes/kz/transfer-astana-ekibastuz'
+import { Route as KzTransferAstanaChelyabinskRouteImport } from './routes/kz/transfer-astana-chelyabinsk'
+import { Route as KzTransferAstanaBorovoeRouteImport } from './routes/kz/transfer-astana-borovoe'
+import { Route as KzTransferAstanaBarnaulRouteImport } from './routes/kz/transfer-astana-barnaul'
 import { Route as KzServicesRouteImport } from './routes/kz/services'
 import { Route as KzFleetRouteImport } from './routes/kz/fleet'
+import { Route as KzDirectionsRouteImport } from './routes/kz/directions'
 import { Route as KzContactRouteImport } from './routes/kz/contact'
 import { Route as KzAirportRouteImport } from './routes/kz/airport'
+import { Route as EnTransferAstanaBorovoeRouteImport } from './routes/en/transfer-astana-borovoe'
 import { Route as EnServicesRouteImport } from './routes/en/services'
 import { Route as EnFleetRouteImport } from './routes/en/fleet'
 import { Route as EnContactRouteImport } from './routes/en/contact'
@@ -42,6 +62,23 @@ import { Route as EnBlogIndexRouteImport } from './routes/en/blog/index'
 import { Route as KzBlogSlugRouteImport } from './routes/kz/blog/$slug'
 import { Route as EnBlogSlugRouteImport } from './routes/en/blog/$slug'
 
+const TransferAstanaTemirtauRoute = TransferAstanaTemirtauRouteImport.update({
+  id: '/transfer-astana-temirtau',
+  path: '/transfer-astana-temirtau',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TransferAstanaStepnogorskRoute =
+  TransferAstanaStepnogorskRouteImport.update({
+    id: '/transfer-astana-stepnogorsk',
+    path: '/transfer-astana-stepnogorsk',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TransferAstanaShchuchinskRoute =
+  TransferAstanaShchuchinskRouteImport.update({
+    id: '/transfer-astana-shchuchinsk',
+    path: '/transfer-astana-shchuchinsk',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const TransferAstanaPetropavlovskRoute =
   TransferAstanaPetropavlovskRouteImport.update({
     id: '/transfer-astana-petropavlovsk',
@@ -77,6 +114,11 @@ const TransferAstanaKokshetauRoute = TransferAstanaKokshetauRouteImport.update({
 const TransferAstanaKaragandaRoute = TransferAstanaKaragandaRouteImport.update({
   id: '/transfer-astana-karaganda',
   path: '/transfer-astana-karaganda',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TransferAstanaEkibastuzRoute = TransferAstanaEkibastuzRouteImport.update({
+  id: '/transfer-astana-ekibastuz',
+  path: '/transfer-astana-ekibastuz',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TransferAstanaChelyabinskRoute =
@@ -140,6 +182,87 @@ const BlogIndexRoute = BlogIndexRouteImport.update({
   path: '/blog/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const KzTransferAstanaTemirtauRoute =
+  KzTransferAstanaTemirtauRouteImport.update({
+    id: '/kz/transfer-astana-temirtau',
+    path: '/kz/transfer-astana-temirtau',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KzTransferAstanaStepnogorskRoute =
+  KzTransferAstanaStepnogorskRouteImport.update({
+    id: '/kz/transfer-astana-stepnogorsk',
+    path: '/kz/transfer-astana-stepnogorsk',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KzTransferAstanaShchuchinskRoute =
+  KzTransferAstanaShchuchinskRouteImport.update({
+    id: '/kz/transfer-astana-shchuchinsk',
+    path: '/kz/transfer-astana-shchuchinsk',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KzTransferAstanaPetropavlovskRoute =
+  KzTransferAstanaPetropavlovskRouteImport.update({
+    id: '/kz/transfer-astana-petropavlovsk',
+    path: '/kz/transfer-astana-petropavlovsk',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KzTransferAstanaPavlodarRoute =
+  KzTransferAstanaPavlodarRouteImport.update({
+    id: '/kz/transfer-astana-pavlodar',
+    path: '/kz/transfer-astana-pavlodar',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KzTransferAstanaOmskRoute = KzTransferAstanaOmskRouteImport.update({
+  id: '/kz/transfer-astana-omsk',
+  path: '/kz/transfer-astana-omsk',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KzTransferAstanaMagnitogorskRoute =
+  KzTransferAstanaMagnitogorskRouteImport.update({
+    id: '/kz/transfer-astana-magnitogorsk',
+    path: '/kz/transfer-astana-magnitogorsk',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KzTransferAstanaKostanayRoute =
+  KzTransferAstanaKostanayRouteImport.update({
+    id: '/kz/transfer-astana-kostanay',
+    path: '/kz/transfer-astana-kostanay',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KzTransferAstanaKokshetauRoute =
+  KzTransferAstanaKokshetauRouteImport.update({
+    id: '/kz/transfer-astana-kokshetau',
+    path: '/kz/transfer-astana-kokshetau',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KzTransferAstanaKaragandaRoute =
+  KzTransferAstanaKaragandaRouteImport.update({
+    id: '/kz/transfer-astana-karaganda',
+    path: '/kz/transfer-astana-karaganda',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KzTransferAstanaEkibastuzRoute =
+  KzTransferAstanaEkibastuzRouteImport.update({
+    id: '/kz/transfer-astana-ekibastuz',
+    path: '/kz/transfer-astana-ekibastuz',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KzTransferAstanaChelyabinskRoute =
+  KzTransferAstanaChelyabinskRouteImport.update({
+    id: '/kz/transfer-astana-chelyabinsk',
+    path: '/kz/transfer-astana-chelyabinsk',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const KzTransferAstanaBorovoeRoute = KzTransferAstanaBorovoeRouteImport.update({
+  id: '/kz/transfer-astana-borovoe',
+  path: '/kz/transfer-astana-borovoe',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KzTransferAstanaBarnaulRoute = KzTransferAstanaBarnaulRouteImport.update({
+  id: '/kz/transfer-astana-barnaul',
+  path: '/kz/transfer-astana-barnaul',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const KzServicesRoute = KzServicesRouteImport.update({
   id: '/kz/services',
   path: '/kz/services',
@@ -150,6 +273,11 @@ const KzFleetRoute = KzFleetRouteImport.update({
   path: '/kz/fleet',
   getParentRoute: () => rootRouteImport,
 } as any)
+const KzDirectionsRoute = KzDirectionsRouteImport.update({
+  id: '/kz/directions',
+  path: '/kz/directions',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const KzContactRoute = KzContactRouteImport.update({
   id: '/kz/contact',
   path: '/kz/contact',
@@ -158,6 +286,11 @@ const KzContactRoute = KzContactRouteImport.update({
 const KzAirportRoute = KzAirportRouteImport.update({
   id: '/kz/airport',
   path: '/kz/airport',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnTransferAstanaBorovoeRoute = EnTransferAstanaBorovoeRouteImport.update({
+  id: '/en/transfer-astana-borovoe',
+  path: '/en/transfer-astana-borovoe',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EnServicesRoute = EnServicesRouteImport.update({
@@ -216,6 +349,7 @@ export interface FileRoutesByFullPath {
   '/transfer-astana-barnaul': typeof TransferAstanaBarnaulRoute
   '/transfer-astana-borovoe': typeof TransferAstanaBorovoeRoute
   '/transfer-astana-chelyabinsk': typeof TransferAstanaChelyabinskRoute
+  '/transfer-astana-ekibastuz': typeof TransferAstanaEkibastuzRoute
   '/transfer-astana-karaganda': typeof TransferAstanaKaragandaRoute
   '/transfer-astana-kokshetau': typeof TransferAstanaKokshetauRoute
   '/transfer-astana-kostanay': typeof TransferAstanaKostanayRoute
@@ -223,15 +357,34 @@ export interface FileRoutesByFullPath {
   '/transfer-astana-omsk': typeof TransferAstanaOmskRoute
   '/transfer-astana-pavlodar': typeof TransferAstanaPavlodarRoute
   '/transfer-astana-petropavlovsk': typeof TransferAstanaPetropavlovskRoute
+  '/transfer-astana-shchuchinsk': typeof TransferAstanaShchuchinskRoute
+  '/transfer-astana-stepnogorsk': typeof TransferAstanaStepnogorskRoute
+  '/transfer-astana-temirtau': typeof TransferAstanaTemirtauRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/en/airport': typeof EnAirportRoute
   '/en/contact': typeof EnContactRoute
   '/en/fleet': typeof EnFleetRoute
   '/en/services': typeof EnServicesRoute
+  '/en/transfer-astana-borovoe': typeof EnTransferAstanaBorovoeRoute
   '/kz/airport': typeof KzAirportRoute
   '/kz/contact': typeof KzContactRoute
+  '/kz/directions': typeof KzDirectionsRoute
   '/kz/fleet': typeof KzFleetRoute
   '/kz/services': typeof KzServicesRoute
+  '/kz/transfer-astana-barnaul': typeof KzTransferAstanaBarnaulRoute
+  '/kz/transfer-astana-borovoe': typeof KzTransferAstanaBorovoeRoute
+  '/kz/transfer-astana-chelyabinsk': typeof KzTransferAstanaChelyabinskRoute
+  '/kz/transfer-astana-ekibastuz': typeof KzTransferAstanaEkibastuzRoute
+  '/kz/transfer-astana-karaganda': typeof KzTransferAstanaKaragandaRoute
+  '/kz/transfer-astana-kokshetau': typeof KzTransferAstanaKokshetauRoute
+  '/kz/transfer-astana-kostanay': typeof KzTransferAstanaKostanayRoute
+  '/kz/transfer-astana-magnitogorsk': typeof KzTransferAstanaMagnitogorskRoute
+  '/kz/transfer-astana-omsk': typeof KzTransferAstanaOmskRoute
+  '/kz/transfer-astana-pavlodar': typeof KzTransferAstanaPavlodarRoute
+  '/kz/transfer-astana-petropavlovsk': typeof KzTransferAstanaPetropavlovskRoute
+  '/kz/transfer-astana-shchuchinsk': typeof KzTransferAstanaShchuchinskRoute
+  '/kz/transfer-astana-stepnogorsk': typeof KzTransferAstanaStepnogorskRoute
+  '/kz/transfer-astana-temirtau': typeof KzTransferAstanaTemirtauRoute
   '/blog/': typeof BlogIndexRoute
   '/en/': typeof EnIndexRoute
   '/kz/': typeof KzIndexRoute
@@ -250,6 +403,7 @@ export interface FileRoutesByTo {
   '/transfer-astana-barnaul': typeof TransferAstanaBarnaulRoute
   '/transfer-astana-borovoe': typeof TransferAstanaBorovoeRoute
   '/transfer-astana-chelyabinsk': typeof TransferAstanaChelyabinskRoute
+  '/transfer-astana-ekibastuz': typeof TransferAstanaEkibastuzRoute
   '/transfer-astana-karaganda': typeof TransferAstanaKaragandaRoute
   '/transfer-astana-kokshetau': typeof TransferAstanaKokshetauRoute
   '/transfer-astana-kostanay': typeof TransferAstanaKostanayRoute
@@ -257,15 +411,34 @@ export interface FileRoutesByTo {
   '/transfer-astana-omsk': typeof TransferAstanaOmskRoute
   '/transfer-astana-pavlodar': typeof TransferAstanaPavlodarRoute
   '/transfer-astana-petropavlovsk': typeof TransferAstanaPetropavlovskRoute
+  '/transfer-astana-shchuchinsk': typeof TransferAstanaShchuchinskRoute
+  '/transfer-astana-stepnogorsk': typeof TransferAstanaStepnogorskRoute
+  '/transfer-astana-temirtau': typeof TransferAstanaTemirtauRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/en/airport': typeof EnAirportRoute
   '/en/contact': typeof EnContactRoute
   '/en/fleet': typeof EnFleetRoute
   '/en/services': typeof EnServicesRoute
+  '/en/transfer-astana-borovoe': typeof EnTransferAstanaBorovoeRoute
   '/kz/airport': typeof KzAirportRoute
   '/kz/contact': typeof KzContactRoute
+  '/kz/directions': typeof KzDirectionsRoute
   '/kz/fleet': typeof KzFleetRoute
   '/kz/services': typeof KzServicesRoute
+  '/kz/transfer-astana-barnaul': typeof KzTransferAstanaBarnaulRoute
+  '/kz/transfer-astana-borovoe': typeof KzTransferAstanaBorovoeRoute
+  '/kz/transfer-astana-chelyabinsk': typeof KzTransferAstanaChelyabinskRoute
+  '/kz/transfer-astana-ekibastuz': typeof KzTransferAstanaEkibastuzRoute
+  '/kz/transfer-astana-karaganda': typeof KzTransferAstanaKaragandaRoute
+  '/kz/transfer-astana-kokshetau': typeof KzTransferAstanaKokshetauRoute
+  '/kz/transfer-astana-kostanay': typeof KzTransferAstanaKostanayRoute
+  '/kz/transfer-astana-magnitogorsk': typeof KzTransferAstanaMagnitogorskRoute
+  '/kz/transfer-astana-omsk': typeof KzTransferAstanaOmskRoute
+  '/kz/transfer-astana-pavlodar': typeof KzTransferAstanaPavlodarRoute
+  '/kz/transfer-astana-petropavlovsk': typeof KzTransferAstanaPetropavlovskRoute
+  '/kz/transfer-astana-shchuchinsk': typeof KzTransferAstanaShchuchinskRoute
+  '/kz/transfer-astana-stepnogorsk': typeof KzTransferAstanaStepnogorskRoute
+  '/kz/transfer-astana-temirtau': typeof KzTransferAstanaTemirtauRoute
   '/blog': typeof BlogIndexRoute
   '/en': typeof EnIndexRoute
   '/kz': typeof KzIndexRoute
@@ -285,6 +458,7 @@ export interface FileRoutesById {
   '/transfer-astana-barnaul': typeof TransferAstanaBarnaulRoute
   '/transfer-astana-borovoe': typeof TransferAstanaBorovoeRoute
   '/transfer-astana-chelyabinsk': typeof TransferAstanaChelyabinskRoute
+  '/transfer-astana-ekibastuz': typeof TransferAstanaEkibastuzRoute
   '/transfer-astana-karaganda': typeof TransferAstanaKaragandaRoute
   '/transfer-astana-kokshetau': typeof TransferAstanaKokshetauRoute
   '/transfer-astana-kostanay': typeof TransferAstanaKostanayRoute
@@ -292,15 +466,34 @@ export interface FileRoutesById {
   '/transfer-astana-omsk': typeof TransferAstanaOmskRoute
   '/transfer-astana-pavlodar': typeof TransferAstanaPavlodarRoute
   '/transfer-astana-petropavlovsk': typeof TransferAstanaPetropavlovskRoute
+  '/transfer-astana-shchuchinsk': typeof TransferAstanaShchuchinskRoute
+  '/transfer-astana-stepnogorsk': typeof TransferAstanaStepnogorskRoute
+  '/transfer-astana-temirtau': typeof TransferAstanaTemirtauRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/en/airport': typeof EnAirportRoute
   '/en/contact': typeof EnContactRoute
   '/en/fleet': typeof EnFleetRoute
   '/en/services': typeof EnServicesRoute
+  '/en/transfer-astana-borovoe': typeof EnTransferAstanaBorovoeRoute
   '/kz/airport': typeof KzAirportRoute
   '/kz/contact': typeof KzContactRoute
+  '/kz/directions': typeof KzDirectionsRoute
   '/kz/fleet': typeof KzFleetRoute
   '/kz/services': typeof KzServicesRoute
+  '/kz/transfer-astana-barnaul': typeof KzTransferAstanaBarnaulRoute
+  '/kz/transfer-astana-borovoe': typeof KzTransferAstanaBorovoeRoute
+  '/kz/transfer-astana-chelyabinsk': typeof KzTransferAstanaChelyabinskRoute
+  '/kz/transfer-astana-ekibastuz': typeof KzTransferAstanaEkibastuzRoute
+  '/kz/transfer-astana-karaganda': typeof KzTransferAstanaKaragandaRoute
+  '/kz/transfer-astana-kokshetau': typeof KzTransferAstanaKokshetauRoute
+  '/kz/transfer-astana-kostanay': typeof KzTransferAstanaKostanayRoute
+  '/kz/transfer-astana-magnitogorsk': typeof KzTransferAstanaMagnitogorskRoute
+  '/kz/transfer-astana-omsk': typeof KzTransferAstanaOmskRoute
+  '/kz/transfer-astana-pavlodar': typeof KzTransferAstanaPavlodarRoute
+  '/kz/transfer-astana-petropavlovsk': typeof KzTransferAstanaPetropavlovskRoute
+  '/kz/transfer-astana-shchuchinsk': typeof KzTransferAstanaShchuchinskRoute
+  '/kz/transfer-astana-stepnogorsk': typeof KzTransferAstanaStepnogorskRoute
+  '/kz/transfer-astana-temirtau': typeof KzTransferAstanaTemirtauRoute
   '/blog/': typeof BlogIndexRoute
   '/en/': typeof EnIndexRoute
   '/kz/': typeof KzIndexRoute
@@ -321,6 +514,7 @@ export interface FileRouteTypes {
     | '/transfer-astana-barnaul'
     | '/transfer-astana-borovoe'
     | '/transfer-astana-chelyabinsk'
+    | '/transfer-astana-ekibastuz'
     | '/transfer-astana-karaganda'
     | '/transfer-astana-kokshetau'
     | '/transfer-astana-kostanay'
@@ -328,15 +522,34 @@ export interface FileRouteTypes {
     | '/transfer-astana-omsk'
     | '/transfer-astana-pavlodar'
     | '/transfer-astana-petropavlovsk'
+    | '/transfer-astana-shchuchinsk'
+    | '/transfer-astana-stepnogorsk'
+    | '/transfer-astana-temirtau'
     | '/blog/$slug'
     | '/en/airport'
     | '/en/contact'
     | '/en/fleet'
     | '/en/services'
+    | '/en/transfer-astana-borovoe'
     | '/kz/airport'
     | '/kz/contact'
+    | '/kz/directions'
     | '/kz/fleet'
     | '/kz/services'
+    | '/kz/transfer-astana-barnaul'
+    | '/kz/transfer-astana-borovoe'
+    | '/kz/transfer-astana-chelyabinsk'
+    | '/kz/transfer-astana-ekibastuz'
+    | '/kz/transfer-astana-karaganda'
+    | '/kz/transfer-astana-kokshetau'
+    | '/kz/transfer-astana-kostanay'
+    | '/kz/transfer-astana-magnitogorsk'
+    | '/kz/transfer-astana-omsk'
+    | '/kz/transfer-astana-pavlodar'
+    | '/kz/transfer-astana-petropavlovsk'
+    | '/kz/transfer-astana-shchuchinsk'
+    | '/kz/transfer-astana-stepnogorsk'
+    | '/kz/transfer-astana-temirtau'
     | '/blog/'
     | '/en/'
     | '/kz/'
@@ -355,6 +568,7 @@ export interface FileRouteTypes {
     | '/transfer-astana-barnaul'
     | '/transfer-astana-borovoe'
     | '/transfer-astana-chelyabinsk'
+    | '/transfer-astana-ekibastuz'
     | '/transfer-astana-karaganda'
     | '/transfer-astana-kokshetau'
     | '/transfer-astana-kostanay'
@@ -362,15 +576,34 @@ export interface FileRouteTypes {
     | '/transfer-astana-omsk'
     | '/transfer-astana-pavlodar'
     | '/transfer-astana-petropavlovsk'
+    | '/transfer-astana-shchuchinsk'
+    | '/transfer-astana-stepnogorsk'
+    | '/transfer-astana-temirtau'
     | '/blog/$slug'
     | '/en/airport'
     | '/en/contact'
     | '/en/fleet'
     | '/en/services'
+    | '/en/transfer-astana-borovoe'
     | '/kz/airport'
     | '/kz/contact'
+    | '/kz/directions'
     | '/kz/fleet'
     | '/kz/services'
+    | '/kz/transfer-astana-barnaul'
+    | '/kz/transfer-astana-borovoe'
+    | '/kz/transfer-astana-chelyabinsk'
+    | '/kz/transfer-astana-ekibastuz'
+    | '/kz/transfer-astana-karaganda'
+    | '/kz/transfer-astana-kokshetau'
+    | '/kz/transfer-astana-kostanay'
+    | '/kz/transfer-astana-magnitogorsk'
+    | '/kz/transfer-astana-omsk'
+    | '/kz/transfer-astana-pavlodar'
+    | '/kz/transfer-astana-petropavlovsk'
+    | '/kz/transfer-astana-shchuchinsk'
+    | '/kz/transfer-astana-stepnogorsk'
+    | '/kz/transfer-astana-temirtau'
     | '/blog'
     | '/en'
     | '/kz'
@@ -389,6 +622,7 @@ export interface FileRouteTypes {
     | '/transfer-astana-barnaul'
     | '/transfer-astana-borovoe'
     | '/transfer-astana-chelyabinsk'
+    | '/transfer-astana-ekibastuz'
     | '/transfer-astana-karaganda'
     | '/transfer-astana-kokshetau'
     | '/transfer-astana-kostanay'
@@ -396,15 +630,34 @@ export interface FileRouteTypes {
     | '/transfer-astana-omsk'
     | '/transfer-astana-pavlodar'
     | '/transfer-astana-petropavlovsk'
+    | '/transfer-astana-shchuchinsk'
+    | '/transfer-astana-stepnogorsk'
+    | '/transfer-astana-temirtau'
     | '/blog/$slug'
     | '/en/airport'
     | '/en/contact'
     | '/en/fleet'
     | '/en/services'
+    | '/en/transfer-astana-borovoe'
     | '/kz/airport'
     | '/kz/contact'
+    | '/kz/directions'
     | '/kz/fleet'
     | '/kz/services'
+    | '/kz/transfer-astana-barnaul'
+    | '/kz/transfer-astana-borovoe'
+    | '/kz/transfer-astana-chelyabinsk'
+    | '/kz/transfer-astana-ekibastuz'
+    | '/kz/transfer-astana-karaganda'
+    | '/kz/transfer-astana-kokshetau'
+    | '/kz/transfer-astana-kostanay'
+    | '/kz/transfer-astana-magnitogorsk'
+    | '/kz/transfer-astana-omsk'
+    | '/kz/transfer-astana-pavlodar'
+    | '/kz/transfer-astana-petropavlovsk'
+    | '/kz/transfer-astana-shchuchinsk'
+    | '/kz/transfer-astana-stepnogorsk'
+    | '/kz/transfer-astana-temirtau'
     | '/blog/'
     | '/en/'
     | '/kz/'
@@ -424,6 +677,7 @@ export interface RootRouteChildren {
   TransferAstanaBarnaulRoute: typeof TransferAstanaBarnaulRoute
   TransferAstanaBorovoeRoute: typeof TransferAstanaBorovoeRoute
   TransferAstanaChelyabinskRoute: typeof TransferAstanaChelyabinskRoute
+  TransferAstanaEkibastuzRoute: typeof TransferAstanaEkibastuzRoute
   TransferAstanaKaragandaRoute: typeof TransferAstanaKaragandaRoute
   TransferAstanaKokshetauRoute: typeof TransferAstanaKokshetauRoute
   TransferAstanaKostanayRoute: typeof TransferAstanaKostanayRoute
@@ -431,15 +685,34 @@ export interface RootRouteChildren {
   TransferAstanaOmskRoute: typeof TransferAstanaOmskRoute
   TransferAstanaPavlodarRoute: typeof TransferAstanaPavlodarRoute
   TransferAstanaPetropavlovskRoute: typeof TransferAstanaPetropavlovskRoute
+  TransferAstanaShchuchinskRoute: typeof TransferAstanaShchuchinskRoute
+  TransferAstanaStepnogorskRoute: typeof TransferAstanaStepnogorskRoute
+  TransferAstanaTemirtauRoute: typeof TransferAstanaTemirtauRoute
   BlogSlugRoute: typeof BlogSlugRoute
   EnAirportRoute: typeof EnAirportRoute
   EnContactRoute: typeof EnContactRoute
   EnFleetRoute: typeof EnFleetRoute
   EnServicesRoute: typeof EnServicesRoute
+  EnTransferAstanaBorovoeRoute: typeof EnTransferAstanaBorovoeRoute
   KzAirportRoute: typeof KzAirportRoute
   KzContactRoute: typeof KzContactRoute
+  KzDirectionsRoute: typeof KzDirectionsRoute
   KzFleetRoute: typeof KzFleetRoute
   KzServicesRoute: typeof KzServicesRoute
+  KzTransferAstanaBarnaulRoute: typeof KzTransferAstanaBarnaulRoute
+  KzTransferAstanaBorovoeRoute: typeof KzTransferAstanaBorovoeRoute
+  KzTransferAstanaChelyabinskRoute: typeof KzTransferAstanaChelyabinskRoute
+  KzTransferAstanaEkibastuzRoute: typeof KzTransferAstanaEkibastuzRoute
+  KzTransferAstanaKaragandaRoute: typeof KzTransferAstanaKaragandaRoute
+  KzTransferAstanaKokshetauRoute: typeof KzTransferAstanaKokshetauRoute
+  KzTransferAstanaKostanayRoute: typeof KzTransferAstanaKostanayRoute
+  KzTransferAstanaMagnitogorskRoute: typeof KzTransferAstanaMagnitogorskRoute
+  KzTransferAstanaOmskRoute: typeof KzTransferAstanaOmskRoute
+  KzTransferAstanaPavlodarRoute: typeof KzTransferAstanaPavlodarRoute
+  KzTransferAstanaPetropavlovskRoute: typeof KzTransferAstanaPetropavlovskRoute
+  KzTransferAstanaShchuchinskRoute: typeof KzTransferAstanaShchuchinskRoute
+  KzTransferAstanaStepnogorskRoute: typeof KzTransferAstanaStepnogorskRoute
+  KzTransferAstanaTemirtauRoute: typeof KzTransferAstanaTemirtauRoute
   BlogIndexRoute: typeof BlogIndexRoute
   EnIndexRoute: typeof EnIndexRoute
   KzIndexRoute: typeof KzIndexRoute
@@ -451,6 +724,27 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/transfer-astana-temirtau': {
+      id: '/transfer-astana-temirtau'
+      path: '/transfer-astana-temirtau'
+      fullPath: '/transfer-astana-temirtau'
+      preLoaderRoute: typeof TransferAstanaTemirtauRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/transfer-astana-stepnogorsk': {
+      id: '/transfer-astana-stepnogorsk'
+      path: '/transfer-astana-stepnogorsk'
+      fullPath: '/transfer-astana-stepnogorsk'
+      preLoaderRoute: typeof TransferAstanaStepnogorskRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/transfer-astana-shchuchinsk': {
+      id: '/transfer-astana-shchuchinsk'
+      path: '/transfer-astana-shchuchinsk'
+      fullPath: '/transfer-astana-shchuchinsk'
+      preLoaderRoute: typeof TransferAstanaShchuchinskRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/transfer-astana-petropavlovsk': {
       id: '/transfer-astana-petropavlovsk'
       path: '/transfer-astana-petropavlovsk'
@@ -498,6 +792,13 @@ declare module '@tanstack/react-router' {
       path: '/transfer-astana-karaganda'
       fullPath: '/transfer-astana-karaganda'
       preLoaderRoute: typeof TransferAstanaKaragandaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/transfer-astana-ekibastuz': {
+      id: '/transfer-astana-ekibastuz'
+      path: '/transfer-astana-ekibastuz'
+      fullPath: '/transfer-astana-ekibastuz'
+      preLoaderRoute: typeof TransferAstanaEkibastuzRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/transfer-astana-chelyabinsk': {
@@ -584,6 +885,104 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/kz/transfer-astana-temirtau': {
+      id: '/kz/transfer-astana-temirtau'
+      path: '/kz/transfer-astana-temirtau'
+      fullPath: '/kz/transfer-astana-temirtau'
+      preLoaderRoute: typeof KzTransferAstanaTemirtauRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-stepnogorsk': {
+      id: '/kz/transfer-astana-stepnogorsk'
+      path: '/kz/transfer-astana-stepnogorsk'
+      fullPath: '/kz/transfer-astana-stepnogorsk'
+      preLoaderRoute: typeof KzTransferAstanaStepnogorskRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-shchuchinsk': {
+      id: '/kz/transfer-astana-shchuchinsk'
+      path: '/kz/transfer-astana-shchuchinsk'
+      fullPath: '/kz/transfer-astana-shchuchinsk'
+      preLoaderRoute: typeof KzTransferAstanaShchuchinskRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-petropavlovsk': {
+      id: '/kz/transfer-astana-petropavlovsk'
+      path: '/kz/transfer-astana-petropavlovsk'
+      fullPath: '/kz/transfer-astana-petropavlovsk'
+      preLoaderRoute: typeof KzTransferAstanaPetropavlovskRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-pavlodar': {
+      id: '/kz/transfer-astana-pavlodar'
+      path: '/kz/transfer-astana-pavlodar'
+      fullPath: '/kz/transfer-astana-pavlodar'
+      preLoaderRoute: typeof KzTransferAstanaPavlodarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-omsk': {
+      id: '/kz/transfer-astana-omsk'
+      path: '/kz/transfer-astana-omsk'
+      fullPath: '/kz/transfer-astana-omsk'
+      preLoaderRoute: typeof KzTransferAstanaOmskRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-magnitogorsk': {
+      id: '/kz/transfer-astana-magnitogorsk'
+      path: '/kz/transfer-astana-magnitogorsk'
+      fullPath: '/kz/transfer-astana-magnitogorsk'
+      preLoaderRoute: typeof KzTransferAstanaMagnitogorskRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-kostanay': {
+      id: '/kz/transfer-astana-kostanay'
+      path: '/kz/transfer-astana-kostanay'
+      fullPath: '/kz/transfer-astana-kostanay'
+      preLoaderRoute: typeof KzTransferAstanaKostanayRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-kokshetau': {
+      id: '/kz/transfer-astana-kokshetau'
+      path: '/kz/transfer-astana-kokshetau'
+      fullPath: '/kz/transfer-astana-kokshetau'
+      preLoaderRoute: typeof KzTransferAstanaKokshetauRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-karaganda': {
+      id: '/kz/transfer-astana-karaganda'
+      path: '/kz/transfer-astana-karaganda'
+      fullPath: '/kz/transfer-astana-karaganda'
+      preLoaderRoute: typeof KzTransferAstanaKaragandaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-ekibastuz': {
+      id: '/kz/transfer-astana-ekibastuz'
+      path: '/kz/transfer-astana-ekibastuz'
+      fullPath: '/kz/transfer-astana-ekibastuz'
+      preLoaderRoute: typeof KzTransferAstanaEkibastuzRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-chelyabinsk': {
+      id: '/kz/transfer-astana-chelyabinsk'
+      path: '/kz/transfer-astana-chelyabinsk'
+      fullPath: '/kz/transfer-astana-chelyabinsk'
+      preLoaderRoute: typeof KzTransferAstanaChelyabinskRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-borovoe': {
+      id: '/kz/transfer-astana-borovoe'
+      path: '/kz/transfer-astana-borovoe'
+      fullPath: '/kz/transfer-astana-borovoe'
+      preLoaderRoute: typeof KzTransferAstanaBorovoeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/kz/transfer-astana-barnaul': {
+      id: '/kz/transfer-astana-barnaul'
+      path: '/kz/transfer-astana-barnaul'
+      fullPath: '/kz/transfer-astana-barnaul'
+      preLoaderRoute: typeof KzTransferAstanaBarnaulRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/kz/services': {
       id: '/kz/services'
       path: '/kz/services'
@@ -598,6 +997,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KzFleetRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/kz/directions': {
+      id: '/kz/directions'
+      path: '/kz/directions'
+      fullPath: '/kz/directions'
+      preLoaderRoute: typeof KzDirectionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/kz/contact': {
       id: '/kz/contact'
       path: '/kz/contact'
@@ -610,6 +1016,13 @@ declare module '@tanstack/react-router' {
       path: '/kz/airport'
       fullPath: '/kz/airport'
       preLoaderRoute: typeof KzAirportRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/transfer-astana-borovoe': {
+      id: '/en/transfer-astana-borovoe'
+      path: '/en/transfer-astana-borovoe'
+      fullPath: '/en/transfer-astana-borovoe'
+      preLoaderRoute: typeof EnTransferAstanaBorovoeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/en/services': {
@@ -688,6 +1101,7 @@ const rootRouteChildren: RootRouteChildren = {
   TransferAstanaBarnaulRoute: TransferAstanaBarnaulRoute,
   TransferAstanaBorovoeRoute: TransferAstanaBorovoeRoute,
   TransferAstanaChelyabinskRoute: TransferAstanaChelyabinskRoute,
+  TransferAstanaEkibastuzRoute: TransferAstanaEkibastuzRoute,
   TransferAstanaKaragandaRoute: TransferAstanaKaragandaRoute,
   TransferAstanaKokshetauRoute: TransferAstanaKokshetauRoute,
   TransferAstanaKostanayRoute: TransferAstanaKostanayRoute,
@@ -695,15 +1109,34 @@ const rootRouteChildren: RootRouteChildren = {
   TransferAstanaOmskRoute: TransferAstanaOmskRoute,
   TransferAstanaPavlodarRoute: TransferAstanaPavlodarRoute,
   TransferAstanaPetropavlovskRoute: TransferAstanaPetropavlovskRoute,
+  TransferAstanaShchuchinskRoute: TransferAstanaShchuchinskRoute,
+  TransferAstanaStepnogorskRoute: TransferAstanaStepnogorskRoute,
+  TransferAstanaTemirtauRoute: TransferAstanaTemirtauRoute,
   BlogSlugRoute: BlogSlugRoute,
   EnAirportRoute: EnAirportRoute,
   EnContactRoute: EnContactRoute,
   EnFleetRoute: EnFleetRoute,
   EnServicesRoute: EnServicesRoute,
+  EnTransferAstanaBorovoeRoute: EnTransferAstanaBorovoeRoute,
   KzAirportRoute: KzAirportRoute,
   KzContactRoute: KzContactRoute,
+  KzDirectionsRoute: KzDirectionsRoute,
   KzFleetRoute: KzFleetRoute,
   KzServicesRoute: KzServicesRoute,
+  KzTransferAstanaBarnaulRoute: KzTransferAstanaBarnaulRoute,
+  KzTransferAstanaBorovoeRoute: KzTransferAstanaBorovoeRoute,
+  KzTransferAstanaChelyabinskRoute: KzTransferAstanaChelyabinskRoute,
+  KzTransferAstanaEkibastuzRoute: KzTransferAstanaEkibastuzRoute,
+  KzTransferAstanaKaragandaRoute: KzTransferAstanaKaragandaRoute,
+  KzTransferAstanaKokshetauRoute: KzTransferAstanaKokshetauRoute,
+  KzTransferAstanaKostanayRoute: KzTransferAstanaKostanayRoute,
+  KzTransferAstanaMagnitogorskRoute: KzTransferAstanaMagnitogorskRoute,
+  KzTransferAstanaOmskRoute: KzTransferAstanaOmskRoute,
+  KzTransferAstanaPavlodarRoute: KzTransferAstanaPavlodarRoute,
+  KzTransferAstanaPetropavlovskRoute: KzTransferAstanaPetropavlovskRoute,
+  KzTransferAstanaShchuchinskRoute: KzTransferAstanaShchuchinskRoute,
+  KzTransferAstanaStepnogorskRoute: KzTransferAstanaStepnogorskRoute,
+  KzTransferAstanaTemirtauRoute: KzTransferAstanaTemirtauRoute,
   BlogIndexRoute: BlogIndexRoute,
   EnIndexRoute: EnIndexRoute,
   KzIndexRoute: KzIndexRoute,

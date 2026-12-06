@@ -30,6 +30,11 @@ type SeoArgs = {
   /** Базовый путь без языкового префикса, например "/" или "/services" */
   path: string;
   locale?: Locale;
+  /**
+   * Языки, на которых страница существует (для hreflang). По умолчанию — все.
+   * Для направлений: ["ru", "kz"] или ["ru", "kz", "en"].
+   */
+  locales?: readonly Locale[];
 };
 
 /**
@@ -46,6 +51,7 @@ export function seo({
   ogType,
   path,
   locale = "ru",
+  locales = LOCALES,
 }: SeoArgs) {
   const url = `${SITE_URL}${withLocale(locale, path)}`;
 
@@ -70,7 +76,7 @@ export function seo({
 
   const links = [
     { rel: "canonical", href: url },
-    ...LOCALES.map((l) => ({
+    ...locales.map((l) => ({
       rel: "alternate",
       hreflang: HREFLANG[l],
       href: `${SITE_URL}${withLocale(l, path)}`,

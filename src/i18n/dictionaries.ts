@@ -486,7 +486,7 @@ const ru: Dict = {
       },
       {
         name: "Междугородние поездки",
-        price: "от 200 ₸/км",
+        price: "от 500 ₸/км",
         desc: "VIP-трансфер из Астаны в любой город Казахстана. Популярные маршруты: Астана — Боровое (Бурабай, 240 км), Астана — Караганда (220 км), Астана — Кокшетау (270 км), Астана — Павлодар (440 км). Стоимость рассчитывается индивидуально по маршруту.",
         bullets: [
           "Расчёт по фактическому маршруту",
@@ -894,7 +894,7 @@ const kz: Dict = {
       },
       {
         name: "Қалааралық сапарлар",
-        price: "200 ₸/км бастап",
+        price: "500 ₸/км бастап",
         desc: "Астана — Бурабай, Қарағанды, Көкшетау, Павлодар т.б.",
         bullets: ["Маршрут бойынша есеп", "Тәжірибелі жүргізуші", "Көп тоқтаулар мүмкін"],
         waText: "Сәлем, Staria-да қалааралық керек.",
@@ -1291,7 +1291,7 @@ const en: Dict = {
       },
       {
         name: "Intercity rides",
-        price: "from 200 ₸/km",
+        price: "from 500 ₸/km",
         desc: "Astana to Borovoe/Burabay transfer, Astana to Karaganda private transfer, Kokshetau, Pavlodar and more.",
         bullets: ["Custom route quote", "Experienced driver", "Multi-stop available"],
         waText: "Hello, I need an intercity ride on the Staria.",

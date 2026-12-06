@@ -1,0 +1,106 @@
+import type { Locale } from "@/i18n/dictionaries";
+import imgHero from "@/assets/hero-staria-astana.webp";
+import imgHeadlights from "@/assets/staria-front-headlights.webp";
+import imgSideOpen from "@/assets/staria-side-open.webp";
+import imgFleet1 from "@/assets/fleet-real-1.webp";
+import imgFleet2 from "@/assets/fleet-real-2.webp";
+import imgFleet3 from "@/assets/fleet-real-3.webp";
+import imgFleet4 from "@/assets/fleet-real-4.webp";
+import imgFleet5 from "@/assets/fleet-real-5.webp";
+import imgAirportFleet from "@/assets/staria-airport-fleet.webp";
+import imgAirportMeet from "@/assets/staria-airport-meet.webp";
+import imgInteriorCaptain from "@/assets/staria-interior-captain.webp";
+import imgInteriorDetail from "@/assets/staria-interior-detail.webp";
+import imgInteriorReal from "@/assets/staria-interior-real.webp";
+import imgInteriorRear from "@/assets/staria-interior-rear.webp";
+
+/**
+ * Реестр смысловых фотографий: файл, размеры и описательный alt на трёх языках.
+ * Alt описывает то, что реально изображено на снимке. Декоративные фоны
+ * (ночной скайлайн и т. п.) сюда не входят — у них остаётся alt="".
+ */
+export type Photo = {
+  src: string;
+  width: number;
+  height: number;
+  alt: Record<Locale, string>;
+};
+
+function photo(src: string, width: number, height: number, alt: Record<Locale, string>): Photo {
+  return { src, width, height, alt };
+}
+
+export const PHOTOS = {
+  hero: photo(imgHero, 1536, 1024, {
+    ru: "Чёрный Hyundai Staria LUXE ночью в Астане на фоне Байтерека",
+    kz: "Түнгі Астанада Бәйтерек аясындағы қара Hyundai Staria LUXE",
+    en: "Black Hyundai Staria LUXE at night in Astana with Baiterek in the background",
+  }),
+  headlights: photo(imgHeadlights, 1536, 1024, {
+    ru: "Hyundai Staria LUXE спереди с включёнными фарами",
+    kz: "Шамдары жанып тұрған Hyundai Staria LUXE алдыңғы көрінісі",
+    en: "Front view of Hyundai Staria LUXE with headlights on",
+  }),
+  sideOpen: photo(imgSideOpen, 1536, 1024, {
+    ru: "Hyundai Staria LUXE с открытой сдвижной дверью у Байтерека ночью",
+    kz: "Түнде Бәйтерек жанында сырғымалы есігі ашық Hyundai Staria LUXE",
+    en: "Hyundai Staria LUXE with the sliding door open near Baiterek at night",
+  }),
+  fleetT1: photo(imgFleet1, 750, 1000, {
+    ru: "Hyundai Staria у терминала T1 аэропорта Астаны ночью",
+    kz: "Түнде Астана әуежайының T1 терминалы жанындағы Hyundai Staria",
+    en: "Hyundai Staria outside Terminal T1 of Astana airport at night",
+  }),
+  fleetRixos: photo(imgFleet2, 750, 1000, {
+    ru: "Два Hyundai Staria у входа в отель Rixos Borovoye",
+    kz: "Rixos Borovoye қонақүйінің кіреберісіндегі екі Hyundai Staria",
+    en: "Two Hyundai Staria vans at the entrance of Rixos Borovoye hotel",
+  }),
+  fleetNu: photo(imgFleet3, 563, 1000, {
+    ru: "Hyundai Staria у здания Назарбаев Университета в Астане",
+    kz: "Астанадағы Назарбаев Университеті ғимаратының жанындағы Hyundai Staria",
+    en: "Hyundai Staria outside Nazarbayev University in Astana",
+  }),
+  fleetSaltanat: photo(imgFleet4, 750, 1000, {
+    ru: "Два Hyundai Staria у дворца торжеств Saltanat Saray вечером",
+    kz: "Кешкі Saltanat Saray салтанат сарайы жанындағы екі Hyundai Staria",
+    en: "Two Hyundai Staria vans outside Saltanat Saray banquet hall in the evening",
+  }),
+  fleetBizAviation: photo(imgFleet5, 750, 1000, {
+    ru: "Два Hyundai Staria на парковке терминала бизнес-авиации в Астане",
+    kz: "Астанадағы бизнес-авиация терминалының тұрағындағы екі Hyundai Staria",
+    en: "Two Hyundai Staria vans parked at the business aviation terminal in Astana",
+  }),
+  airportFleet: photo(imgAirportFleet, 900, 866, {
+    ru: "Три чёрных Hyundai Staria LUXE у аэропорта Астаны",
+    kz: "Астана әуежайы жанындағы үш қара Hyundai Staria LUXE",
+    en: "Three black Hyundai Staria LUXE vans outside Astana airport",
+  }),
+  airportMeet: photo(imgAirportMeet, 1536, 1024, {
+    ru: "Водитель с табличкой «Welcome to Astana» в зале прилёта аэропорта NQZ",
+    kz: "NQZ әуежайының келу залында «Welcome to Astana» тақтайшасы бар жүргізуші",
+    en: "Driver holding a “Welcome to Astana” sign in the NQZ arrivals hall",
+  }),
+  interiorCaptain: photo(imgInteriorCaptain, 1400, 1050, {
+    ru: "Капитанские кожаные кресла с оттоманками в салоне Hyundai Staria LUXE",
+    kz: "Hyundai Staria LUXE салонындағы оттоманкасы бар былғары капитан креслолары",
+    en: "Leather captain's seats with ottomans inside the Hyundai Staria LUXE",
+  }),
+  interiorDetail: photo(imgInteriorDetail, 1400, 933, {
+    ru: "Второй ряд капитанских кресел в салоне Hyundai Staria LUXE",
+    kz: "Hyundai Staria LUXE салонындағы капитан креслоларының екінші қатары",
+    en: "Second-row captain's seats in the Hyundai Staria LUXE cabin",
+  }),
+  interiorReal: photo(imgInteriorReal, 1800, 2400, {
+    ru: "Салон Hyundai Staria LUXE: кожаные кресла второго ряда и подсветка пола",
+    kz: "Hyundai Staria LUXE салоны: екінші қатардағы былғары креслолар мен еден жарығы",
+    en: "Hyundai Staria LUXE cabin: second-row leather seats and floor lighting",
+  }),
+  interiorRear: photo(imgInteriorRear, 1400, 1050, {
+    ru: "Кожаные кресла и задний диван в салоне Hyundai Staria LUXE",
+    kz: "Hyundai Staria LUXE салонындағы былғары креслолар мен артқы диван",
+    en: "Leather seats and rear bench in the Hyundai Staria LUXE cabin",
+  }),
+} as const;
+
+export type PhotoKey = keyof typeof PHOTOS;

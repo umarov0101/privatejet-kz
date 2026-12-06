@@ -11,17 +11,17 @@ export const transferAstanaKokshetau: Post = {
   minutes: 5,
   related: ["transfer-astana-borovoe", "transfer-astana-karaganda", "tur-po-astane-s-voditelem"],
   service: "services",
-  directionSlug: "transfer-astana-kokshetau",
+  orderSlugs: ["transfer-astana-kokshetau", "transfer-astana-shchuchinsk"],
   t: {
     ru: {
       title: "Дорога Астана — Кокшетау и Щучинск: маршрут, время, остановки",
-      tldr: "Трансфер из Астаны: до Кокшетау ~270 км (3–3,5 ч), до Щучинска ~230 км (~3 ч). Поездка на Hyundai Staria LUXE — от 200 ₸/км, итог фиксируем в WhatsApp. Щучинск по пути в Боровое — маршрут удобно совместить с отдыхом в Бурабае.",
+      tldr: "Трансфер из Астаны: до Кокшетау ~270 км (3–3,5 ч), до Щучинска ~230 км (~3 ч). Поездка на Hyundai Staria LUXE — от 500 ₸/км, итог фиксируем в WhatsApp. Щучинск по пути в Боровое — маршрут удобно совместить с отдыхом в Бурабае.",
       description:
         "Дорога из Астаны в Кокшетау (~270 км) и Щучинск (~230 км): время в пути, остановки и как совместить поездку с отдыхом в Боровом.",
       body: [
         {
           type: "p",
-          text: "Из Астаны до Кокшетау — около 270 км и 3–3,5 часов, до Щучинска — около 230 км и 3 часов. Поездка на Hyundai Staria LUXE с водителем стоит от 200 ₸/км; итог туда-обратно фиксируем при бронировании в WhatsApp.",
+          text: "Из Астаны до Кокшетау — около 270 км и 3–3,5 часов, до Щучинска — около 230 км и 3 часов. Поездка на Hyundai Staria LUXE с водителем стоит от 500 ₸/км; итог туда-обратно фиксируем при бронировании в WhatsApp.",
         },
         { type: "h2", text: "Расстояние и время" },
         {
@@ -66,7 +66,7 @@ export const transferAstanaKokshetau: Post = {
       faq: [
         {
           q: "Сколько стоит трансфер Астана — Кокшетау?",
-          a: "От 200 ₸ за километр. При ~270 км в одну сторону итог туда-обратно фиксируем при бронировании в WhatsApp.",
+          a: "От 500 ₸ за километр. При ~270 км в одну сторону итог туда-обратно фиксируем при бронировании в WhatsApp.",
         },
         {
           q: "Сколько ехать до Щучинска?",
@@ -80,13 +80,13 @@ export const transferAstanaKokshetau: Post = {
     },
     kz: {
       title: "Астана — Көкшетау және Щучинск трансфері: баға мен уақыт",
-      tldr: "Астанадан трансфер: Көкшетауға ~270 км (3–3,5 сағ), Щучинскіге ~230 км (~3 сағ). Hyundai Staria LUXE сапары — 200 ₸/км бастап, қорытындыны WhatsApp-та бекітеміз. Щучинск Бурабайға баратын жолда — маршрутты демалыспен ұштастыруға болады.",
+      tldr: "Астанадан трансфер: Көкшетауға ~270 км (3–3,5 сағ), Щучинскіге ~230 км (~3 сағ). Hyundai Staria LUXE сапары — 500 ₸/км бастап, қорытындыны WhatsApp-та бекітеміз. Щучинск Бурабайға баратын жолда — маршрутты демалыспен ұштастыруға болады.",
       description:
-        "Астана — Көкшетау (~270 км) және Щучинск (~230 км) трансфері Hyundai Staria LUXE-те 200 ₸/км бастап. Жол уақыты және Бурабаймен қалай ұштастыруға болады.",
+        "Астана — Көкшетау (~270 км) және Щучинск (~230 км) трансфері Hyundai Staria LUXE-те 500 ₸/км бастап. Жол уақыты және Бурабаймен қалай ұштастыруға болады.",
       body: [
         {
           type: "p",
-          text: "Астанадан Көкшетауға дейін — шамамен 270 км және 3–3,5 сағат, Щучинскіге дейін — шамамен 230 км және 3 сағат. Жүргізушімен Hyundai Staria LUXE сапары 200 ₸/км бастап; барып-қайту қорытындысын WhatsApp-та брондау кезінде бекітеміз.",
+          text: "Астанадан Көкшетауға дейін — шамамен 270 км және 3–3,5 сағат, Щучинскіге дейін — шамамен 230 км және 3 сағат. Жүргізушімен Hyundai Staria LUXE сапары 500 ₸/км бастап; барып-қайту қорытындысын WhatsApp-та брондау кезінде бекітеміз.",
         },
         { type: "h2", text: "Қашықтық пен уақыт" },
         {
@@ -131,7 +131,7 @@ export const transferAstanaKokshetau: Post = {
       faq: [
         {
           q: "Астана — Көкшетау трансфері қанша тұрады?",
-          a: "Шақырымына 200 ₸ бастап. Бір жаққа ~270 км болғанда барып-қайту қорытындысын WhatsApp-та брондау кезінде бекітеміз.",
+          a: "Шақырымына 500 ₸ бастап. Бір жаққа ~270 км болғанда барып-қайту қорытындысын WhatsApp-та брондау кезінде бекітеміз.",
         },
         {
           q: "Щучинскіге дейін қанша уақыт?",
@@ -145,13 +145,13 @@ export const transferAstanaKokshetau: Post = {
     },
     en: {
       title: "Astana to Kokshetau & Shchuchinsk Transfer: Price and Time",
-      tldr: "From Astana: Kokshetau ~270 km (3–3.5 h), Shchuchinsk ~230 km (~3 h). A Hyundai Staria LUXE trip is from 200 ₸/km; we fix the total on WhatsApp. Shchuchinsk is on the way to Borovoe — easy to combine the route with a Burabay break.",
+      tldr: "From Astana: Kokshetau ~270 km (3–3.5 h), Shchuchinsk ~230 km (~3 h). A Hyundai Staria LUXE trip is from 500 ₸/km; we fix the total on WhatsApp. Shchuchinsk is on the way to Borovoe — easy to combine the route with a Burabay break.",
       description:
-        "Astana to Kokshetau (~270 km) and Shchuchinsk (~230 km) transfer in the Hyundai Staria LUXE from 200 ₸/km. Travel time and combining with a Borovoe trip.",
+        "Astana to Kokshetau (~270 km) and Shchuchinsk (~230 km) transfer in the Hyundai Staria LUXE from 500 ₸/km. Travel time and combining with a Borovoe trip.",
       body: [
         {
           type: "p",
-          text: "From Astana to Kokshetau is about 270 km and 3–3.5 hours; to Shchuchinsk about 230 km and 3 hours. A chauffeured Hyundai Staria LUXE trip costs from 200 ₸/km; we fix the round-trip total at booking on WhatsApp.",
+          text: "From Astana to Kokshetau is about 270 km and 3–3.5 hours; to Shchuchinsk about 230 km and 3 hours. A chauffeured Hyundai Staria LUXE trip costs from 500 ₸/km; we fix the round-trip total at booking on WhatsApp.",
         },
         { type: "h2", text: "Distance and time" },
         {
@@ -196,7 +196,7 @@ export const transferAstanaKokshetau: Post = {
       faq: [
         {
           q: "How much is an Astana–Kokshetau transfer?",
-          a: "From 200 ₸ per kilometre. With ~270 km one way, we fix the round-trip total at booking on WhatsApp.",
+          a: "From 500 ₸ per kilometre. With ~270 km one way, we fix the round-trip total at booking on WhatsApp.",
         },
         {
           q: "How long is the drive to Shchuchinsk?",

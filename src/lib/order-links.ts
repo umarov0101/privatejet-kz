@@ -1,0 +1,26 @@
+import type { Locale } from "@/i18n/dictionaries";
+import { withLocale } from "@/i18n/path";
+import { getDirection } from "@/content/directions";
+import { directionLocales, getDirectionText } from "@/content/directions-i18n";
+
+export type OrderLink = { to: string; label: string };
+
+const DIRECTION_LABEL: Record<Locale, (city: string) => string> = {
+  ru: (city) => `Трансфер Астана — ${city}: цена и заказ`,
+  kz: (city) => `Астана — ${city} трансфері: баға және тапсырыс`,
+  en: (city) => `Astana — ${city} transfer: price and booking`,
+};
+
+/**
+ * Ссылка на коммерческую страницу по слагу для нужного языка, либо null,
+ * если на этом языке такой страницы нет.
+ */
+export function orderLink(slug: string, locale: Locale): OrderLink | null {
+  const dir = getDirection(slug);
+  if (dir) {
+    if (!directionLocales(dir).includes(locale)) return null;
+    const tx = getDirectionText(dir, locale);
+    return { to: withLocale(locale, `/${slug}`), label: DIRECTION_LABEL[locale](tx.city) };
+  }
+  return null;
+}

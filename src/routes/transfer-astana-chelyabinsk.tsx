@@ -1,27 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { DirectionPage } from "@/pages/DirectionPage";
-import { seoStandalone, SITE_URL } from "@/lib/site";
-import { getDirection } from "@/content/directions";
-import { directionServiceLd, directionBreadcrumbLd, faqPageLd } from "@/lib/schema";
+import { directionRoute } from "@/lib/direction-route";
 
-const dir = getDirection("transfer-astana-chelyabinsk")!;
-
-export const Route = createFileRoute("/transfer-astana-chelyabinsk")({
-  head: () => {
-    const base = seoStandalone({
-      title: dir.title,
-      description: dir.description,
-      path: `/${dir.slug}`,
-      ogImage: `${SITE_URL}${dir.image}`,
-    });
-    return {
-      ...base,
-      scripts: [
-        { type: "application/ld+json", children: directionServiceLd(dir) },
-        { type: "application/ld+json", children: faqPageLd(dir.faq) },
-        { type: "application/ld+json", children: directionBreadcrumbLd(dir) },
-      ],
-    };
-  },
-  component: () => <DirectionPage dir={dir} />,
-});
+export const Route = createFileRoute("/transfer-astana-chelyabinsk")(
+  directionRoute("transfer-astana-chelyabinsk", "ru"),
+);

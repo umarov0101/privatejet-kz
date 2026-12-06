@@ -15,13 +15,13 @@ export const indriverAstanaBorovoe: Post = {
     "pochasovaya-arenda-minivena",
   ],
   service: "services",
-  directionSlug: "transfer-astana-borovoe",
+  orderSlugs: ["transfer-astana-borovoe"],
   t: {
     ru: {
       title: "Индрайвер или трансфер Астана — Боровое: сравнение",
       description:
         "Индрайвер или частный трансфер до Борового: что выгоднее. Цена, гарантия подачи, комфорт и обратная поездка — честное сравнение для маршрута ~240 км.",
-      tldr: "Индрайвер и другие приложения такси для поездки в Боровое работают по договорной или динамической цене без гарантии подачи и обратного рейса. Частный трансфер на Hyundai Staria LUXE — фиксированная цена от 200 ₸/км, гарантированная машина и комфорт капитанских кресел на 240 км дороги.",
+      tldr: "Индрайвер и другие приложения такси для поездки в Боровое работают по договорной или динамической цене без гарантии подачи и обратного рейса. Частный трансфер на Hyundai Staria LUXE — фиксированная цена от 500 ₸/км, гарантированная машина и комфорт капитанских кресел на 240 км дороги.",
       body: [
         {
           type: "p",
@@ -35,13 +35,13 @@ export const indriverAstanaBorovoe: Post = {
         { type: "h2", text: "Чем частный трансфер отличается от приложения такси?" },
         {
           type: "p",
-          text: "Частный трансфер на Hyundai Staria LUXE — это фиксированная цена от 200 ₸/км, которую мы называем при бронировании и которая не меняется в пути. Машина закреплена за вами: не нужно ждать, пока кто-то из водителей примет дальний заказ. В салоне — капитанские кресла с оттоманками, климат-контроль, вода и Wi-Fi на весь маршрут.",
+          text: "Частный трансфер на Hyundai Staria LUXE — это фиксированная цена от 500 ₸/км, которую мы называем при бронировании и которая не меняется в пути. Машина закреплена за вами: не нужно ждать, пока кто-то из водителей примет дальний заказ. В салоне — капитанские кресла с оттоманками, климат-контроль, вода и Wi-Fi на весь маршрут.",
         },
         {
           type: "table",
           head: ["Критерий", "Приложение такси", "Private Jet KZ"],
           rows: [
-            ["Цена", "договорная / динамическая", "фиксированная, от 200 ₸/км"],
+            ["Цена", "договорная / динамическая", "фиксированная, от 500 ₸/км"],
             ["Гарантия подачи", "зависит от согласия водителя", "гарантирована при брони"],
             ["Автомобиль", "любой из парка приложения", "Hyundai Staria LUXE"],
             ["Обратный рейс", "новый поиск водителя", "тот же водитель, по договорённости"],
@@ -61,7 +61,7 @@ export const indriverAstanaBorovoe: Post = {
       faq: [
         {
           q: "Дешевле ли Индрайвер, чем частный трансфер до Борового?",
-          a: "Зависит от дня и водителя — цена в приложении договорная и может быть как ниже, так и выше. У частного трансфера цена фиксированная — от 200 ₸/км, известна заранее.",
+          a: "Зависит от дня и водителя — цена в приложении договорная и может быть как ниже, так и выше. У частного трансфера цена фиксированная — от 500 ₸/км, известна заранее.",
         },
         {
           q: "Есть ли гарантия, что водитель приедет на дальний рейс в приложении такси?",
@@ -69,7 +69,7 @@ export const indriverAstanaBorovoe: Post = {
         },
         {
           q: "Сколько стоит частный трансфер Астана — Боровое?",
-          a: "От 200 ₸ за километр, итог туда-обратно фиксируем заранее в WhatsApp. Подробности — на странице трансфера в Боровое.",
+          a: "От 500 ₸ за километр, итог туда-обратно фиксируем заранее в WhatsApp. Подробности — на странице трансфера в Боровое.",
         },
         {
           q: "Можно ли заказать обратный рейс тем же водителем?",
@@ -81,7 +81,7 @@ export const indriverAstanaBorovoe: Post = {
       title: "Индрайвер немесе Астана — Боровое трансфері: салыстыру",
       description:
         "Индрайвер немесе Боровойға жеке трансфер: қайсысы тиімді. Баға, жеткізу кепілі, жайлылық және кері сапар — ~240 км маршрутқа адал салыстыру.",
-      tldr: "Боровойға сапар үшін Индрайвер және басқа такси қосымшалары келісілген немесе динамикалық баға бойынша, жеткізу мен кері сапар кепілінсіз жұмыс істейді. Hyundai Staria LUXE-тегі жеке трансфер — 200 ₸/км бастап тіркелген баға, кепілді көлік және 240 км жолда капитан кресілерінің жайлылығы.",
+      tldr: "Боровойға сапар үшін Индрайвер және басқа такси қосымшалары келісілген немесе динамикалық баға бойынша, жеткізу мен кері сапар кепілінсіз жұмыс істейді. Hyundai Staria LUXE-тегі жеке трансфер — 500 ₸/км бастап тіркелген баға, кепілді көлік және 240 км жолда капитан кресілерінің жайлылығы.",
       body: [
         {
           type: "p",
@@ -95,13 +95,13 @@ export const indriverAstanaBorovoe: Post = {
         { type: "h2", text: "Жеке трансфер такси қосымшасынан немен ерекшеленеді?" },
         {
           type: "p",
-          text: "Hyundai Staria LUXE-тегі жеке трансфер — брондау кезінде айтылатын және жолда өзгермейтін тіркелген баға, 200 ₸/км бастап. Көлік сізге бекітілген: біреудің алыс тапсырысты қабылдауын күтудің қажеті жоқ. Салонда — оттоманкасы бар капитан кресілері, климат-бақылау, бүкіл маршрутта су және Wi-Fi.",
+          text: "Hyundai Staria LUXE-тегі жеке трансфер — брондау кезінде айтылатын және жолда өзгермейтін тіркелген баға, 500 ₸/км бастап. Көлік сізге бекітілген: біреудің алыс тапсырысты қабылдауын күтудің қажеті жоқ. Салонда — оттоманкасы бар капитан кресілері, климат-бақылау, бүкіл маршрутта су және Wi-Fi.",
         },
         {
           type: "table",
           head: ["Критерий", "Такси қосымшасы", "Private Jet KZ"],
           rows: [
-            ["Баға", "келісілген / динамикалық", "тіркелген, 200 ₸/км бастап"],
+            ["Баға", "келісілген / динамикалық", "тіркелген, 500 ₸/км бастап"],
             ["Жеткізу кепілі", "жүргізушінің келісіміне байланысты", "брондау кезінде кепілденеді"],
             ["Көлік", "қосымша паркінен кез келгені", "Hyundai Staria LUXE"],
             ["Кері сапар", "жаңа жүргізуші іздеу", "келісім бойынша сол жүргізуші"],
@@ -121,7 +121,7 @@ export const indriverAstanaBorovoe: Post = {
       faq: [
         {
           q: "Индрайвер Боровойға трансферден арзан ба?",
-          a: "Күн мен жүргізушіге байланысты — қосымшадағы баға келісілген және арзан да, қымбат та болуы мүмкін. Жеке трансферде баға тіркелген — 200 ₸/км бастап, алдын ала белгілі.",
+          a: "Күн мен жүргізушіге байланысты — қосымшадағы баға келісілген және арзан да, қымбат та болуы мүмкін. Жеке трансферде баға тіркелген — 500 ₸/км бастап, алдын ала белгілі.",
         },
         {
           q: "Такси қосымшасында алыс рейске жүргізуші келетініне кепілдік бар ма?",
@@ -129,7 +129,7 @@ export const indriverAstanaBorovoe: Post = {
         },
         {
           q: "Астана — Боровое жеке трансфері қанша тұрады?",
-          a: "Шақырымына 200 ₸ бастап, барып-қайту қорытындысын WhatsApp-та алдын ала бекітеміз. Толығырақ — Боровойға трансфер бетінде.",
+          a: "Шақырымына 500 ₸ бастап, барып-қайту қорытындысын WhatsApp-та алдын ала бекітеміз. Толығырақ — Боровойға трансфер бетінде.",
         },
         {
           q: "Кері рейсті сол жүргізушімен тапсырыс беруге бола ма?",
@@ -141,7 +141,7 @@ export const indriverAstanaBorovoe: Post = {
       title: "InDrive or Private Transfer to Borovoe: Comparison",
       description:
         "InDrive or a private transfer to Borovoe: which is better. Price, pickup guarantee, comfort and the return trip — an honest comparison for the ~240 km route.",
-      tldr: "InDrive and other ride-hailing apps price intercity trips to Borovoe through negotiation or dynamic pricing, with no guarantee of pickup or a return ride. A private transfer in the Hyundai Staria LUXE is a fixed price from 200 ₸/km, a guaranteed car and captain's-seat comfort over the 240 km drive.",
+      tldr: "InDrive and other ride-hailing apps price intercity trips to Borovoe through negotiation or dynamic pricing, with no guarantee of pickup or a return ride. A private transfer in the Hyundai Staria LUXE is a fixed price from 500 ₸/km, a guaranteed car and captain's-seat comfort over the 240 km drive.",
       body: [
         {
           type: "p",
@@ -155,13 +155,13 @@ export const indriverAstanaBorovoe: Post = {
         { type: "h2", text: "How is a private transfer different from a ride-hailing app?" },
         {
           type: "p",
-          text: "A private transfer in the Hyundai Staria LUXE is a fixed price from 200 ₸/km, quoted at booking and unchanged on the road. The car is dedicated to you — no waiting for a driver to accept a long fare. On board: captain's seats with ottomans, climate control, water and Wi-Fi for the whole route.",
+          text: "A private transfer in the Hyundai Staria LUXE is a fixed price from 500 ₸/km, quoted at booking and unchanged on the road. The car is dedicated to you — no waiting for a driver to accept a long fare. On board: captain's seats with ottomans, climate control, water and Wi-Fi for the whole route.",
         },
         {
           type: "table",
           head: ["Criterion", "Ride-hailing app", "Private Jet KZ"],
           rows: [
-            ["Price", "negotiated / dynamic", "fixed, from 200 ₸/km"],
+            ["Price", "negotiated / dynamic", "fixed, from 500 ₸/km"],
             ["Pickup guarantee", "depends on driver acceptance", "guaranteed at booking"],
             ["Car", "any from the app's fleet", "Hyundai Staria LUXE"],
             ["Return trip", "new driver search", "same driver, by arrangement"],
@@ -181,7 +181,7 @@ export const indriverAstanaBorovoe: Post = {
       faq: [
         {
           q: "Is InDrive cheaper than a private transfer to Borovoe?",
-          a: "Depends on the day and driver — the app's price is negotiated and can be lower or higher. A private transfer has a fixed price from 200 ₸/km, known in advance.",
+          a: "Depends on the day and driver — the app's price is negotiated and can be lower or higher. A private transfer has a fixed price from 500 ₸/km, known in advance.",
         },
         {
           q: "Is a driver guaranteed for a long ride in a ride-hailing app?",
@@ -189,7 +189,7 @@ export const indriverAstanaBorovoe: Post = {
         },
         {
           q: "How much is a private transfer from Astana to Borovoe?",
-          a: "From 200 ₸ per kilometre; we fix the round-trip total in advance on WhatsApp. See the Borovoe transfer page for details.",
+          a: "From 500 ₸ per kilometre; we fix the round-trip total in advance on WhatsApp. See the Borovoe transfer page for details.",
         },
         {
           q: "Can I book the return trip with the same driver?",

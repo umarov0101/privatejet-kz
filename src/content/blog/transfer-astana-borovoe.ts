@@ -11,26 +11,26 @@ export const transferAstanaBorovoe: Post = {
   minutes: 6,
   related: ["transfer-astana-kokshetau", "transfer-astana-karaganda", "indriver-astana-borovoe"],
   service: "services",
-  directionSlug: "transfer-astana-borovoe",
+  orderSlugs: ["transfer-astana-borovoe", "transfer-astana-shchuchinsk"],
   t: {
     ru: {
       title: "Как доехать из Астаны в Боровое (Бурабай): дорога, время, остановки",
-      tldr: "Трансфер Астана — Боровое (Бурабай): ~240 км, около 3 часов в пути. Поездка с водителем на Hyundai Staria LUXE — от 200 ₸/км; точную сумму туда-обратно фиксируем в WhatsApp заранее. В цену входят остановки, помощь с багажом и вода в салоне.",
+      tldr: "Трансфер Астана — Боровое (Бурабай): ~240 км, около 3 часов в пути. Поездка с водителем на Hyundai Staria LUXE — от 500 ₸/км; точную сумму туда-обратно фиксируем в WhatsApp заранее. В цену входят остановки, помощь с багажом и вода в салоне.",
       description:
         "Как добраться из Астаны в Боровое (Бурабай): сколько ехать, где остановиться по пути и чем удобна поездка с водителем на Hyundai Staria LUXE.",
       body: [
         {
           type: "p",
-          text: "Дорога из Астаны в Боровое (Бурабай) занимает около 3 часов и 240 км. Поездка на Hyundai Staria LUXE с водителем стоит от 200 ₸/км; точную сумму туда-обратно мы называем сразу при бронировании в WhatsApp — без сюрпризов в пути.",
+          text: "Дорога из Астаны в Боровое (Бурабай) занимает около 3 часов и 240 км. Поездка на Hyundai Staria LUXE с водителем стоит от 500 ₸/км; точную сумму туда-обратно мы называем сразу при бронировании в WhatsApp — без сюрпризов в пути.",
         },
         { type: "h2", text: "Сколько ехать до Борового?" },
         {
           type: "table",
           head: ["Направление", "Расстояние", "Время в пути", "Цена"],
           rows: [
-            ["Боровое (Бурабай)", "~240 км", "~3 ч", "от 200 ₸/км"],
-            ["Караганда", "~220 км", "2,5–3 ч", "от 200 ₸/км"],
-            ["Кокшетау", "~270 км", "3–3,5 ч", "от 200 ₸/км"],
+            ["Боровое (Бурабай)", "~240 км", "~3 ч", "от 500 ₸/км"],
+            ["Караганда", "~220 км", "2,5–3 ч", "от 500 ₸/км"],
+            ["Кокшетау", "~270 км", "3–3,5 ч", "от 500 ₸/км"],
           ],
         },
         {
@@ -51,7 +51,7 @@ export const transferAstanaBorovoe: Post = {
         { type: "h2", text: "Сколько стоит трансфер?" },
         {
           type: "p",
-          text: "Базовый расчёт — от 200 ₸ за километр. Для поездки в Боровое чаще берут один из двух форматов: трансфер «туда-обратно» в один день либо аренду на полный день (12 часов) от 150 000 ₸, если планируется несколько точек и свободный график на месте.",
+          text: "Базовый расчёт — от 500 ₸ за километр. Для поездки в Боровое чаще берут один из двух форматов: трансфер «туда-обратно» в один день либо аренду на полный день (12 часов) от 150 000 ₸, если планируется несколько точек и свободный график на месте.",
         },
         {
           type: "ol",
@@ -70,7 +70,7 @@ export const transferAstanaBorovoe: Post = {
       faq: [
         {
           q: "Сколько стоит трансфер из Астаны в Боровое?",
-          a: "От 200 ₸ за километр. При расстоянии ~240 км в одну сторону итоговую сумму туда-обратно мы фиксируем заранее при бронировании в WhatsApp.",
+          a: "От 500 ₸ за километр. При расстоянии ~240 км в одну сторону итоговую сумму туда-обратно мы фиксируем заранее при бронировании в WhatsApp.",
         },
         {
           q: "Сколько времени занимает дорога?",
@@ -84,22 +84,22 @@ export const transferAstanaBorovoe: Post = {
     },
     kz: {
       title: "Астана — Бурабай трансфері: бағасы, жол уақыты және маршрут",
-      tldr: "Астана — Бурабай трансфері: ~240 км, жолда шамамен 3 сағат. Жүргізушімен Hyundai Staria LUXE сапары — 200 ₸/км бастап; нақты барып-қайту соманы WhatsApp-та алдын ала бекітеміз. Бағаға аялдамалар, багажға көмек және салондағы су кіреді.",
+      tldr: "Астана — Бурабай трансфері: ~240 км, жолда шамамен 3 сағат. Жүргізушімен Hyundai Staria LUXE сапары — 500 ₸/км бастап; нақты барып-қайту соманы WhatsApp-та алдын ала бекітеміз. Бағаға аялдамалар, багажға көмек және салондағы су кіреді.",
       description:
         "Астанадан Бурабайға (Боровое) трансфер қанша тұрады, жол қанша уақыт алады және сапарға не кіреді. Қашықтық, км бағасы, брондау.",
       body: [
         {
           type: "p",
-          text: "Астанадан Бурабайға дейінгі жол шамамен 3 сағат және 240 км. Жүргізушімен Hyundai Staria LUXE сапары 200 ₸/км бастап; нақты соманы брондау кезінде WhatsApp-та бірден айтамыз — жолда тосын сый болмайды.",
+          text: "Астанадан Бурабайға дейінгі жол шамамен 3 сағат және 240 км. Жүргізушімен Hyundai Staria LUXE сапары 500 ₸/км бастап; нақты соманы брондау кезінде WhatsApp-та бірден айтамыз — жолда тосын сый болмайды.",
         },
         { type: "h2", text: "Жол уақыты мен қашықтық" },
         {
           type: "table",
           head: ["Бағыт", "Қашықтық", "Жол уақыты", "Баға"],
           rows: [
-            ["Бурабай (Боровое)", "~240 км", "~3 сағ", "200 ₸/км бастап"],
-            ["Қарағанды", "~220 км", "2,5–3 сағ", "200 ₸/км бастап"],
-            ["Көкшетау", "~270 км", "3–3,5 сағ", "200 ₸/км бастап"],
+            ["Бурабай (Боровое)", "~240 км", "~3 сағ", "500 ₸/км бастап"],
+            ["Қарағанды", "~220 км", "2,5–3 сағ", "500 ₸/км бастап"],
+            ["Көкшетау", "~270 км", "3–3,5 сағ", "500 ₸/км бастап"],
           ],
         },
         {
@@ -120,7 +120,7 @@ export const transferAstanaBorovoe: Post = {
         { type: "h2", text: "Бағасы неден құралады?" },
         {
           type: "p",
-          text: "Негізгі есеп — шақырымына 200 ₸ бастап. Бурабайға сапарға көбіне екі форматтың бірін таңдайды: бір күнде «барып-қайту» трансфері немесе бірнеше нүкте жоспарланса, толық күнге жалдау (12 сағат) 150 000 ₸ бастап.",
+          text: "Негізгі есеп — шақырымына 500 ₸ бастап. Бурабайға сапарға көбіне екі форматтың бірін таңдайды: бір күнде «барып-қайту» трансфері немесе бірнеше нүкте жоспарланса, толық күнге жалдау (12 сағат) 150 000 ₸ бастап.",
         },
         {
           type: "ol",
@@ -139,7 +139,7 @@ export const transferAstanaBorovoe: Post = {
       faq: [
         {
           q: "Астанадан Бурабайға трансфер қанша тұрады?",
-          a: "Шақырымына 200 ₸ бастап. Бір жаққа ~240 км болғанда барып-қайту сомасын WhatsApp-та брондау кезінде алдын ала бекітеміз.",
+          a: "Шақырымына 500 ₸ бастап. Бір жаққа ~240 км болғанда барып-қайту сомасын WhatsApp-та брондау кезінде алдын ала бекітеміз.",
         },
         {
           q: "Жол қанша уақыт алады?",
@@ -153,22 +153,22 @@ export const transferAstanaBorovoe: Post = {
     },
     en: {
       title: "Astana to Borovoe (Burabay) Transfer: Price & Time",
-      tldr: "Astana–Borovoe (Burabay) transfer: ~240 km, about 3 hours one way. A chauffeured Hyundai Staria LUXE trip is from 200 ₸/km; we fix the round-trip total on WhatsApp in advance. The price includes stops, luggage help and water on board.",
+      tldr: "Astana–Borovoe (Burabay) transfer: ~240 km, about 3 hours one way. A chauffeured Hyundai Staria LUXE trip is from 500 ₸/km; we fix the round-trip total on WhatsApp in advance. The price includes stops, luggage help and water on board.",
       description:
         "How much an Astana–Borovoe (Burabay) transfer costs, how long the drive takes and what's included. Distance, stops, price per km and booking tips.",
       body: [
         {
           type: "p",
-          text: "The drive from Astana to Borovoe (Burabay) takes about 3 hours and 240 km. A chauffeured Hyundai Staria LUXE trip starts at 200 ₸/km; we confirm the exact round-trip price upfront on WhatsApp — no surprises on the road.",
+          text: "The drive from Astana to Borovoe (Burabay) takes about 3 hours and 240 km. A chauffeured Hyundai Staria LUXE trip starts at 500 ₸/km; we confirm the exact round-trip price upfront on WhatsApp — no surprises on the road.",
         },
         { type: "h2", text: "Travel time and distance" },
         {
           type: "table",
           head: ["Destination", "Distance", "Travel time", "Price"],
           rows: [
-            ["Borovoe (Burabay)", "~240 km", "~3 h", "from 200 ₸/km"],
-            ["Karaganda", "~220 km", "2.5–3 h", "from 200 ₸/km"],
-            ["Kokshetau", "~270 km", "3–3.5 h", "from 200 ₸/km"],
+            ["Borovoe (Burabay)", "~240 km", "~3 h", "from 500 ₸/km"],
+            ["Karaganda", "~220 km", "2.5–3 h", "from 500 ₸/km"],
+            ["Kokshetau", "~270 km", "3–3.5 h", "from 500 ₸/km"],
           ],
         },
         {
@@ -189,7 +189,7 @@ export const transferAstanaBorovoe: Post = {
         { type: "h2", text: "How is the price calculated?" },
         {
           type: "p",
-          text: "The base rate is from 200 ₸ per kilometre. For Borovoe most clients pick one of two formats: a same-day round-trip transfer, or a full-day hire (12 hours) from 150,000 ₸ if several stops and a flexible schedule on site are planned.",
+          text: "The base rate is from 500 ₸ per kilometre. For Borovoe most clients pick one of two formats: a same-day round-trip transfer, or a full-day hire (12 hours) from 150,000 ₸ if several stops and a flexible schedule on site are planned.",
         },
         {
           type: "ol",
@@ -208,7 +208,7 @@ export const transferAstanaBorovoe: Post = {
       faq: [
         {
           q: "How much is a transfer from Astana to Borovoe?",
-          a: "From 200 ₸ per kilometre. With ~240 km one way, we fix the round-trip total in advance when you book on WhatsApp.",
+          a: "From 500 ₸ per kilometre. With ~240 km one way, we fix the round-trip total in advance when you book on WhatsApp.",
         },
         {
           q: "How long is the drive?",

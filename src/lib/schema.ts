@@ -3,6 +3,7 @@ import { withLocale } from "@/i18n/path";
 import { ADDRESS_STREET_RU, type Locale } from "@/i18n/dictionaries";
 import type { Post } from "./blog";
 import type { Direction } from "@/content/directions";
+import { getDirectionText, KM_RATE } from "@/content/directions-i18n";
 
 const ORG_ID = `${SITE_URL}/#organization`;
 const BUSINESS_ID = `${SITE_URL}/#business`;
@@ -44,7 +45,7 @@ export const ORGANIZATION_GRAPH = JSON.stringify({
       "@id": BUSINESS_ID,
       name: "Private Jet KZ",
       description:
-        "VIP-трансфер с собственным автопарком в Астане на Hyundai Staria LUXE. Встреча делегаций, трансфер из аэропорта NQZ, почасовая аренда, междугородние поездки от 200 ₸/км.",
+        "VIP-трансфер с собственным автопарком в Астане на Hyundai Staria LUXE. Встреча делегаций, трансфер из аэропорта NQZ, почасовая аренда, междугородние поездки от 500 ₸/км.",
       url: SITE_URL,
       image: OG_IMAGE,
       telephone: "+77089380800",
@@ -98,7 +99,7 @@ export const ORGANIZATION_GRAPH = JSON.stringify({
           {
             "@type": "Offer",
             name: "Междугородние поездки (Боровое, Караганда)",
-            price: "200",
+            price: "500",
             priceCurrency: "KZT",
           },
           { "@type": "Offer", name: "Встреча делегаций (от 2 машин)", priceCurrency: "KZT" },
@@ -254,7 +255,7 @@ export function servicesLd(locale: Locale): string {
     service(locale, T.trip.name[locale], "city", "25000", T.trip.unit[locale]),
     service(locale, T.hourly.name[locale], "city", "15000", T.hourly.unit[locale]),
     service(locale, T.fullday.name[locale], "city", "150000"),
-    service(locale, T.intercity.name[locale], "country", "200", T.intercity.unit[locale]),
+    service(locale, T.intercity.name[locale], "country", "500", T.intercity.unit[locale]),
     service(locale, T.selfdrive.name[locale], "city", "80000", T.selfdrive.unit[locale]),
   ]);
 }
@@ -385,48 +386,64 @@ export function faqPageLd(items: { q: string; a: string }[]): string {
   });
 }
 
-// ---------- Межгородские направления (RU посадочные) ----------
+// ---------- Межгородские направления (RU + KZ, Боровое ещё EN) ----------
 
-const DIRECTIONS_LABEL = "Трансфер по направлениям";
+const DIRECTIONS_LABEL: Record<Locale, string> = {
+  ru: "Трансфер по направлениям",
+  kz: "Бағыттар бойынша трансфер",
+  en: "Intercity transfers",
+};
 
-export function directionServiceLd(dir: Direction): string {
+const DIRECTION_SERVICE_TYPE: Record<Locale, string> = {
+  ru: "Междугородний трансфер с водителем",
+  kz: "Жүргізушімен қалааралық трансфер",
+  en: "Intercity transfer with a driver",
+};
+
+const KM_UNIT: Record<Locale, string> = { ru: "км", kz: "км", en: "km" };
+
+export function directionServiceLd(dir: Direction, locale: Locale = "ru"): string {
+  const tx = getDirectionText(dir, locale);
+  const url = `${SITE_URL}${withLocale(locale, `/${dir.slug}`)}`;
+  const price = String(KM_RATE);
   return JSON.stringify({
     "@context": "https://schema.org",
     "@type": "Service",
-    name: `Трансфер Астана — ${dir.city}`,
-    serviceType: "Междугородний трансфер с водителем",
+    name: tx.h1,
+    serviceType: DIRECTION_SERVICE_TYPE[locale],
     provider: { "@type": "LocalBusiness", "@id": BUSINESS_ID, name: "Private Jet KZ" },
     areaServed: [
-      { "@type": "City", name: "Астана" },
-      { "@type": "City", name: dir.city },
+      { "@type": "City", name: cityArea[locale] },
+      { "@type": "City", name: tx.city },
     ],
-    description: dir.description,
+    description: tx.description,
     offers: {
       "@type": "Offer",
-      price: "200",
+      price,
       priceCurrency: "KZT",
       priceSpecification: {
         "@type": "UnitPriceSpecification",
-        price: "200",
+        price,
         priceCurrency: "KZT",
-        unitText: "км",
+        unitText: KM_UNIT[locale],
       },
-      url: `${SITE_URL}/${dir.slug}`,
+      url,
     },
   });
 }
 
-export function directionBreadcrumbLd(dir: Direction): string {
-  return crumbsLd("ru", [
-    crumb("ru", HOME_LABEL.ru, "/"),
-    { name: DIRECTIONS_LABEL, item: `${SITE_URL}/directions` },
-    { name: `Астана — ${dir.city}`, item: `${SITE_URL}/${dir.slug}` },
-  ]);
+/** Хаб направлений есть на ru и kz; для en крошка ведёт сразу на страницу. */
+export function directionBreadcrumbLd(dir: Direction, locale: Locale = "ru"): string {
+  const tx = getDirectionText(dir, locale);
+  const items = [crumb(locale, HOME_LABEL[locale], "/")];
+  if (locale !== "en") items.push(crumb(locale, DIRECTIONS_LABEL[locale], "/directions"));
+  items.push(crumb(locale, tx.h1, `/${dir.slug}`));
+  return crumbsLd(locale, items);
 }
 
-export function directionsHubBreadcrumbLd(): string {
-  return crumbsLd("ru", [
-    crumb("ru", HOME_LABEL.ru, "/"),
-    { name: DIRECTIONS_LABEL, item: `${SITE_URL}/directions` },
+export function directionsHubBreadcrumbLd(locale: Locale = "ru"): string {
+  return crumbsLd(locale, [
+    crumb(locale, HOME_LABEL[locale], "/"),
+    crumb(locale, DIRECTIONS_LABEL[locale], "/directions"),
   ]);
 }

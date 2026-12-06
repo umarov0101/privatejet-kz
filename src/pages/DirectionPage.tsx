@@ -1,11 +1,92 @@
 import { Link } from "@tanstack/react-router";
 import { Reveal } from "@/components/site/Reveal";
 import { FinalCTA } from "@/components/site/FinalCTA";
-import { wa } from "@/i18n/dictionaries";
+import { PHONE, wa, type Locale } from "@/i18n/dictionaries";
+import { withLocale } from "@/i18n/path";
 import type { Direction } from "@/content/directions";
+import { fmtKzt, getDirectionText, KM_RATE } from "@/content/directions-i18n";
+import { PHOTOS } from "@/content/images";
 
-export function DirectionPage({ dir }: { dir: Direction }) {
-  const waText = `Здравствуйте! Хочу заказать трансфер Астана — ${dir.city}.`;
+const L = {
+  ru: {
+    back: "← Трансфер по направлениям",
+    distance: "Расстояние",
+    duration: "В пути",
+    price: "Цена",
+    rate: `от ${KM_RATE} ₸/км`,
+    km: "км",
+    priceTitle: "Сколько стоит поездка",
+    head: ["Вариант", "Расстояние", "Стоимость"],
+    oneWay: "В одну сторону",
+    roundTrip: "Туда-обратно",
+    withWait: "Туда-обратно с ожиданием на месте",
+    waitExtra: "+ ожидание — уточняйте в WhatsApp",
+    from: "от ~",
+    priceNote: `Расчёт по тарифу ${KM_RATE} ₸/км и примерному расстоянию по трассе. Точную сумму фиксируем при бронировании и не меняем в пути.`,
+    faq: "Частые вопросы",
+    blog: "Подробнее о дороге:",
+    blogCta: "маршрут, остановки и советы →",
+    cta: (city: string) =>
+      `Нужен трансфер Астана — ${city}? Напишите в WhatsApp — рассчитаем и подтвердим за пару минут.`,
+    wa: (city: string) => `Здравствуйте! Хочу заказать трансфер Астана — ${city}.`,
+  },
+  kz: {
+    back: "← Бағыттар бойынша трансфер",
+    distance: "Қашықтық",
+    duration: "Жолда",
+    price: "Баға",
+    rate: `${KM_RATE} ₸/км-ден`,
+    km: "км",
+    priceTitle: "Сапар қанша тұрады",
+    head: ["Нұсқа", "Қашықтық", "Құны"],
+    oneWay: "Бір бағытқа",
+    roundTrip: "Барып-қайту",
+    withWait: "Орнында күтумен барып-қайту",
+    waitExtra: "+ күту — WhatsApp-та нақтылаңыз",
+    from: "~",
+    priceNote: `Есеп ${KM_RATE} ₸/км тарифі және трасса бойынша шамамен алынған қашықтық негізінде. Нақты соманы брондау кезінде бекітеміз, жолда өзгермейді.`,
+    faq: "Жиі қойылатын сұрақтар",
+    blog: "Жол туралы толығырақ:",
+    blogCta: "бағыт, аялдамалар және кеңестер →",
+    cta: (city: string) =>
+      `Астана — ${city} трансфері керек пе? WhatsApp-қа жазыңыз — бірнеше минутта есептеп, растаймыз.`,
+    wa: (city: string) => `Сәлеметсіз бе! Астана — ${city} трансферіне тапсырыс бергім келеді.`,
+  },
+  en: {
+    back: "← Home",
+    distance: "Distance",
+    duration: "Travel time",
+    price: "Price",
+    rate: `from ${KM_RATE} ₸/km`,
+    km: "km",
+    priceTitle: "How much the trip costs",
+    head: ["Option", "Distance", "Price"],
+    oneWay: "One way",
+    roundTrip: "Return",
+    withWait: "Return with waiting on site",
+    waitExtra: "+ waiting — ask on WhatsApp",
+    from: "from ~",
+    priceNote: `Based on the ${KM_RATE} ₸/km rate and the approximate road distance. We fix the exact total when you book; it does not change on the road.`,
+    faq: "FAQ",
+    blog: "More about the road:",
+    blogCta: "route, stops and tips →",
+    cta: (city: string) =>
+      `Need a transfer from Astana to ${city}? Message us on WhatsApp — we will quote and confirm in minutes.`,
+    wa: (city: string) => `Hello! I'd like to book a transfer from Astana to ${city}.`,
+  },
+} as const;
+
+/** Сумма «от ~N ₸» (kz: «~N ₸-ден»). */
+function priceLabel(locale: Locale, sum: number): string {
+  return locale === "kz" ? `~${fmtKzt(sum)} ₸-ден` : `${L[locale].from}${fmtKzt(sum)} ₸`;
+}
+
+export function DirectionPage({ dir, locale = "ru" }: { dir: Direction; locale?: Locale }) {
+  const l = L[locale];
+  const tx = getDirectionText(dir, locale);
+  const photo = PHOTOS[dir.photo];
+  const oneWay = dir.km * KM_RATE;
+  const hubPath = locale === "en" ? "/en" : withLocale(locale, "/directions");
 
   return (
     <>
@@ -13,21 +94,21 @@ export function DirectionPage({ dir }: { dir: Direction }) {
         <div className="max-w-3xl mx-auto px-5 md:px-10">
           <Reveal>
             <Link
-              to="/directions"
+              to={hubPath}
               className="text-[11px] uppercase tracking-[0.25em] text-gold hover:text-gold-bright transition-colors"
             >
-              ← Трансфер по направлениям
+              {l.back}
             </Link>
-            <h1 className="mt-5 font-display text-4xl md:text-5xl leading-[1.05]">{dir.h1}</h1>
-            <p className="mt-5 text-foreground/80 leading-relaxed">{dir.intro}</p>
+            <h1 className="mt-5 font-display text-4xl md:text-5xl leading-[1.05]">{tx.h1}</h1>
+            <p className="mt-5 text-foreground/80 leading-relaxed">{tx.intro}</p>
           </Reveal>
 
           <Reveal delay={100}>
             <div className="mt-7 grid grid-cols-3 gap-3">
               {[
-                { k: "Расстояние", v: dir.distance },
-                { k: "В пути", v: dir.duration },
-                { k: "Цена", v: dir.price },
+                { k: l.distance, v: `~${dir.km} ${l.km}` },
+                { k: l.duration, v: tx.duration },
+                { k: l.price, v: l.rate },
               ].map((f) => (
                 <div
                   key={f.k}
@@ -45,10 +126,10 @@ export function DirectionPage({ dir }: { dir: Direction }) {
           <Reveal delay={150}>
             <div className="mt-8 relative aspect-[16/9] rounded-2xl overflow-hidden border border-gold/20 shadow-luxe">
               <img
-                src={dir.image}
-                width={dir.imageWidth}
-                height={dir.imageHeight}
-                alt={dir.imageAlt}
+                src={photo.src}
+                width={photo.width}
+                height={photo.height}
+                alt={photo.alt[locale]}
                 className="w-full h-full object-cover"
               />
             </div>
@@ -58,7 +139,7 @@ export function DirectionPage({ dir }: { dir: Direction }) {
 
       <section className="pb-12 bg-background">
         <div className="max-w-3xl mx-auto px-5 md:px-10 text-[15px] md:text-base">
-          {dir.sections.map((s) => (
+          {tx.sections.map((s) => (
             <div key={s.h2}>
               <h2 className="font-display text-2xl md:text-3xl mt-10 mb-4 leading-tight">{s.h2}</h2>
               {s.text && <p className="text-foreground/80 leading-relaxed mb-5">{s.text}</p>}
@@ -75,42 +156,79 @@ export function DirectionPage({ dir }: { dir: Direction }) {
             </div>
           ))}
 
+          <h2 className="font-display text-2xl md:text-3xl mt-12 mb-4 leading-tight">
+            {l.priceTitle}
+          </h2>
+          <div className="overflow-x-auto rounded-xl border border-gold/15">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="bg-[var(--surface)]">
+                  {l.head.map((h) => (
+                    <th
+                      key={h}
+                      className="text-left font-display text-gold px-4 py-3 border-b border-gold/15"
+                    >
+                      {h}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {[
+                  [l.oneWay, `~${dir.km} ${l.km}`, priceLabel(locale, oneWay)],
+                  [l.roundTrip, `~${fmtKzt(dir.km * 2)} ${l.km}`, priceLabel(locale, oneWay * 2)],
+                  [
+                    l.withWait,
+                    `~${fmtKzt(dir.km * 2)} ${l.km}`,
+                    `${priceLabel(locale, oneWay * 2)} ${l.waitExtra}`,
+                  ],
+                ].map((r) => (
+                  <tr key={r[0]} className="border-b border-gold/10 last:border-0">
+                    {r.map((cell, ci) => (
+                      <td key={ci} className="px-4 py-3 text-foreground/80">
+                        {cell}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs text-foreground/55 leading-relaxed">{l.priceNote}</p>
+
+          {dir.blogSlug && (
+            <p className="mt-8 rounded-xl border border-gold/25 bg-[var(--surface)]/60 p-5 text-foreground/85">
+              {l.blog}{" "}
+              <Link
+                to={withLocale(locale, `/blog/${dir.blogSlug}`)}
+                className="text-gold border-b border-gold/40 hover:border-gold transition-colors"
+              >
+                {l.blogCta}
+              </Link>
+            </p>
+          )}
+
           <div className="mt-12">
-            <h2 className="font-display text-2xl md:text-3xl mb-6">Частые вопросы</h2>
+            <h2 className="font-display text-2xl md:text-3xl mb-6">{l.faq}</h2>
             <div className="space-y-4">
-              {dir.faq.map((f) => (
+              {tx.faq.map((f) => (
                 <div key={f.q} className="rounded-xl border border-gold/15 bg-[var(--surface)] p-5">
-                  <div className="font-display text-lg">{f.q}</div>
+                  <h3 className="font-display text-lg">{f.q}</h3>
                   <p className="mt-2 text-sm text-foreground/75 leading-relaxed">{f.a}</p>
                 </div>
               ))}
             </div>
           </div>
 
-          {dir.blogSlug && (
-            <p className="mt-8 text-sm text-foreground/70">
-              Подробный гид по маршруту:{" "}
-              <Link
-                to={`/blog/${dir.blogSlug}` as string}
-                className="text-gold border-b border-gold/40 hover:border-gold transition-colors"
-              >
-                читать статью →
-              </Link>
-            </p>
-          )}
-
           <div className="mt-12 rounded-2xl border border-gold/30 bg-[var(--surface)]/60 p-6 md:p-8 text-center">
-            <p className="text-foreground/85">
-              Нужен трансфер Астана — {dir.city}? Напишите в WhatsApp — рассчитаем и подтвердим за
-              пару минут.
-            </p>
+            <p className="text-foreground/85">{l.cta(tx.city)}</p>
             <a
-              href={wa(waText)}
+              href={wa(l.wa(tx.city))}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-5 inline-flex items-center gap-2 px-7 py-3 rounded-full text-sm font-medium text-background bg-gradient-to-br from-[var(--gold-bright)] to-[var(--gold)] shadow-[var(--shadow-gold)] hover:scale-[1.02] transition-transform"
             >
-              WhatsApp +7 708 938 08 00
+              WhatsApp {PHONE}
             </a>
           </div>
         </div>

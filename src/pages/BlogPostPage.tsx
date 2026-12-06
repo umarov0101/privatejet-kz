@@ -6,7 +6,7 @@ import { FinalCTA } from "@/components/site/FinalCTA";
 import { wa } from "@/i18n/dictionaries";
 import { getPost } from "@/lib/blog";
 import type { Block, Post } from "@/lib/blog";
-import { getDirection } from "@/content/directions";
+import { orderLink } from "@/lib/order-links";
 
 const SERVICE_LINKS: Record<
   NonNullable<Post["service"]>,
@@ -36,6 +36,12 @@ const SERVICE_LINKS: Record<
       en: "Hyundai Staria LUXE fleet",
     },
   },
+};
+
+const ORDER_TITLE: Record<string, string> = {
+  ru: "Готовы заказать?",
+  kz: "Тапсырыс беруге дайынсыз ба?",
+  en: "Ready to book?",
 };
 
 function formatDate(iso: string, locale: string) {
@@ -136,8 +142,10 @@ function renderBlock(block: Block, i: number) {
 export function BlogPostPage({ post }: { post: Post }) {
   const { t, locale } = useLocale();
   const c = post.t[locale];
-  // Взаимная перелинковка: на RU-гиде ведём на коммерческую посадочную направления
-  const direction = locale === "ru" && post.directionSlug ? getDirection(post.directionSlug) : null;
+  // Взаимная перелинковка: из информационной статьи — на коммерческие страницы заказа
+  const orders = (post.orderSlugs ?? [])
+    .map((slug) => orderLink(slug, locale))
+    .filter((x): x is NonNullable<typeof x> => x !== null);
 
   return (
     <>
@@ -189,17 +197,21 @@ export function BlogPostPage({ post }: { post: Post }) {
 
           <div className="text-[15px] md:text-base">{c.body.map(renderBlock)}</div>
 
-          {direction && (
+          {orders.length > 0 && (
             <div className="mt-8 rounded-xl border border-gold/25 bg-[var(--surface)]/60 p-5">
-              <p className="text-foreground/85">
-                Готовы заказать?{" "}
-                <Link
-                  to={`/${direction.slug}` as string}
-                  className="text-gold border-b border-gold/40 hover:border-gold transition-colors"
-                >
-                  Трансфер Астана — {direction.city}: цена и заказ →
-                </Link>
-              </p>
+              <p className="text-foreground/85">{ORDER_TITLE[locale]}</p>
+              <ul className="mt-2 space-y-1">
+                {orders.map((o) => (
+                  <li key={o.to}>
+                    <Link
+                      to={o.to}
+                      className="text-gold border-b border-gold/40 hover:border-gold transition-colors"
+                    >
+                      {o.label} →
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </div>
           )}
 
