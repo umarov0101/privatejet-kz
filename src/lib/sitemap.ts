@@ -24,7 +24,7 @@ type PageDef = {
 
 const STATIC_PAGES: PageDef[] = [
   { path: "/", changefreq: "weekly", priority: 1.0, lastmod: SITE_UPDATED },
-  { path: "/airport", changefreq: "monthly", priority: 0.9, lastmod: SITE_UPDATED },
+  { path: "/airport", changefreq: "monthly", priority: 0.9, lastmod: LANDINGS_UPDATED },
   { path: "/services", changefreq: "monthly", priority: 0.9, lastmod: SITE_UPDATED },
   { path: "/fleet", changefreq: "monthly", priority: 0.8, lastmod: SITE_UPDATED },
   { path: "/blog", changefreq: "weekly", priority: 0.7, lastmod: SITE_UPDATED },

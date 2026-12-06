@@ -4,10 +4,13 @@ import { wa } from "@/i18n/dictionaries";
 import { Reveal } from "@/components/site/Reveal";
 import { FinalCTA } from "@/components/site/FinalCTA";
 import airport from "@/assets/staria-airport-meet.webp";
+import { Link } from "@tanstack/react-router";
+import { AIRPORT_EXTRA } from "@/content/airport-extra";
 
 export function AirportPage() {
   const { t, locale } = useLocale();
   const p = t.airportPage;
+  const x = AIRPORT_EXTRA[locale];
 
   const faqSchema = JSON.stringify({
     "@context": "https://schema.org",
@@ -84,6 +87,40 @@ export function AirportPage() {
         </div>
       </section>
 
+      {/* Prices */}
+      <section className="py-16 md:py-20 bg-background">
+        <div className="max-w-4xl mx-auto px-5 md:px-10">
+          <Reveal>
+            <h2 className="font-display text-3xl md:text-4xl mb-8">{x.priceTitle}</h2>
+          </Reveal>
+          <div className="overflow-x-auto rounded-xl border border-gold/15">
+            <table className="w-full text-sm">
+              <thead>
+                <tr className="bg-[var(--surface)]">
+                  {x.priceHead.map((h) => (
+                    <th
+                      key={h}
+                      className="text-left font-display text-gold px-4 py-3 border-b border-gold/15"
+                    >
+                      {h}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {x.priceRows.map((r) => (
+                  <tr key={r[0]} className="border-b border-gold/10 last:border-0">
+                    <td className="px-4 py-3 text-foreground/80">{r[0]}</td>
+                    <td className="px-4 py-3 text-foreground/90 whitespace-nowrap">{r[1]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs text-foreground/55 leading-relaxed">{x.priceNote}</p>
+        </div>
+      </section>
+
       {/* Includes */}
       <section className="py-16 md:py-20 bg-background">
         <div className="max-w-4xl mx-auto px-5 md:px-10">
@@ -103,6 +140,22 @@ export function AirportPage() {
         </div>
       </section>
 
+      {/* Details */}
+      <section className="pb-16 md:pb-20 bg-background">
+        <div className="max-w-3xl mx-auto px-5 md:px-10 text-[15px] md:text-base">
+          {x.sections.map((b) => (
+            <div key={b.h2}>
+              <h2 className="font-display text-2xl md:text-3xl mt-10 mb-4 leading-tight">{b.h2}</h2>
+              {b.paragraphs.map((t2) => (
+                <p key={t2} className="text-foreground/80 leading-relaxed mb-5">
+                  {t2}
+                </p>
+              ))}
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* FAQ */}
       <section className="py-16 md:py-20 bg-[var(--surface)]">
         <div className="max-w-3xl mx-auto px-5 md:px-10">
@@ -113,12 +166,31 @@ export function AirportPage() {
             {p.faq.map((item, i) => (
               <Reveal key={i} delay={i * 60}>
                 <div className="p-6 rounded-2xl border border-gold/15 bg-background">
-                  <div className="font-display text-lg text-gold mb-2">{item.q}</div>
+                  <h3 className="font-display text-lg text-gold mb-2">{item.q}</h3>
                   <p className="text-sm text-foreground/70 leading-relaxed">{item.a}</p>
                 </div>
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Routes */}
+      <section className="py-14 md:py-16 bg-background">
+        <div className="max-w-4xl mx-auto px-5 md:px-10">
+          <h2 className="font-display text-2xl md:text-3xl mb-6">{x.routesTitle}</h2>
+          <ul className="grid sm:grid-cols-2 md:grid-cols-3 gap-3">
+            {x.routes.map((r) => (
+              <li key={r.to}>
+                <Link
+                  to={r.to}
+                  className="block h-full rounded-xl border border-gold/15 bg-[var(--surface)] px-4 py-3 text-sm text-foreground/85 hover:border-gold/40 hover:text-gold transition-colors"
+                >
+                  {r.label} →
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

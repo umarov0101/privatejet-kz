@@ -6,7 +6,7 @@ import { airportServiceLd, breadcrumbLd } from "@/lib/schema";
 export const Route = createFileRoute("/airport")({
   head: () => {
     const base = seo({
-      title: "Трансфер из аэропорта NQZ Астана — встреча | Private Jet KZ",
+      title: "Трансфер из аэропорта Астаны NQZ от 25 000 ₸ | Private Jet KZ",
       description:
         "VIP-трансфер из аэропорта Астаны (NQZ) на Hyundai Staria LUXE. Водитель встретит с именной табличкой, поможет с багажом. Отслеживаем рейс, ожидание до 60 мин бесплатно. Работаем 24/7. От 25 000 ₸.",
       ogTitle: "Трансфер из аэропорта NQZ Астана — Private Jet KZ",
