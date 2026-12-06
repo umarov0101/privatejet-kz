@@ -49,7 +49,7 @@ export function Hero() {
       {/* Content */}
       <div className="relative h-full max-w-7xl mx-auto px-5 md:px-10 flex flex-col justify-end pb-16 md:pb-24 pt-24">
         <h1 className="font-display text-[clamp(2.25rem,7.5vw,8rem)] leading-[0.95] tracking-tight max-w-5xl">
-          <span className="block">{t.hero.title1}</span>
+          <span className="block">{t.hero.title1}</span>{" "}
           <span className="block gradient-gold-text">{t.hero.title2}</span>
         </h1>
         <p className="mt-6 md:mt-8 max-w-xl text-base md:text-lg text-foreground/75">
