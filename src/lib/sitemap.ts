@@ -4,6 +4,7 @@ import { LOCALES, type Locale } from "../i18n/dictionaries";
 import { allPosts } from "./blog";
 import { allDirections } from "../content/directions";
 import { directionLocales } from "../content/directions-i18n";
+import { allLandings } from "../content/landings";
 
 // hreflang-коды (казахский = kk)
 const HREFLANG: Record<Locale, string> = { ru: "ru", kz: "kk", en: "en" };
@@ -102,6 +103,11 @@ export function buildSitemap(): string {
     for (const locale of locales) {
       entries.push(urlEntry(`/${d.slug}`, locale, LANDINGS_UPDATED, "monthly", 0.8, locales));
     }
+  }
+
+  // Коммерческие посадочные услуг (RU, без локалей)
+  for (const l of allLandings()) {
+    entries.push(urlSimple(`/${l.slug}`, LANDINGS_UPDATED, "monthly", "0.9"));
   }
 
   return `<?xml version="1.0" encoding="UTF-8"?>

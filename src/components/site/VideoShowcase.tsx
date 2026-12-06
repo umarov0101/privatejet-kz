@@ -9,12 +9,20 @@ import { Play, X } from "lucide-react";
 // Короткая ссылка https://youtu.be/ABC123xyz  →  id: "ABC123xyz"
 // Блок появляется на сайте только когда тут есть хотя бы один ролик.
 // Ролики на русском — показываем на RU и KZ страницах (не на EN).
-const VIDEOS: { id: string; title: string }[] = [
-  { id: "56csF7W4tEg", title: "VIP-трансфер на Hyundai Staria LUXE" },
-  { id: "qL-DUnUerGw", title: "Встреча в аэропорту Астаны" },
-  { id: "h9mKXloR4t0", title: "Салон Staria LUXE изнутри" },
-  { id: "cv4cy8lyYmk", title: "Поездка по Астане" },
-  { id: "EJAi1ESlmrg", title: "VIP-трансфер по Астане" },
+const VIDEOS: { id: string; title: string; titleKz: string }[] = [
+  {
+    id: "56csF7W4tEg",
+    title: "VIP-трансфер на Hyundai Staria LUXE",
+    titleKz: "Hyundai Staria LUXE-тегі VIP трансфер",
+  },
+  {
+    id: "qL-DUnUerGw",
+    title: "Встреча в аэропорту Астаны",
+    titleKz: "Астана әуежайында қарсы алу",
+  },
+  { id: "h9mKXloR4t0", title: "Салон Staria LUXE изнутри", titleKz: "Staria LUXE салоны іштен" },
+  { id: "cv4cy8lyYmk", title: "Поездка по Астане", titleKz: "Астана бойынша сапар" },
+  { id: "EJAi1ESlmrg", title: "VIP-трансфер по Астане", titleKz: "Астана бойынша VIP трансфер" },
 ];
 
 export function VideoShowcase() {
@@ -59,14 +67,14 @@ export function VideoShowcase() {
               <button
                 type="button"
                 onClick={() => setActive(v.id)}
-                aria-label={v.title}
+                aria-label={locale === "kz" ? v.titleKz : v.title}
                 className="relative aspect-[9/16] w-full rounded-2xl overflow-hidden border border-gold/15 bg-[var(--surface)] group block"
               >
                 <img
                   src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`}
                   width={480}
                   height={360}
-                  alt={v.title}
+                  alt={locale === "kz" ? v.titleKz : v.title}
                   loading="lazy"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
@@ -76,7 +84,7 @@ export function VideoShowcase() {
                 </span>
                 {v.title && (
                   <span className="absolute bottom-0 left-0 right-0 p-4 text-left text-sm font-display bg-gradient-to-t from-background/90 to-transparent">
-                    {v.title}
+                    {locale === "kz" ? v.titleKz : v.title}
                   </span>
                 )}
               </button>

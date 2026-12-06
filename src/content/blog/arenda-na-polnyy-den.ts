@@ -15,6 +15,7 @@ export const arendaNaPolnyyDen: Post = {
     "arenda-staria-bez-voditelya",
   ],
   service: "services",
+  orderSlugs: ["miniven-s-voditelem", "arenda-hyundai-staria"],
   t: {
     ru: {
       title: "Аренда авто на полный день (12 часов) в Астане с водителем",

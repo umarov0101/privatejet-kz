@@ -15,9 +15,10 @@ export const pochasovayaArendaMinivena: Post = {
     "vstrecha-delegaciy-korporativnyy-transfer",
   ],
   service: "services",
+  orderSlugs: ["miniven-s-voditelem", "arenda-hyundai-staria"],
   t: {
     ru: {
-      title: "Почасовая аренда минивэна с водителем в Астане",
+      title: "Почасовая аренда или разовый трансфер: что выгоднее",
       tldr: "Почасовая аренда Hyundai Staria LUXE с водителем в Астане — от 15 000 ₸/час, минимум 3 часа. Машина и водитель в вашем распоряжении: любой маршрут, остановки и ожидание включены. Выгодно, когда за день несколько точек; для одной поездки дешевле трансфер от 25 000 ₸.",
       description:
         "Почасовая аренда Hyundai Staria LUXE с водителем в Астане — от 15 000 ₸/час, минимум 3 часа. Когда почасовой формат выгоднее трансфера.",

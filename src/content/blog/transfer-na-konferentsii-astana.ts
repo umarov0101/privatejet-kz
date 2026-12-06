@@ -15,6 +15,7 @@ export const transferNaKonferentsiiAstana: Post = {
     "arenda-na-polnyy-den",
   ],
   service: "services",
+  orderSlugs: ["vstrecha-delegaciy", "miniven-s-voditelem"],
   t: {
     ru: {
       title: "Трансфер на конференции и мероприятия в Астане",

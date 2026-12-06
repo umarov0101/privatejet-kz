@@ -1,4 +1,5 @@
 import { useLocale } from "@/i18n/context";
+import { PHOTOS } from "@/content/images";
 import { wa } from "@/i18n/dictionaries";
 import heroImg from "@/assets/hero-staria-astana.webp";
 import hero768 from "@/assets/hero-staria-astana-768.webp";
@@ -7,7 +8,7 @@ import { useEffect, useRef, useState } from "react";
 import { MagneticButton } from "./MagneticButton";
 
 export function Hero() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const ref = useRef<HTMLDivElement | null>(null);
   const [progress, setProgress] = useState(0);
 
@@ -36,7 +37,7 @@ export function Hero() {
           sizes="100vw"
           width={1536}
           height={1024}
-          alt="Hyundai Staria LUXE для VIP-трансфера в Астане"
+          alt={PHOTOS.hero.alt[locale]}
           className="w-full h-full object-cover"
           fetchPriority="high"
         />

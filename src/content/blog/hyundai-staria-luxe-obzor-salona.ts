@@ -15,6 +15,7 @@ export const hyundaiStariaLuxeObzorSalona: Post = {
     "vstrecha-delegaciy-korporativnyy-transfer",
   ],
   service: "fleet",
+  orderSlugs: ["arenda-hyundai-staria"],
   t: {
     ru: {
       title: "Hyundai Staria LUXE: обзор салона и комплектации",

@@ -1,10 +1,11 @@
 import { useLocale } from "@/i18n/context";
+import { PHOTOS } from "@/content/images";
 import { useEffect, useRef, useState } from "react";
 import interior from "@/assets/staria-interior-captain.webp";
 import detail from "@/assets/staria-interior-rear.webp";
 
 export function InteriorZoom() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const ref = useRef<HTMLDivElement | null>(null);
   const [p, setP] = useState(0);
 
@@ -29,7 +30,7 @@ export function InteriorZoom() {
           src={interior}
           width={1400}
           height={1050}
-          alt="Салон Hyundai Staria LUXE для VIP-трансфера в Астане"
+          alt={PHOTOS.interiorCaptain.alt[locale]}
           className="absolute inset-0 w-full h-full object-cover will-change-transform"
           style={{ transform: `scale(${1 + p * 0.4})` }}
         />
@@ -38,7 +39,7 @@ export function InteriorZoom() {
           src={detail}
           width={1400}
           height={1050}
-          alt="Деталь интерьера Hyundai Staria LUXE"
+          alt={PHOTOS.interiorRear.alt[locale]}
           className="hidden md:block absolute right-10 bottom-10 w-72 lg:w-96 aspect-[3/2] object-cover rounded-xl border border-gold/30 shadow-luxe will-change-transform"
           style={{
             transform: `translateY(${(1 - p) * 80}px)`,

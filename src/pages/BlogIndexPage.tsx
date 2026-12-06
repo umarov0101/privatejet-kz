@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useLocale } from "@/i18n/context";
+import { photoAltBySrc } from "@/content/images";
 import { withLocale } from "@/i18n/path";
 import { Reveal } from "@/components/site/Reveal";
 import { FinalCTA } from "@/components/site/FinalCTA";
@@ -48,7 +49,7 @@ export function BlogIndexPage() {
                         src={p.image}
                         width={p.imageWidth}
                         height={p.imageHeight}
-                        alt={c.title}
+                        alt={photoAltBySrc(p.image, locale) ?? c.title}
                         loading="lazy"
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                       />

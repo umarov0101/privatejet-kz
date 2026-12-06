@@ -2,6 +2,7 @@ import { createContext, useContext, useEffect, useMemo, type ReactNode } from "r
 import { useLocation, useNavigate } from "@tanstack/react-router";
 import { dictionaries, type Dict, type Locale } from "./dictionaries";
 import { localeFromPath, stripLocale, withLocale } from "./path";
+import { pageLocales } from "@/lib/page-locales";
 
 type Ctx = {
   locale: Locale;
@@ -26,7 +27,9 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
   // Переключение языка = переход на тот же раздел в другом языковом разделе
   const setLocale = (l: Locale) => {
     const base = stripLocale(pathname);
-    navigate({ to: withLocale(l, base) });
+    // Если страницы нет на выбранном языке — ведём на главную этого языка, а не на 404
+    const target = pageLocales(base).includes(l) ? base : "/";
+    navigate({ to: withLocale(l, target) });
   };
 
   const value = useMemo(() => ({ locale, setLocale, t: dictionaries[locale] }), [locale, pathname]);

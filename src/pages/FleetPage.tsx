@@ -1,4 +1,5 @@
 import { useLocale } from "@/i18n/context";
+import { PHOTOS, type PhotoKey } from "@/content/images";
 import { Reveal } from "@/components/site/Reveal";
 import { FinalCTA } from "@/components/site/FinalCTA";
 import interior from "@/assets/staria-interior-captain.webp";
@@ -12,15 +13,15 @@ import real4 from "@/assets/fleet-real-4.webp";
 import real5 from "@/assets/fleet-real-5.webp";
 
 const REAL_PHOTOS = [
-  { src: real1, caption: "VIP-терминал T1 · Ночной рейс" },
-  { src: real2, caption: "Rixos Borovoye · Встреча гостей" },
-  { src: real3, caption: "Назарбаев Университет · Астана" },
-  { src: real4, caption: "Saltanat Saray · Кортеж" },
-  { src: real5, caption: "Терминал бизнес-авиации · Астана" },
+  { src: real1, key: "fleetT1", caption: "VIP-терминал T1 · Ночной рейс" },
+  { src: real2, key: "fleetRixos", caption: "Rixos Borovoye · Встреча гостей" },
+  { src: real3, key: "fleetNu", caption: "Назарбаев Университет · Астана" },
+  { src: real4, key: "fleetSaltanat", caption: "Saltanat Saray · Кортеж" },
+  { src: real5, key: "fleetBizAviation", caption: "Терминал бизнес-авиации · Астана" },
 ];
 
 export function FleetPage() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const f = t.fleetPage;
   return (
     <>
@@ -39,7 +40,7 @@ export function FleetPage() {
                 src={heroFleet}
                 width={1536}
                 height={1024}
-                alt="Hyundai Staria LUXE в Астане"
+                alt={PHOTOS.hero.alt[locale]}
                 className="w-full h-full object-cover object-center"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-background/50 via-transparent to-transparent" />
@@ -74,7 +75,7 @@ export function FleetPage() {
                 <div className="group relative aspect-[4/3] rounded-xl overflow-hidden border border-gold/15 hover:border-gold/40 transition-colors bg-[var(--surface)]">
                   <img
                     src={p.src}
-                    alt={p.caption}
+                    alt={PHOTOS[p.key as PhotoKey].alt[locale]}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />
@@ -87,15 +88,15 @@ export function FleetPage() {
               </Reveal>
             ))}
             {[
-              { src: interior, caption: "Капитанские кресла · Салон" },
-              { src: detail, caption: "Аэропорт NQZ · Флот" },
-              { src: front, caption: "Hyundai Staria LUXE · Астана" },
+              { src: interior, key: "interiorCaptain", caption: "Капитанские кресла · Салон" },
+              { src: detail, key: "airportFleet", caption: "Аэропорт NQZ · Флот" },
+              { src: front, key: "headlights", caption: "Hyundai Staria LUXE · Астана" },
             ].map((p, i) => (
               <Reveal key={`int-${i}`} delay={(5 + i) * 60}>
                 <div className="group relative aspect-[4/3] rounded-xl overflow-hidden border border-gold/15 hover:border-gold/40 transition-colors bg-[var(--surface)]">
                   <img
                     src={p.src}
-                    alt={p.caption}
+                    alt={PHOTOS[p.key as PhotoKey].alt[locale]}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     loading="lazy"
                   />

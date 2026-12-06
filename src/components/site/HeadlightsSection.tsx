@@ -1,9 +1,10 @@
 import { useLocale } from "@/i18n/context";
+import { PHOTOS } from "@/content/images";
 import { useEffect, useRef, useState } from "react";
 import headlightsImg from "@/assets/staria-front-headlights.webp";
 
 export function HeadlightsSection() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const ref = useRef<HTMLDivElement | null>(null);
   const [on, setOn] = useState(false);
 
@@ -26,7 +27,7 @@ export function HeadlightsSection() {
             src={headlightsImg}
             width={1536}
             height={1024}
-            alt="Фары Hyundai Staria LUXE"
+            alt={PHOTOS.headlights.alt[locale]}
             className={`w-full h-full object-cover transition-all duration-[2000ms] ${
               on ? "brightness-100" : "brightness-50"
             }`}

@@ -7,6 +7,7 @@ import { wa } from "@/i18n/dictionaries";
 import { getPost } from "@/lib/blog";
 import type { Block, Post } from "@/lib/blog";
 import { orderLink } from "@/lib/order-links";
+import { photoAltBySrc } from "@/content/images";
 
 const SERVICE_LINKS: Record<
   NonNullable<Post["service"]>,
@@ -176,7 +177,7 @@ export function BlogPostPage({ post }: { post: Post }) {
                 src={post.image}
                 width={post.imageWidth}
                 height={post.imageHeight}
-                alt={c.title}
+                alt={photoAltBySrc(post.image, locale) ?? c.title}
                 className="w-full h-full object-cover"
               />
             </div>
@@ -251,7 +252,7 @@ export function BlogPostPage({ post }: { post: Post }) {
                           src={rp.image}
                           width={rp.imageWidth}
                           height={rp.imageHeight}
-                          alt={rc.title}
+                          alt={photoAltBySrc(rp.image, locale) ?? rc.title}
                           loading="lazy"
                           className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                         />

@@ -15,9 +15,10 @@ export const arendaStariaBezVoditelya: Post = {
     "pochasovaya-arenda-minivena",
   ],
   service: "services",
+  orderSlugs: ["arenda-hyundai-staria"],
   t: {
     ru: {
-      title: "Аренда Hyundai Staria без водителя в Астане: цены и залог",
+      title: "Аренда Staria без водителя: залог, документы и лимит пробега",
       tldr: "Аренда Hyundai Staria без водителя в Астане — от 80 000 ₸/сутки, от 3 суток 75 000 ₸, от 10 суток 69 000 ₸. Залог 50 000 ₸, лимит 200 км/сутки. Нужны права, возраст от 21 года и стаж от 3 лет. Машина на 8–11 мест.",
       description:
         "Сколько стоит аренда Hyundai Staria без водителя в Астане: стаж, залог, лимит пробега. Цены от 80 000 ₸/сутки, скидки от 3 и 10 суток.",

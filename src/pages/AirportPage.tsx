@@ -1,11 +1,12 @@
 import { useLocale } from "@/i18n/context";
+import { PHOTOS } from "@/content/images";
 import { wa } from "@/i18n/dictionaries";
 import { Reveal } from "@/components/site/Reveal";
 import { FinalCTA } from "@/components/site/FinalCTA";
 import airport from "@/assets/staria-airport-meet.webp";
 
 export function AirportPage() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const p = t.airportPage;
 
   const faqSchema = JSON.stringify({
@@ -53,7 +54,7 @@ export function AirportPage() {
                   src={airport}
                   width={1536}
                   height={1024}
-                  alt="Встреча в аэропорту NQZ Астана — Hyundai Staria LUXE"
+                  alt={PHOTOS.airportMeet.alt[locale]}
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-background/50 to-transparent" />

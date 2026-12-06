@@ -2,9 +2,15 @@ import { useLocale } from "@/i18n/context";
 import { Reveal } from "@/components/site/Reveal";
 import { FinalCTA } from "@/components/site/FinalCTA";
 import { wa } from "@/i18n/dictionaries";
+import { Link } from "@tanstack/react-router";
+import { DIRECTION_LINKS, SERVICE_LINKS } from "@/content/nav-links";
 
 export function ServicesPage() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
+  // Ссылки на отдельные страницы услуг и хаб направлений (без самой /services и дублей)
+  const pages = [...SERVICE_LINKS[locale], ...DIRECTION_LINKS[locale].slice(-1)].filter(
+    (p, i, arr) => !p.to.endsWith("/services") && arr.findIndex((x) => x.to === p.to) === i,
+  );
   const s = t.servicesPage;
   return (
     <>
@@ -16,6 +22,18 @@ export function ServicesPage() {
             </div>
             <h1 className="font-display text-5xl md:text-7xl leading-[1.02]">{s.title}</h1>
             <p className="mt-6 max-w-xl text-foreground/70 text-lg">{s.sub}</p>
+            <ul className="mt-8 flex flex-wrap gap-2">
+              {pages.map((p) => (
+                <li key={p.to}>
+                  <Link
+                    to={p.to}
+                    className="inline-block rounded-full border border-gold/25 px-4 py-2 text-sm text-foreground/85 hover:border-gold hover:text-gold transition-colors"
+                  >
+                    {p.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </Reveal>
         </div>
       </section>

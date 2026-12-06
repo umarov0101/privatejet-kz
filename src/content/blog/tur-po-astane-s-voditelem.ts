@@ -15,6 +15,7 @@ export const turPoAstaneSVoditelem: Post = {
     "detskoe-kreslo-transfer-astana",
   ],
   service: "services",
+  orderSlugs: ["miniven-s-voditelem"],
   t: {
     ru: {
       title: "Тур по Астане с водителем на целый день: маршрут и цена",

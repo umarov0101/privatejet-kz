@@ -11,6 +11,7 @@ import { AstanaTour } from "@/components/site/AstanaTour";
 import { Reviews } from "@/components/site/Reviews";
 import { VideoShowcase } from "@/components/site/VideoShowcase";
 import { FAQ } from "@/components/site/FAQ";
+import { PopularLinks } from "@/components/site/PopularLinks";
 import { Booking } from "@/components/site/Booking";
 import { FinalCTA } from "@/components/site/FinalCTA";
 
@@ -28,6 +29,7 @@ export function HomePage() {
       <InteriorZoom />
       <AstanaTour />
       <AirportSection />
+      <PopularLinks />
       <Reviews />
       <FAQ />
       <Booking />

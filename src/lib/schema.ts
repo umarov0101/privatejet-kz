@@ -3,6 +3,7 @@ import { withLocale } from "@/i18n/path";
 import { ADDRESS_STREET_RU, type Locale } from "@/i18n/dictionaries";
 import type { Post } from "./blog";
 import type { Direction } from "@/content/directions";
+import type { Landing } from "@/content/landings";
 import { getDirectionText, KM_RATE } from "@/content/directions-i18n";
 
 const ORG_ID = `${SITE_URL}/#organization`;
@@ -445,5 +446,48 @@ export function directionsHubBreadcrumbLd(locale: Locale = "ru"): string {
   return crumbsLd(locale, [
     crumb(locale, HOME_LABEL[locale], "/"),
     crumb(locale, DIRECTIONS_LABEL[locale], "/directions"),
+  ]);
+}
+
+// ---------- Коммерческие посадочные услуг (RU) ----------
+
+export function landingServiceLd(page: Landing): string {
+  const url = `${SITE_URL}/${page.slug}`;
+  const ld: Record<string, unknown> = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: page.h1,
+    serviceType: page.serviceType,
+    provider: { "@type": "LocalBusiness", "@id": BUSINESS_ID, name: "Private Jet KZ" },
+    areaServed: { "@type": "City", name: "Астана" },
+    description: page.description,
+    url,
+  };
+  if (page.offer) {
+    ld.offers = {
+      "@type": "Offer",
+      price: page.offer.price,
+      priceCurrency: "KZT",
+      url,
+      ...(page.offer.unit
+        ? {
+            priceSpecification: {
+              "@type": "UnitPriceSpecification",
+              price: page.offer.price,
+              priceCurrency: "KZT",
+              unitText: page.offer.unit,
+            },
+          }
+        : {}),
+    };
+  }
+  return JSON.stringify(ld);
+}
+
+export function landingBreadcrumbLd(page: Landing): string {
+  return crumbsLd("ru", [
+    crumb("ru", HOME_LABEL.ru, "/"),
+    crumb("ru", PAGE_LABEL.services.ru, "/services"),
+    crumb("ru", page.name, `/${page.slug}`),
   ]);
 }

@@ -2,6 +2,7 @@ import type { Locale } from "@/i18n/dictionaries";
 import { withLocale } from "@/i18n/path";
 import { getDirection } from "@/content/directions";
 import { directionLocales, getDirectionText } from "@/content/directions-i18n";
+import { getLanding } from "@/content/landings";
 
 export type OrderLink = { to: string; label: string };
 
@@ -21,6 +22,10 @@ export function orderLink(slug: string, locale: Locale): OrderLink | null {
     if (!directionLocales(dir).includes(locale)) return null;
     const tx = getDirectionText(dir, locale);
     return { to: withLocale(locale, `/${slug}`), label: DIRECTION_LABEL[locale](tx.city) };
+  }
+  const landing = getLanding(slug);
+  if (landing && locale === "ru") {
+    return { to: `/${slug}`, label: `${landing.name}: цены и заказ` };
   }
   return null;
 }

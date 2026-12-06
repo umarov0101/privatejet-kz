@@ -15,6 +15,7 @@ export const nochnoyTransferVAstane: Post = {
     "pochasovaya-arenda-minivena",
   ],
   service: "airport",
+  orderSlugs: ["transfer-vokzal-nurly-zhol"],
   t: {
     ru: {
       title: "Ночной трансфер в Астане: как заказать в любое время",

@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useLocale } from "@/i18n/context";
+import { PHOTOS } from "@/content/images";
 import { withLocale } from "@/i18n/path";
 import { Reveal } from "./Reveal";
 import airport from "@/assets/staria-airport-meet.webp";
@@ -15,7 +16,7 @@ export function AirportSection() {
               src={airport}
               width={1536}
               height={1024}
-              alt="Встреча в аэропорту NQZ Астана"
+              alt={PHOTOS.airportMeet.alt[locale]}
               className="w-full h-full object-cover"
               loading="lazy"
             />

@@ -104,3 +104,8 @@ export const PHOTOS = {
 } as const;
 
 export type PhotoKey = keyof typeof PHOTOS;
+
+/** Описательный alt по URL картинки (для обложек блога); undefined — если фото нет в реестре. */
+export function photoAltBySrc(src: string, locale: Locale): string | undefined {
+  return Object.values(PHOTOS).find((p) => p.src === src)?.alt[locale];
+}

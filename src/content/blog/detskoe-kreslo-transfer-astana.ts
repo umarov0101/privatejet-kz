@@ -11,6 +11,7 @@ export const detskoeKresloTransferAstana: Post = {
   minutes: 4,
   related: ["svadebnyy-kortezh-astana", "tur-po-astane-s-voditelem", "arenda-na-polnyy-den"],
   service: "services",
+  orderSlugs: ["miniven-s-voditelem"],
   t: {
     ru: {
       title: "Трансфер с детским креслом в Астане: как заказать",

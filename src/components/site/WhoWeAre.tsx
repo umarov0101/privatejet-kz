@@ -1,10 +1,11 @@
 import { useLocale } from "@/i18n/context";
+import { PHOTOS } from "@/content/images";
 import { useEffect, useRef, useState } from "react";
 import sideOpen from "@/assets/staria-side-open.webp";
 import interior from "@/assets/staria-interior-captain.webp";
 
 export function WhoWeAre() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   const ref = useRef<HTMLDivElement | null>(null);
   const [progress, setProgress] = useState(0);
 
@@ -50,7 +51,7 @@ export function WhoWeAre() {
               src={interior}
               width={1400}
               height={1050}
-              alt="Капитанские кресла в салоне Hyundai Staria LUXE"
+              alt={PHOTOS.interiorCaptain.alt[locale]}
               className="absolute inset-0 w-full h-full object-cover"
             />
             <div
@@ -66,7 +67,7 @@ export function WhoWeAre() {
               src={sideOpen}
               width={1536}
               height={1024}
-              alt="Hyundai Staria LUXE с открытой боковой дверью"
+              alt={PHOTOS.sideOpen.alt[locale]}
               className="absolute inset-0 w-full h-full object-cover will-change-transform"
               style={{
                 transform: `translateX(${doorShift * 115}%)`,

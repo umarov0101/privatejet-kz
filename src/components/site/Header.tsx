@@ -58,7 +58,7 @@ export function Header() {
           {nav.map((n) => (
             <Link
               key={n.to}
-              to={n.to === "/directions" ? n.to : withLocale(locale, n.to)}
+              to={n.to === "/directions" && locale === "en" ? n.to : withLocale(locale, n.to)}
               className="text-sm tracking-wide text-foreground/80 hover:text-gold transition-colors relative after:absolute after:left-0 after:-bottom-1.5 after:h-px after:w-full after:bg-gold after:scale-x-0 hover:after:scale-x-100 after:transition-transform after:origin-left"
               activeProps={{ className: "text-gold" }}
             >
@@ -107,7 +107,7 @@ export function Header() {
           {nav.map((n) => (
             <Link
               key={n.to}
-              to={n.to === "/directions" ? n.to : withLocale(locale, n.to)}
+              to={n.to === "/directions" && locale === "en" ? n.to : withLocale(locale, n.to)}
               className="text-base text-foreground/80"
               activeProps={{ className: "text-gold" }}
             >

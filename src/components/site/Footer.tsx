@@ -4,6 +4,7 @@ import { withLocale } from "@/i18n/path";
 import { PHONE, TEL, wa } from "@/i18n/dictionaries";
 import logo from "@/assets/logo-opt.png";
 import { Instagram, Youtube } from "lucide-react";
+import { LINKS_TITLE, SERVICE_LINKS } from "@/content/nav-links";
 
 const INSTAGRAM_URL = "https://www.instagram.com/private_jet.kz";
 const YOUTUBE_URL = "https://www.youtube.com/channel/UCAAx3YHdlbb7GMpiIXscRwA";
@@ -20,7 +21,7 @@ export function Footer() {
   ] as const;
   return (
     <footer className="border-t border-gold/15 bg-[var(--surface)]">
-      <div className="max-w-7xl mx-auto px-5 md:px-10 py-14 grid md:grid-cols-3 gap-10">
+      <div className="max-w-7xl mx-auto px-5 md:px-10 py-14 grid md:grid-cols-4 gap-10">
         <div>
           <div className="flex items-center gap-3">
             <img src={logo} width={200} height={200} alt="Private Jet KZ" className="h-14 w-auto" />
@@ -38,9 +39,23 @@ export function Footer() {
             {nav.map((n) => (
               <li key={n.to}>
                 <Link
-                  to={n.to === "/directions" ? n.to : withLocale(locale, n.to)}
+                  to={n.to === "/directions" && locale === "en" ? n.to : withLocale(locale, n.to)}
                   className="text-foreground/80 hover:text-gold transition-colors"
                 >
+                  {n.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div>
+          <div className="text-xs uppercase tracking-[0.25em] text-gold mb-4">
+            {LINKS_TITLE[locale].services}
+          </div>
+          <ul className="space-y-2 text-sm">
+            {SERVICE_LINKS[locale].map((n) => (
+              <li key={n.to}>
+                <Link to={n.to} className="text-foreground/80 hover:text-gold transition-colors">
                   {n.label}
                 </Link>
               </li>
