@@ -1,14 +1,12 @@
 import { useLocale } from "@/i18n/context";
 import { Reveal } from "@/components/site/Reveal";
-import { PHONE, TEL, wa } from "@/i18n/dictionaries";
+import { ADDRESS_RU, PHONE, TEL, wa } from "@/i18n/dictionaries";
 import skyline from "@/assets/astana-skyline-night.webp";
 import { Instagram, Youtube } from "lucide-react";
 
 const INSTAGRAM_URL = "https://www.instagram.com/private_jet.kz";
 const YOUTUBE_URL = "https://www.youtube.com/channel/UCAAx3YHdlbb7GMpiIXscRwA";
-const MAP_SRC = `https://www.google.com/maps?q=${encodeURIComponent(
-  "Private Jet KZ, ул. Толе би 25/1, Астана",
-)}&z=15&output=embed`;
+const MAP_SRC = `https://www.google.com/maps?q=${encodeURIComponent(`Private Jet KZ, ${ADDRESS_RU}`)}&z=15&output=embed`;
 
 export function ContactPage() {
   const { t } = useLocale();
@@ -107,7 +105,7 @@ export function ContactPage() {
         <Reveal delay={400}>
           <div className="mt-10 overflow-hidden rounded-2xl border border-gold/20">
             <iframe
-              title="Private Jet KZ — Астана, ул. Толе би 25/1"
+              title={`Private Jet KZ — ${ADDRESS_RU}`}
               src={MAP_SRC}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

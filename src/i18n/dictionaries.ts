@@ -11,6 +11,10 @@ export const LOCALE_LABEL: Record<Locale, string> = {
 export const PHONE = "+7 708 938 08 00";
 export const PHONE_RAW = "77089380800";
 export const TEL = "+77089380800";
+
+/** Единый адрес офиса (RU) — используется в футере, контактах, карте и JSON-LD. */
+export const ADDRESS_STREET_RU = "ул. Толе би, 25/1";
+export const ADDRESS_RU = `${ADDRESS_STREET_RU}, Астана`;
 export const WA_BASE = `https://wa.me/${PHONE_RAW}`;
 
 export const wa = (text: string) => `${WA_BASE}?text=${encodeURIComponent(text)}`;
@@ -382,7 +386,7 @@ const ru: Dict = {
     city: "г. Астана, Казахстан",
     hours: "24/7",
     nav: "Навигация",
-    address: "ул. Толе би, 25/1, Астана",
+    address: ADDRESS_RU,
   },
   blog: {
     eyebrow: "Блог",
@@ -516,7 +520,7 @@ const ru: Dict = {
     cityTitle: "Город",
     cityValue: "Астана, Казахстан",
     addressTitle: "Адрес",
-    addressValue: "ул. Толе би, 25/1, Астана",
+    addressValue: ADDRESS_RU,
     manager: "Санат · менеджер",
   },
   airportPage: {

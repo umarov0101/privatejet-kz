@@ -21,7 +21,6 @@ const HREFLANG: Record<Locale, string> = {
 type SeoArgs = {
   title: string;
   description: string;
-  keywords?: string;
   ogTitle?: string;
   ogDescription?: string;
   /** Абсолютный URL для og:image / twitter:image (переопределяет дефолт из __root). */
@@ -41,7 +40,6 @@ type SeoArgs = {
 export function seo({
   title,
   description,
-  keywords,
   ogTitle,
   ogDescription,
   ogImage,
@@ -54,7 +52,6 @@ export function seo({
   const meta = [
     { title },
     { name: "description", content: description },
-    ...(keywords ? [{ name: "keywords", content: keywords }] : []),
     { property: "og:title", content: ogTitle ?? title },
     { property: "og:description", content: ogDescription ?? description },
     { property: "og:url", content: url },
@@ -91,7 +88,6 @@ export function seo({
 type SeoStandaloneArgs = {
   title: string;
   description: string;
-  keywords?: string;
   /** Полный путь от корня, напр. "/transfer-astana-omsk". */
   path: string;
   ogImage?: string;
@@ -101,12 +97,11 @@ type SeoStandaloneArgs = {
  * SEO для одноязычных (RU) страниц без hreflang-альтернатив — посадочные
  * под Яндекс на корне (нет kz/en-версий, поэтому self-canonical без alternate).
  */
-export function seoStandalone({ title, description, keywords, path, ogImage }: SeoStandaloneArgs) {
+export function seoStandalone({ title, description, path, ogImage }: SeoStandaloneArgs) {
   const url = `${SITE_URL}${path}`;
   const meta = [
     { title },
     { name: "description", content: description },
-    ...(keywords ? [{ name: "keywords", content: keywords }] : []),
     { property: "og:title", content: title },
     { property: "og:description", content: description },
     { property: "og:url", content: url },

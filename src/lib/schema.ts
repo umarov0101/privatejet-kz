@@ -1,6 +1,6 @@
 import { SITE_URL } from "./site";
 import { withLocale } from "@/i18n/path";
-import type { Locale } from "@/i18n/dictionaries";
+import { ADDRESS_STREET_RU, type Locale } from "@/i18n/dictionaries";
 import type { Post } from "./blog";
 import type { Direction } from "@/content/directions";
 
@@ -52,9 +52,8 @@ export const ORGANIZATION_GRAPH = JSON.stringify({
       parentOrganization: { "@id": ORG_ID },
       address: {
         "@type": "PostalAddress",
-        streetAddress: "ул. Толе би, 25/1",
+        streetAddress: ADDRESS_STREET_RU,
         addressLocality: "Астана",
-        addressRegion: "Акмолинская область",
         postalCode: "010000",
         addressCountry: "KZ",
       },

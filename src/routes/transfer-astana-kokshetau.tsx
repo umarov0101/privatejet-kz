@@ -11,7 +11,6 @@ export const Route = createFileRoute("/transfer-astana-kokshetau")({
     const base = seoStandalone({
       title: dir.title,
       description: dir.description,
-      keywords: dir.keywords,
       path: `/${dir.slug}`,
       ogImage: `${SITE_URL}${dir.image}`,
     });

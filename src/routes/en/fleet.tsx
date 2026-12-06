@@ -9,8 +9,6 @@ export const Route = createFileRoute("/en/fleet")({
       title: "Hyundai Staria LUXE Fleet in Astana — Private Jet KZ",
       description:
         "Five identical Hyundai Staria LUXE vans with captain's leather seats — our minivan-with-driver fleet for VIP transfer, chauffeur service and group transfer in Astana. Specs, equipment and interior photos.",
-      keywords:
-        "VIP transfer Hyundai Staria LUXE, minivan with driver Astana, group transfer Astana, chauffeur service Astana, VIP transfer Astana, private car service Astana, Hyundai Staria LUXE Astana",
       path: "/fleet",
       locale: "en",
     });

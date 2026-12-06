@@ -17,7 +17,6 @@ export type Direction = {
   city: string;
   title: string;
   description: string;
-  keywords: string;
   h1: string;
   image: string;
   imageWidth: number;
@@ -52,8 +51,6 @@ export const DIRECTIONS: Direction[] = [
     title: "Трансфер Астана — Омск: цена, время в пути | Private Jet KZ",
     description:
       "Трансфер Астана — Омск на Hyundai Staria LUXE с водителем: ~760 км, 9–11 часов в пути, от 200 ₸/км. Комфортная междугородняя поездка, заказ в WhatsApp.",
-    keywords:
-      "трансфер астана омск, трансфер омск астана, такси астана омск, междугородний трансфер астана",
     h1: "Трансфер Астана — Омск",
     image: imgHeadlights,
     imageWidth: 1536,
@@ -112,8 +109,6 @@ export const DIRECTIONS: Direction[] = [
     title: "Трансфер Астана — Боровое: цена и заказ | Private Jet KZ",
     description:
       "Трансфер Астана — Боровое (Бурабай) на Hyundai Staria LUXE: ~240 км, около 3 часов, от 200 ₸/км. Поездка с водителем и остановками, заказ в WhatsApp.",
-    keywords:
-      "трансфер астана боровое, трансфер боровое астана, такси астана боровое, трансфер астана бурабай",
     h1: "Трансфер Астана — Боровое (Бурабай)",
     image: imgHero,
     imageWidth: 1536,
@@ -158,8 +153,6 @@ export const DIRECTIONS: Direction[] = [
     title: "Трансфер Астана — Челябинск: цена, время | Private Jet KZ",
     description:
       "Трансфер Астана — Челябинск на Hyundai Staria LUXE: ~870 км, 12–14 часов, от 200 ₸/км. Междугородняя поездка с водителем через границу, заказ в WhatsApp.",
-    keywords:
-      "трансфер астана челябинск, трансфер челябинск астана, такси астана челябинск, междугородний трансфер",
     h1: "Трансфер Астана — Челябинск",
     image: imgSideOpen,
     imageWidth: 1536,
@@ -214,8 +207,6 @@ export const DIRECTIONS: Direction[] = [
     title: "Трансфер Астана — Караганда: цена и заказ | Private Jet KZ",
     description:
       "Трансфер Астана — Караганда на Hyundai Staria LUXE: ~220 км, 2,5–3 часа, от 200 ₸/км. Быстрая поездка с водителем, заказ в WhatsApp за 10 минут.",
-    keywords:
-      "трансфер астана караганда, трансфер караганда астана, такси астана караганда, междугородний трансфер",
     h1: "Трансфер Астана — Караганда",
     image: imgFleet1,
     imageWidth: 750,
@@ -260,8 +251,6 @@ export const DIRECTIONS: Direction[] = [
     title: "Трансфер Астана — Кокшетау: цена, время | Private Jet KZ",
     description:
       "Трансфер Астана — Кокшетау на Hyundai Staria LUXE: ~270 км, 3–3,5 часа, от 200 ₸/км. Поездка с водителем, по пути в Боровое, заказ в WhatsApp.",
-    keywords:
-      "трансфер астана кокшетау, трансфер кокшетау астана, такси астана кокшетау, междугородний трансфер",
     h1: "Трансфер Астана — Кокшетау",
     image: imgFleet2,
     imageWidth: 750,
@@ -306,8 +295,6 @@ export const DIRECTIONS: Direction[] = [
     title: "Трансфер Астана — Барнаул: цена и время | Private Jet KZ",
     description:
       "Трансфер Астана — Барнаул на Hyundai Staria LUXE: ~1000 км, 13–15 часов, от 200 ₸/км. Дальняя поездка с водителем через границу, заказ в WhatsApp.",
-    keywords:
-      "трансфер астана барнаул, трансфер барнаул астана, такси астана барнаул, междугородний трансфер",
     h1: "Трансфер Астана — Барнаул",
     image: imgFleet3,
     imageWidth: 563,
@@ -362,8 +349,6 @@ export const DIRECTIONS: Direction[] = [
     title: "Трансфер Астана — Магнитогорск: цена | Private Jet KZ",
     description:
       "Трансфер Астана — Магнитогорск на Hyundai Staria LUXE: ~760 км, 10–12 часов, от 200 ₸/км. Поездка с водителем через границу, заказ в WhatsApp.",
-    keywords:
-      "трансфер астана магнитогорск, трансфер магнитогорск астана, такси астана магнитогорск, междугородний трансфер",
     h1: "Трансфер Астана — Магнитогорск",
     image: imgFleet4,
     imageWidth: 750,
@@ -412,8 +397,6 @@ export const DIRECTIONS: Direction[] = [
     title: "Трансфер Астана — Павлодар: цена и заказ | Private Jet KZ",
     description:
       "Трансфер Астана — Павлодар на Hyundai Staria LUXE с водителем: ~440 км, 5–6 часов в пути, от 200 ₸/км. Комфортная межгородняя поездка, заказ в WhatsApp.",
-    keywords:
-      "трансфер астана павлодар, трансфер павлодар астана, такси астана павлодар, межгород астана павлодар",
     h1: "Трансфер Астана — Павлодар",
     image: imgAirportFleet,
     imageWidth: 900,
@@ -463,8 +446,6 @@ export const DIRECTIONS: Direction[] = [
     title: "Трансфер Астана — Петропавловск | Private Jet KZ",
     description:
       "Трансфер Астана — Петропавловск на Hyundai Staria LUXE: ~450 км, 5–6 часов, от 200 ₸/км. Поездка с водителем, по пути в Омск, заказ в WhatsApp.",
-    keywords:
-      "трансфер астана петропавловск, трансфер петропавловск астана, такси астана петропавловск, межгород астана петропавловск",
     h1: "Трансфер Астана — Петропавловск",
     image: imgInteriorDetail,
     imageWidth: 1400,
@@ -508,8 +489,6 @@ export const DIRECTIONS: Direction[] = [
     title: "Трансфер Астана — Костанай: цена и время | Private Jet KZ",
     description:
       "Трансфер Астана — Костанай на Hyundai Staria LUXE: ~570 км, 6,5–7 часов, от 200 ₸/км. Комфортная поездка с водителем, заказ в WhatsApp.",
-    keywords:
-      "трансфер астана костанай, трансфер костанай астана, такси астана костанай, межгород астана костанай",
     h1: "Трансфер Астана — Костанай",
     image: imgInteriorRear,
     imageWidth: 1400,

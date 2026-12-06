@@ -9,8 +9,6 @@ export const Route = createFileRoute("/contact")({
       title: "Контакты — VIP-трансфер в Астане | Private Jet KZ",
       description:
         "Закажите VIP-трансфер на Hyundai Staria LUXE в Астане. WhatsApp 24/7: +7 708 938 08 00. Быстрый ответ. Казахстан.",
-      keywords:
-        "контакты Private Jet KZ, заказать VIP трансфер Астана, WhatsApp трансфер Астана, телефон VIP трансфер Казахстан, трансфер аэропорт NQZ заказать",
       ogTitle: "Контакты — Private Jet KZ Астана",
       ogDescription:
         "Заказ VIP-трансфера в Астане на Hyundai Staria LUXE. WhatsApp 24/7: +7 708 938 08 00.",
