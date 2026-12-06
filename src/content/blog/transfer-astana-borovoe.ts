@@ -4,7 +4,7 @@ import cover from "@/assets/hero-staria-astana.webp";
 export const transferAstanaBorovoe: Post = {
   slug: "transfer-astana-borovoe",
   date: "2026-06-10",
-  updated: "2026-06-16",
+  updated: "2026-12-06",
   image: cover,
   imageWidth: 1536,
   imageHeight: 1024,
@@ -60,6 +60,31 @@ export const transferAstanaBorovoe: Post = {
             "Туда-обратно в один день — фиксируем сумму заранее.",
             "Полный день с ожиданием — удобно для съёмок, мероприятий и экскурсий.",
           ],
+        },
+        { type: "h2", text: "Поезд, автобус или VIP-трансфер: что выбрать" },
+        {
+          type: "p",
+          text: "В Боровое можно добраться тремя способами. Поезд из Астаны идёт до станции «Курорт Боровое» — оттуда до отелей ещё нужно доехать на такси. Автобусы ходят с автовокзала, часто с пересадкой в Щучинске. На машине дорога идёт по платной трассе А-1, а на въезде в национальный парк «Бурабай» взимается плата за посещение — суммы уточняйте на месте, они меняются.",
+        },
+        {
+          type: "table",
+          head: ["", "Поезд", "Автобус", "VIP-трансфер"],
+          rows: [
+            ["От двери до двери", "нет, до станции", "нет, до автовокзала", "да, до входа в отель"],
+            ["Расписание", "по графику поездов", "по графику рейсов", "когда удобно вам, 24/7"],
+            [
+              "Багаж и дети",
+              "несёте сами",
+              "несёте сами",
+              "водитель помогает, детское кресло бесплатно",
+            ],
+            ["Остановки в пути", "нет", "нет", "по вашему запросу"],
+            ["Комфорт", "вагон", "общий салон", "капитанские кресла, Wi-Fi, шторки"],
+          ],
+        },
+        {
+          type: "p",
+          text: "Поезд и автобус дешевле, если вы путешествуете один и налегке. Для семьи, компании из 4–6 человек, деловых гостей или поездки сразу из аэропорта VIP-трансфер удобнее: водитель забирает вас у двери или в зале прилёта и привозит прямо к отелю — без вокзалов, пересадок и поиска такси в посёлке.",
         },
         { type: "h2", text: "Как забронировать?" },
         {
@@ -130,6 +155,11 @@ export const transferAstanaBorovoe: Post = {
             "Күтумен толық күн — түсірілім, іс-шара және экскурсияға ыңғайлы.",
           ],
         },
+        { type: "h2", text: "Пойыз, автобус немесе VIP трансфер" },
+        {
+          type: "p",
+          text: "Пойыз Астанадан «Курорт Боровое» бекетіне дейін барады — одан қонақүйге таксимен жету керек. Автобустар автовокзалдан жүреді, жиі Щучинскіде ауысумен. Көлікпен жол ақылы А-1 трассасымен өтеді, «Бурабай» ұлттық паркіне кіру ақылы — сомасын орнында нақтылаңыз. VIP трансфер есіктен есікке дейін жеткізеді: жүргізуші сізді үйден немесе әуежайдан алып, тікелей қонақүйге апарады, жолда сіз қалаған жерде тоқтайды.",
+        },
         { type: "h2", text: "Қалай брондау керек?" },
         {
           type: "p",
@@ -198,6 +228,11 @@ export const transferAstanaBorovoe: Post = {
             "Same-day round trip — we fix the amount in advance.",
             "Full day with waiting — ideal for shoots, events and tours.",
           ],
+        },
+        { type: "h2", text: "Train, bus or VIP transfer" },
+        {
+          type: "p",
+          text: "The train from Astana runs to Kurort Borovoe station — from there you still need a taxi to your hotel. Buses leave from the bus station, often with a change in Shchuchinsk. By car, the route follows the A-1 toll road, and there is an entry fee for Burabay National Park — check the current amounts locally. A VIP transfer is door to door: your driver picks you up at home or at the airport and takes you straight to your hotel, with stops wherever you like.",
         },
         { type: "h2", text: "How to book?" },
         {

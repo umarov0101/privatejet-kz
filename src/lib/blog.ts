@@ -15,6 +15,10 @@ import { indriverAstanaBorovoe } from "@/content/blog/indriver-astana-borovoe";
 import { detskoeKresloTransferAstana } from "@/content/blog/detskoe-kreslo-transfer-astana";
 import { nochnoyTransferVAstane } from "@/content/blog/nochnoy-transfer-v-astane";
 import { transferNaKonferentsiiAstana } from "@/content/blog/transfer-na-konferentsii-astana";
+import { izAeroportaAstanyVCentr } from "@/content/blog/iz-aeroporta-astany-v-centr";
+import { izAeroportaNaVokzalNurlyZhol } from "@/content/blog/iz-aeroporta-na-vokzal-nurly-zhol";
+import { kakVybratVipMiniven } from "@/content/blog/kak-vybrat-vip-miniven";
+import { sedanIliMinivenVipTransfer } from "@/content/blog/sedan-ili-miniven-vip-transfer";
 
 // Блоки контента статьи — рендерятся в семантический HTML (h2/h3/p/ul/...).
 export type Block =
@@ -77,6 +81,10 @@ export const POSTS: Post[] = [
   detskoeKresloTransferAstana,
   nochnoyTransferVAstane,
   transferNaKonferentsiiAstana,
+  izAeroportaAstanyVCentr,
+  izAeroportaNaVokzalNurlyZhol,
+  kakVybratVipMiniven,
+  sedanIliMinivenVipTransfer,
 ];
 
 export function allPosts(): Post[] {
