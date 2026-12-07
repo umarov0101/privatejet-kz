@@ -1,13 +1,13 @@
 import type { Post } from "@/lib/blog";
-import cover from "@/assets/staria-side-open.webp";
+import cover from "@/assets/staria-airport-apron.webp";
 
 export const transferArtistovKoncerty: Post = {
   slug: "transfer-artistov-koncerty",
   date: "2026-12-07",
   updated: "2026-12-07",
   image: cover,
-  imageWidth: 1536,
-  imageHeight: 1024,
+  imageWidth: 1400,
+  imageHeight: 1050,
   minutes: 4,
   related: [
     "vstrecha-delegaciy-korporativnyy-transfer",

@@ -13,6 +13,11 @@ import imgInteriorCaptain from "@/assets/staria-interior-captain.webp";
 import imgInteriorDetail from "@/assets/staria-interior-detail.webp";
 import imgInteriorReal from "@/assets/staria-interior-real.webp";
 import imgInteriorRear from "@/assets/staria-interior-rear.webp";
+import imgAirportApron from "@/assets/staria-airport-apron.webp";
+import imgVipTerminal from "@/assets/staria-vip-terminal.webp";
+import imgHotelEntrance from "@/assets/staria-hotel-entrance.webp";
+import imgRestaurantBusiness from "@/assets/staria-restaurant-business.webp";
+import imgAstanaCity from "@/assets/staria-astana-city.webp";
 
 /**
  * Реестр смысловых фотографий: файл, размеры и описательный alt на трёх языках.
@@ -100,6 +105,31 @@ export const PHOTOS = {
     ru: "Кожаные кресла и задний диван в салоне Hyundai Staria LUXE",
     kz: "Hyundai Staria LUXE салонындағы былғары креслолар мен артқы диван",
     en: "Leather seats and rear bench in the Hyundai Staria LUXE cabin",
+  }),
+  airportApron: photo(imgAirportApron, 1400, 1050, {
+    ru: "Два чёрных Hyundai Staria LUXE у трапа самолёта в аэропорту Астаны",
+    kz: "Астана әуежайында ұшақ трапы жанындағы екі қара Hyundai Staria LUXE",
+    en: "Two black Hyundai Staria LUXE next to the aircraft stairs at Astana airport",
+  }),
+  vipTerminal: photo(imgVipTerminal, 750, 1000, {
+    ru: "Hyundai Staria LUXE у VIP-входа терминала T1 аэропорта Астаны",
+    kz: "Астана әуежайының T1 терминалының VIP кіреберісі жанындағы Hyundai Staria LUXE",
+    en: "Hyundai Staria LUXE at the VIP entrance of Terminal T1, Astana airport",
+  }),
+  hotelEntrance: photo(imgHotelEntrance, 750, 1000, {
+    ru: "Hyundai Staria LUXE у входа в отель в деловом квартале Астаны",
+    kz: "Астананың іскерлік кварталындағы қонақүй кіреберісі жанындағы Hyundai Staria LUXE",
+    en: "Hyundai Staria LUXE at a hotel entrance in Astana's business district",
+  }),
+  restaurantBusiness: photo(imgRestaurantBusiness, 750, 1000, {
+    ru: "Два Hyundai Staria LUXE у ресторана среди бизнес-центров Астаны",
+    kz: "Астана бизнес-орталықтары арасындағы мейрамхана жанындағы екі Hyundai Staria LUXE",
+    en: "Two Hyundai Staria LUXE outside a restaurant among Astana office towers",
+  }),
+  astanaCity: photo(imgAstanaCity, 750, 1000, {
+    ru: "Два Hyundai Staria LUXE в центре Астаны на фоне восточной архитектуры и небоскрёба",
+    kz: "Астана орталығында шығыс сәулеті мен зәулім ғимарат аясындағы екі Hyundai Staria LUXE",
+    en: "Two Hyundai Staria LUXE in central Astana with oriental architecture and a skyscraper behind",
   }),
 } as const;
 

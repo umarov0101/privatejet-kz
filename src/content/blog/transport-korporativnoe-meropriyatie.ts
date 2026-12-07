@@ -1,5 +1,5 @@
 import type { Post } from "@/lib/blog";
-import cover from "@/assets/fleet-real-1.webp";
+import cover from "@/assets/staria-restaurant-business.webp";
 
 export const transportKorporativnoeMeropriyatie: Post = {
   slug: "transport-korporativnoe-meropriyatie",

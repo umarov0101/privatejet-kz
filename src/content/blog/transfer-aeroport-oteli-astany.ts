@@ -1,13 +1,13 @@
 import type { Post } from "@/lib/blog";
-import cover from "@/assets/astana-skyline-night.webp";
+import cover from "@/assets/staria-hotel-entrance.webp";
 
 export const transferAeroportOteliAstany: Post = {
   slug: "transfer-aeroport-oteli-astany",
   date: "2026-12-07",
   updated: "2026-12-07",
   image: cover,
-  imageWidth: 1400,
-  imageHeight: 933,
+  imageWidth: 750,
+  imageHeight: 1000,
   minutes: 5,
   related: [
     "iz-aeroporta-astany-v-centr",

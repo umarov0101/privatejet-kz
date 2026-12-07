@@ -1,13 +1,13 @@
 import type { Post } from "@/lib/blog";
-import cover from "@/assets/staria-airport-fleet.webp";
+import cover from "@/assets/staria-vip-terminal.webp";
 
 export const vstrechaInostrannogoGostyaChekList: Post = {
   slug: "vstrecha-inostrannogo-gostya-chek-list",
   date: "2026-12-07",
   updated: "2026-12-07",
   image: cover,
-  imageWidth: 900,
-  imageHeight: 866,
+  imageWidth: 750,
+  imageHeight: 1000,
   minutes: 5,
   related: [
     "transfer-dlya-inostrancev-astana",
