@@ -75,7 +75,7 @@ export const sedanIliMinivenVipTransfer: Post = {
             ["Багаж", "ограничен багажником", "чемоданы всей группы"],
             ["Дальняя дорога", "тесновато", "высокий салон, Wi-Fi, шторки"],
             ["Детское кресло", "занимает место соседа", "ставится свободно, бесплатно"],
-            ["Колонна из нескольких машин", "зависит от парка", "до 5 одинаковых машин"],
+            ["Колонна из нескольких машин", "зависит от парка", "любое число одинаковых машин"],
           ],
         },
         { type: "h2", text: "А как же статус?" },
@@ -92,7 +92,7 @@ export const sedanIliMinivenVipTransfer: Post = {
       faq: [
         {
           q: "У вас есть седаны?",
-          a: "Нет, мы работаем только на пяти одинаковых Hyundai Staria LUXE. Если вам нужен именно седан, честно скажем об этом и не будем навязывать минивэн.",
+          a: "Нет, мы работаем только на идентичных Hyundai Staria LUXE. Если вам нужен именно седан, честно скажем об этом и не будем навязывать минивэн.",
         },
         {
           q: "Сколько человек помещается в Staria LUXE?",
@@ -137,7 +137,7 @@ export const sedanIliMinivenVipTransfer: Post = {
             ["Жолаушылар", "артта әдетте 3-ке дейін", "6-ға дейін"],
             ["Отыру", "диван", "оттоманкасы бар жеке капитан креслолары"],
             ["Багаж", "жүксалғышпен шектеулі", "бүкіл топтың чемодандары"],
-            ["Бірнеше көлік", "паркке байланысты", "5 бірдей көлікке дейін"],
+            ["Бірнеше көлік", "паркке байланысты", "кез келген санды бірдей көлік"],
           ],
         },
         {
@@ -148,7 +148,7 @@ export const sedanIliMinivenVipTransfer: Post = {
       faq: [
         {
           q: "Сіздерде седан бар ма?",
-          a: "Жоқ, біз тек бес бірдей Hyundai Staria LUXE-те жұмыс істейміз.",
+          a: "Жоқ, біз тек бірдей Hyundai Staria LUXE-те жұмыс істейміз.",
         },
       ],
     },
@@ -189,7 +189,7 @@ export const sedanIliMinivenVipTransfer: Post = {
             ["Passengers", "usually up to 3 in the back", "up to 6"],
             ["Seating", "bench", "individual captain's seats with ottomans"],
             ["Luggage", "limited by the boot", "the whole group's suitcases"],
-            ["Several cars", "depends on the fleet", "up to 5 identical cars"],
+            ["Several cars", "depends on the fleet", "any number of identical cars"],
           ],
         },
         {
@@ -200,7 +200,7 @@ export const sedanIliMinivenVipTransfer: Post = {
       faq: [
         {
           q: "Do you have sedans?",
-          a: "No, we only operate five identical Hyundai Staria LUXE minivans.",
+          a: "No, we only operate identical Hyundai Staria LUXE minivans.",
         },
       ],
     },

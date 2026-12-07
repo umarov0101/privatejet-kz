@@ -25,19 +25,19 @@ const stats = {
   ru: [
     { value: 10, suffix: "", label: "лет на рынке" },
     { value: 3000, suffix: "+", label: "поездок выполнено" },
-    { value: 5, suffix: "", label: "Staria LUXE в парке" },
+    { value: 6, suffix: "", label: "пассажиров в каждой машине" },
     { value: 24, suffix: "/7", label: "на связи всегда" },
   ],
   kz: [
     { value: 10, suffix: "", label: "жыл нарықта" },
     { value: 3000, suffix: "+", label: "сапар орындалды" },
-    { value: 5, suffix: "", label: "Staria LUXE паркте" },
+    { value: 6, suffix: "", label: "жолаушы әр көлікте" },
     { value: 24, suffix: "/7", label: "әрқашан байланыста" },
   ],
   en: [
     { value: 10, suffix: "", label: "years on the market" },
     { value: 3000, suffix: "+", label: "rides completed" },
-    { value: 5, suffix: "", label: "Staria LUXE in fleet" },
+    { value: 6, suffix: "", label: "passengers per car" },
     { value: 24, suffix: "/7", label: "always available" },
   ],
 };

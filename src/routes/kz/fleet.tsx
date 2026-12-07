@@ -8,7 +8,7 @@ export const Route = createFileRoute("/kz/fleet")({
     const base = seo({
       title: "Hyundai Staria LUXE автопаркі — Private Jet KZ",
       description:
-        "Астанадағы VIP трансфер үшін капитан кресілері бар 5 бірдей Hyundai Staria LUXE. Жинақталымы, жабдықталуы, салон фотолары.",
+        "Астанадағы VIP трансфер үшін капитан кресілері бар бірдей Hyundai Staria LUXE бірыңғай автопаркі. Жинақталымы, жабдықталуы, салон фотолары.",
       path: "/fleet",
       locale: "kz",
     });

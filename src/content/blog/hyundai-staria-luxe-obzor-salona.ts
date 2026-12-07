@@ -20,7 +20,7 @@ export const hyundaiStariaLuxeObzorSalona: Post = {
   t: {
     ru: {
       title: "Hyundai Staria LUXE: обзор салона и комплектации",
-      tldr: "Hyundai Staria LUXE — представительский минивэн в топовой комплектации: капитанские кожаные кресла с оттоманками, панорамный люк, многозонный климат, тонировка со шторами, Wi-Fi и USB. До 6 пассажиров. Все 5 наших машин одинаковы по салону и уровню сервиса.",
+      tldr: "Hyundai Staria LUXE — представительский минивэн в топовой комплектации: капитанские кожаные кресла с оттоманками, панорамный люк, многозонный климат, тонировка со шторами, Wi-Fi и USB. До 6 пассажиров. Все наши машины одинаковы по салону и уровню сервиса.",
       description:
         "Что внутри Hyundai Staria LUXE: капитанские кожаные кресла с оттоманками, панорамный люк, многозонный климат, тонировка, Wi-Fi и USB. Обзор салона минивэна.",
       body: [
@@ -58,7 +58,7 @@ export const hyundaiStariaLuxeObzorSalona: Post = {
         { type: "h2", text: "Почему все машины одинаковые?" },
         {
           type: "p",
-          text: "У нас 5 собственных Hyundai Staria LUXE в одной комплектации и цвете. Для кортежа или делегации это значит предсказуемый результат: какую бы машину ни подали — салон, уровень и сервис будут одинаковыми.",
+          text: "У нас единый автопарк Hyundai Staria LUXE в одной комплектации и цвете, а число машин оперативно увеличиваем под запрос. Для кортежа или делегации это значит предсказуемый результат: какую бы машину ни подали — салон, уровень и сервис будут одинаковыми.",
         },
       ],
       faq: [
@@ -72,13 +72,13 @@ export const hyundaiStariaLuxeObzorSalona: Post = {
         },
         {
           q: "Все машины действительно одинаковые?",
-          a: "Да. У нас 5 собственных Staria LUXE в одной комплектации и цвете — для кортежа результат предсказуем.",
+          a: "Да. Все наши Staria LUXE в одной комплектации и цвете — для кортежа результат предсказуем.",
         },
       ],
     },
     kz: {
       title: "Hyundai Staria LUXE: салон мен жинақталым шолуы",
-      tldr: "Hyundai Staria LUXE — топ жинақтағы өкілдік минивэн: оттоманкасы бар капитан былғары кресілері, панорамалық люк, көп аймақты климат, перделі тонировка, Wi-Fi және USB. 6 жолаушыға дейін. Біздің 5 көлігіміз салоны мен сервисі бойынша бірдей.",
+      tldr: "Hyundai Staria LUXE — топ жинақтағы өкілдік минивэн: оттоманкасы бар капитан былғары кресілері, панорамалық люк, көп аймақты климат, перделі тонировка, Wi-Fi және USB. 6 жолаушыға дейін. Біздің барлық көлігіміз салоны мен сервисі бойынша бірдей.",
       description:
         "Hyundai Staria LUXE ішінде не бар: капитан былғары кресілері, панорамалық люк, көп аймақты климат, тонировка, Wi-Fi. VIP трансферге арналған минивэн салоны.",
       body: [
@@ -116,7 +116,7 @@ export const hyundaiStariaLuxeObzorSalona: Post = {
         { type: "h2", text: "Неге барлық көлік бірдей?" },
         {
           type: "p",
-          text: "Бізде бір жинақтағы және түстегі 5 өзіміздің Hyundai Staria LUXE бар. Кортеж немесе делегация үшін бұл болжамды нәтижені білдіреді: қай көлік берілсе де — салон, деңгей және сервис бірдей болады.",
+          text: "Бізде бір жинақтағы және түстегі Hyundai Staria LUXE бірыңғай автопаркі бар. Кортеж немесе делегация үшін бұл болжамды нәтижені білдіреді: қай көлік берілсе де — салон, деңгей және сервис бірдей болады.",
         },
       ],
       faq: [
@@ -130,13 +130,13 @@ export const hyundaiStariaLuxeObzorSalona: Post = {
         },
         {
           q: "Барлық көлік шынымен бірдей ме?",
-          a: "Иә. Бізде бір жинақтағы және түстегі 5 өзіміздің Staria LUXE бар — кортеж үшін нәтиже болжамды.",
+          a: "Иә. Барлық Staria LUXE бір жинақта және түсте — кортеж үшін нәтиже болжамды.",
         },
       ],
     },
     en: {
       title: "Hyundai Staria LUXE: Interior and Equipment Review",
-      tldr: "The Hyundai Staria LUXE is a top-trim representative minivan: captain's leather seats with ottomans, panoramic roof, multi-zone climate, tinted windows with curtains, Wi-Fi and USB. Up to 6 passengers. All 5 of our cars are identical in cabin and service.",
+      tldr: "The Hyundai Staria LUXE is a top-trim representative minivan: captain's leather seats with ottomans, panoramic roof, multi-zone climate, tinted windows with curtains, Wi-Fi and USB. Up to 6 passengers. All our cars are identical in cabin and service.",
       description:
         "What's inside the Hyundai Staria LUXE: captain's leather seats with ottomans, panoramic roof, multi-zone climate, tint, Wi-Fi and USB. A minivan cabin review.",
       body: [
@@ -174,7 +174,7 @@ export const hyundaiStariaLuxeObzorSalona: Post = {
         { type: "h2", text: "Why are all the cars identical?" },
         {
           type: "p",
-          text: "We have 5 owned Hyundai Staria LUXE in one trim and colour. For a motorcade or delegation that means a predictable result: whichever car arrives, the cabin, level and service are the same.",
+          text: "Our unified fleet of Hyundai Staria LUXE is all one trim and colour, and we quickly add cars on request. For a motorcade or delegation that means a predictable result: whichever car arrives, the cabin, level and service are the same.",
         },
       ],
       faq: [
@@ -188,7 +188,7 @@ export const hyundaiStariaLuxeObzorSalona: Post = {
         },
         {
           q: "Are all the cars really identical?",
-          a: "Yes. We have 5 owned Staria LUXE in one trim and colour — for a motorcade the result is predictable.",
+          a: "Yes. All our Staria LUXE are one trim and colour — for a motorcade the result is predictable.",
         },
       ],
     },

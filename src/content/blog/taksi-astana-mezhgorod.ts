@@ -52,7 +52,7 @@ export const taksiAstanaMezhgorod: Post = {
       body: [
         {
           type: "p",
-          text: "Междугороднее такси из Астаны можно найти в приложениях, на досках объявлений или у частных водителей. Это вариант для тех, кому важна только цена: машина — какая приедет, в салоне могут быть попутчики, а обратный рейс придётся искать заново. Наш формат — для тех, кто ценит комфорт и время: пять собственных Hyundai Staria LUXE, фиксированная цена за машину и водитель в деловом стиле, который везёт от двери до двери.",
+          text: "Междугороднее такси из Астаны можно найти в приложениях, на досках объявлений или у частных водителей. Это вариант для тех, кому важна только цена: машина — какая приедет, в салоне могут быть попутчики, а обратный рейс придётся искать заново. Наш формат — для тех, кто ценит комфорт и время: единый автопарк идентичных Hyundai Staria LUXE, фиксированная цена за машину и водитель в деловом стиле, который везёт от двери до двери.",
         },
         { type: "h2", text: "Цены на трансфер из Астаны в другие города" },
         {
@@ -126,7 +126,7 @@ export const taksiAstanaMezhgorod: Post = {
       body: [
         {
           type: "p",
-          text: "Бізде бес өз Hyundai Staria LUXE, көлікке тіркелген баға және есіктен есікке дейін жеткізетін жүргізуші бар.",
+          text: "Бізде бірдей Hyundai Staria LUXE бірыңғай автопаркі, көлікке тіркелген баға және есіктен есікке дейін жеткізетін жүргізуші бар.",
         },
         {
           type: "table",
@@ -158,7 +158,7 @@ export const taksiAstanaMezhgorod: Post = {
       body: [
         {
           type: "p",
-          text: "We run five Hyundai Staria LUXE vans of our own, with a fixed price per car and a driver who takes you door to door.",
+          text: "We run a unified fleet of identical Hyundai Staria LUXE vans, with a fixed price per car and a driver who takes you door to door.",
         },
         {
           type: "table",

@@ -62,7 +62,7 @@ export const svadebnyyKortezhAstana: Post = {
       faq: [
         {
           q: "Сколько машин можно взять в свадебный кортеж?",
-          a: "От 1 до нескольких одинаковых Hyundai Staria LUXE — у нас 5 собственных авто, кортеж будет единым по виду.",
+          a: "Сколько нужно одинаковых Hyundai Staria LUXE — от одной машины до большого кортежа, он будет единым по виду.",
         },
         {
           q: "Можно ли украсить машины?",
@@ -119,7 +119,7 @@ export const svadebnyyKortezhAstana: Post = {
       faq: [
         {
           q: "Үйлену кортежіне қанша көлік алуға болады?",
-          a: "1-ден бірнеше бірдей Hyundai Staria LUXE-ке дейін — бізде 5 өзіміздің көлік бар, кортеж көрінісі бірыңғай болады.",
+          a: "Қажетінше бірдей Hyundai Staria LUXE — бір көліктен үлкен кортежге дейін, кортеж көрінісі бірыңғай болады.",
         },
         {
           q: "Көліктерді безендіруге бола ма?",
@@ -176,7 +176,7 @@ export const svadebnyyKortezhAstana: Post = {
       faq: [
         {
           q: "How many cars can be in a wedding motorcade?",
-          a: "From 1 to several identical Hyundai Staria LUXE — we have 5 owned cars, so the motorcade looks unified.",
+          a: "As many identical Hyundai Staria LUXE as you need — from one car to a large motorcade that looks unified.",
         },
         {
           q: "Can the cars be decorated?",

@@ -8,7 +8,7 @@ export const Route = createFileRoute("/en/fleet")({
     const base = seo({
       title: "Hyundai Staria LUXE Fleet in Astana — Private Jet KZ",
       description:
-        "Five identical Hyundai Staria LUXE vans with captain's leather seats — our minivan-with-driver fleet for VIP transfer, chauffeur service and group transfer in Astana. Specs, equipment and interior photos.",
+        "A unified fleet of identical Hyundai Staria LUXE vans with captain's leather seats — our minivan-with-driver fleet for VIP transfer, chauffeur service and group transfer in Astana. Specs, equipment and interior photos.",
       path: "/fleet",
       locale: "en",
     });

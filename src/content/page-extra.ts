@@ -21,9 +21,9 @@ export const FLEET_EXTRA: Record<Locale, PageExtra> = {
   ru: {
     sections: [
       {
-        h2: "Пять одинаковых Hyundai Staria LUXE",
+        h2: "Единый автопарк Hyundai Staria LUXE",
         paragraphs: [
-          "Весь наш автопарк — пять чёрных Hyundai Staria LUXE в одной комплектации. Машины не арендуются у агрегаторов и не передаются случайным водителям: это собственный парк с постоянной командой. Поэтому на любой заказ приезжает именно тот автомобиль, который вы видите на фото, а для делегации или свадьбы мы подаём колонну из одинаковых машин.",
+          "Организуем перевозки на любом количестве идентичных Hyundai Staria — от индивидуальных поездок до масштабных мероприятий. Единый модельный ряд, одинаковый уровень комфорта и возможность оперативно увеличить количество автомобилей под ваш запрос. На любой заказ приезжает чёрная Staria LUXE в той же комплектации, что на фото, а для делегации или свадьбы мы подаём колонну из одинаковых машин.",
           "Перед каждым выездом машину моют и проверяют. В салоне нет посторонних запахов, есть вода для пассажиров, зарядка для телефонов и Wi-Fi.",
         ],
       },
@@ -51,7 +51,7 @@ export const FLEET_EXTRA: Record<Locale, PageExtra> = {
     faq: [
       {
         q: "Сколько машин в автопарке?",
-        a: "Пять одинаковых Hyundai Staria LUXE. Можно заказать одну машину или колонну до пяти машин одновременно.",
+        a: "Работаем на идентичных Hyundai Staria LUXE и подаём столько машин, сколько нужно: одну для личной поездки или кортеж для мероприятия. Под крупный заказ оперативно увеличиваем число автомобилей — напишите в WhatsApp дату и количество гостей.",
       },
       {
         q: "Сколько пассажиров помещается в Staria LUXE?",
@@ -75,9 +75,9 @@ export const FLEET_EXTRA: Record<Locale, PageExtra> = {
   kz: {
     sections: [
       {
-        h2: "Бес бірдей Hyundai Staria LUXE",
+        h2: "Hyundai Staria LUXE бірыңғай автопаркі",
         paragraphs: [
-          "Біздің бүкіл автопарк — бір комплектациядағы бес қара Hyundai Staria LUXE. Көліктер агрегаторлардан жалға алынбайды: бұл тұрақты командасы бар өз паркіміз. Сондықтан кез келген тапсырысқа суреттегі көлік келеді, ал делегацияға немесе тойға бірдей көліктер колоннасын береміз.",
+          "Кез келген санды бірдей Hyundai Staria көліктерімен тасымал ұйымдастырамыз — жеке сапарлардан ауқымды іс-шараларға дейін. Бірыңғай модельдік қатар, бірдей жайлылық деңгейі және сұранысыңызға қарай көлік санын жедел көбейту мүмкіндігі. Кез келген тапсырысқа суреттегідей комплектациядағы қара Staria LUXE келеді, ал делегацияға немесе тойға бірдей көліктер колоннасын береміз.",
           "Әр шығар алдында көлік жуылып, тексеріледі. Салонда жолаушыларға су, телефон қуаттағыш және Wi-Fi бар.",
         ],
       },
@@ -103,7 +103,7 @@ export const FLEET_EXTRA: Record<Locale, PageExtra> = {
     faq: [
       {
         q: "Автопаркте қанша көлік бар?",
-        a: "Бес бірдей Hyundai Staria LUXE. Бір көлікке немесе бір уақытта бес көлікке дейінгі колоннаға тапсырыс беруге болады.",
+        a: "Бірдей Hyundai Staria LUXE көліктерімен жұмыс істейміз және қажетінше көлік береміз: жеке сапарға біреу немесе іс-шараға кортеж. Ірі тапсырысқа көлік санын жедел көбейтеміз.",
       },
       {
         q: "Staria LUXE-ке қанша жолаушы сыяды?",
@@ -120,9 +120,9 @@ export const FLEET_EXTRA: Record<Locale, PageExtra> = {
   en: {
     sections: [
       {
-        h2: "Five identical Hyundai Staria LUXE vans",
+        h2: "A unified fleet of Hyundai Staria LUXE",
         paragraphs: [
-          "Our entire fleet is five black Hyundai Staria LUXE vans with identical trim. We do not rent cars from aggregators or pass orders to random drivers: this is our own fleet with a permanent team. The car that arrives is the one you see in the photos, and for delegations or weddings we send a matching convoy.",
+          "We provide transport on any number of identical Hyundai Staria vans — from individual rides to large-scale events. One model line, the same level of comfort and the ability to add more cars quickly to match your request. The car that arrives is a black Staria LUXE in the same trim you see in the photos, and for delegations or weddings we send a matching convoy.",
           "Every car is washed and checked before each trip. Water, phone charging and Wi-Fi are on board.",
         ],
       },
@@ -148,7 +148,7 @@ export const FLEET_EXTRA: Record<Locale, PageExtra> = {
     faq: [
       {
         q: "How many cars do you have?",
-        a: "Five identical Hyundai Staria LUXE vans. You can book one car or a convoy of up to five.",
+        a: "We run identical Hyundai Staria LUXE vans and send as many as you need: one for a private ride or a motorcade for an event. For large bookings we quickly add more cars.",
       },
       {
         q: "How many passengers fit in a Staria LUXE?",

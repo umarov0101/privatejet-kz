@@ -200,7 +200,7 @@ const ru: Dict = {
       "Premium-трансфер на Hyundai Staria LUXE. Встречаем гостей, делегации и первых лиц — без опозданий, без лишних слов.",
     badge1: "10 лет на рынке",
     badge2: "3 000+ поездок",
-    badge3: "Парк из 5 авто",
+    badge3: "Единый автопарк",
     badge4: "Капитанские кресла",
     badge5: "Опытные водители",
     badge6: "24/7 на связи",
@@ -213,15 +213,15 @@ const ru: Dict = {
   },
   who: {
     eyebrow: "О нас",
-    title: "VIP-трансфер с собственным автопарком",
-    p1: "Private Jet KZ — это 5 одинаковых Hyundai Staria LUXE и команда водителей, которые ценят ваше время. Не диспетчерская, не такси — собственный автопарк с единым стандартом.",
+    title: "Единый автопарк Hyundai Staria LUXE",
+    p1: "Организуем перевозки на любом количестве идентичных Hyundai Staria — от индивидуальных поездок до масштабных мероприятий. Единый модельный ряд, одинаковый уровень комфорта и возможность оперативно увеличить количество автомобилей под ваш запрос.",
     p2: "Тихий салон, чистота перед каждым выездом, капитанские кожаные кресла с оттоманками, тёплая подсветка. Вы получаете один и тот же уровень сервиса — какая бы машина ни приехала.",
     hint: "Откройте дверь — заглянем внутрь",
   },
   perks: {
     title: "Почему нас выбирают?",
     items: [
-      { t: "Свой флот", d: "5 одинаковых Staria LUXE — без подмен «по ситуации»" },
+      { t: "Единый автопарк", d: "Идентичные Staria LUXE — без подмен «по ситуации»" },
       { t: "Единый стандарт", d: "Один уровень сервиса в каждой машине" },
       { t: "Тишина в салоне", d: "Шумоизоляция и капитанские кресла с оттоманками" },
       { t: "Подача вовремя", d: "Минута в минуту, никаких отговорок" },
@@ -294,7 +294,7 @@ const ru: Dict = {
   marquee: [
     "10 ЛЕТ НА РЫНКЕ",
     "3000+ ПОЕЗДОК",
-    "ПАРК ИЗ 5 АВТО",
+    "ЕДИНЫЙ АВТОПАРК",
     "КАПИТАНСКИЕ КРЕСЛА",
     "ОПЫТНЫЕ ВОДИТЕЛИ",
     "24/7 НА СВЯЗИ",
@@ -404,11 +404,11 @@ const ru: Dict = {
   fleetGallery: {
     eyebrow: "Наш автопарк",
     title: "Реальные авто — реальные поездки",
-    sub: "Снято на наших выездах. 5 одинаковых Hyundai Staria LUXE — всегда в чистоте и готовности.",
+    sub: "Снято на наших выездах. Идентичные Hyundai Staria LUXE — всегда в чистоте и готовности.",
   },
   fleetPage: {
     title: "Аренда Hyundai Staria LUXE с водителем в Астане",
-    sub: "Собственный автопарк из 5 одинаковых Hyundai Staria LUXE в топовой комплектации LUXE. Все автомобили — ухоженные, с капитанскими кожаными креслами с оттоманками, тонировкой и шторами. Единый стандарт комфорта в каждой машине.",
+    sub: "Единый автопарк идентичных Hyundai Staria LUXE в топовой комплектации — от одной машины до кортежа под ваш запрос. Все автомобили — ухоженные, с капитанскими кожаными креслами с оттоманками, тонировкой и шторами. Единый стандарт комфорта в каждой машине.",
     specTitle: "Опции трансфера",
     spec: [
       { label: "Мест для пассажиров", value: "до 6" },
@@ -431,7 +431,7 @@ const ru: Dict = {
   },
   servicesPage: {
     title: "VIP-трансфер в Астане",
-    sub: "Private Jet KZ — собственный автопарк из 5 Hyundai Staria LUXE с водителями для VIP-трансфера в Астане. Трансфер из аэропорта NQZ, почасовая аренда, аренда на полный день, межгород и встреча делегаций. Подача минута в минуту, тихий салон, водитель в деловом виде.",
+    sub: "Private Jet KZ — единый автопарк Hyundai Staria LUXE с водителями для VIP-трансфера в Астане. Трансфер из аэропорта NQZ, почасовая аренда, аренда на полный день, межгород и встреча делегаций. Подача минута в минуту, тихий салон, водитель в деловом виде.",
     items: [
       {
         name: "VIP трансфер по городу",
@@ -617,7 +617,7 @@ const kz: Dict = {
       "Hyundai Staria LUXE-те Premium трансфер. Қонақтарды, делегацияларды және бірінші тұлғаларды кешіктірмей қарсы аламыз.",
     badge1: "10 жыл нарықта",
     badge2: "3 000+ сапар",
-    badge3: "5 көліктен парк",
+    badge3: "Бірыңғай автопарк",
     badge4: "Капитан орындықтар",
     badge5: "Тәжірибелі жүргізушілер",
     badge6: "24/7 байланыста",
@@ -630,15 +630,15 @@ const kz: Dict = {
   },
   who: {
     eyebrow: "Біз туралы",
-    title: "Өз автопаркімен VIP-трансфер",
-    p1: "Private Jet KZ — бұл 5 бірдей Hyundai Staria LUXE және сіздің уақытыңызды бағалайтын жүргізушілер тобы. Диспетчерлік емес, такси емес — біртұтас стандартпен өз автопарк.",
+    title: "Hyundai Staria LUXE бірыңғай автопаркі",
+    p1: "Кез келген санды бірдей Hyundai Staria көліктерімен тасымал ұйымдастырамыз — жеке сапарлардан ауқымды іс-шараларға дейін. Бірыңғай модельдік қатар, бірдей жайлылық деңгейі және сұранысыңызға қарай көлік санын жедел көбейту мүмкіндігі.",
     p2: "Тыныш салон, әр шығу алдында тазалық, былғары капитан орындықтары, жылы жарық. Қандай көлік келсе де — бірдей сервис деңгейін аласыз.",
     hint: "Есікті ашыңыз — ішіне қарайық",
   },
   perks: {
     title: "Бізді неге таңдайды?",
     items: [
-      { t: "Өз флоты", d: "5 бірдей Staria LUXE — алмастыру жоқ" },
+      { t: "Бірыңғай автопарк", d: "Бірдей Staria LUXE — алмастыру жоқ" },
       { t: "Бірыңғай стандарт", d: "Әр көлікте бірдей сервис деңгейі" },
       { t: "Салондағы тыныштық", d: "Шу оқшаулағыш және капитан орындықтар" },
       { t: "Уақытында келу", d: "Минут минутке, ешқандай сылтау жоқ" },
@@ -708,7 +708,7 @@ const kz: Dict = {
   marquee: [
     "10 ЖЫЛ НАРЫҚТА",
     "3000+ САПАР",
-    "5 КӨЛІКТЕН ПАРК",
+    "БІРЫҢҒАЙ АВТОПАРК",
     "КАПИТАН ОРЫНДЫҚТАР",
     "ТӘЖІРИБЕЛІ ЖҮРГІЗУШІЛЕР",
     "24/7 БАЙЛАНЫСТА",
@@ -818,11 +818,11 @@ const kz: Dict = {
   fleetGallery: {
     eyebrow: "Біздің автопарк",
     title: "Нақты көліктер — нақты сапарлар",
-    sub: "Біздің жұмыс сапарларымыздан түсірілген. 5 бірдей Hyundai Staria LUXE — әрдайым таза және дайын.",
+    sub: "Біздің жұмыс сапарларымыздан түсірілген. Бірдей Hyundai Staria LUXE — әрдайым таза және дайын.",
   },
   fleetPage: {
     title: "Hyundai Staria LUXE",
-    sub: "Топ комплектация. 5 көліктің барлығы — бірдей, ұқыпты, капитан орындықтармен.",
+    sub: "Топ комплектация. Барлық көлік бірдей, ұқыпты, капитан орындықтарымен — бір көліктен кортежге дейін.",
     specTitle: "Трансфер опциялары",
     spec: [
       { label: "Жолаушы орындары", value: "6 дейін" },
@@ -1028,7 +1028,7 @@ const en: Dict = {
       "Premium VIP transfer and chauffeur service in Astana on the Hyundai Staria LUXE. Airport transfer at NQZ with an English-speaking driver — we meet guests, delegations and VIPs on time, every time.",
     badge1: "10 years in market",
     badge2: "3,000+ rides",
-    badge3: "Fleet of 5 cars",
+    badge3: "One unified fleet",
     badge4: "Captain seats",
     badge5: "Experienced drivers",
     badge6: "24/7 available",
@@ -1041,15 +1041,15 @@ const en: Dict = {
   },
   who: {
     eyebrow: "About us",
-    title: "VIP Transfer & Chauffeur Service with Our Own Fleet",
-    p1: "Private Jet KZ is a private car service in Astana — a fleet of 5 identical Hyundai Staria LUXE and a team of professional chauffeurs who respect your time. Not a dispatcher, not a taxi — our own cars, one single standard, ideal for executive and corporate transfer.",
+    title: "A Unified Fleet of Hyundai Staria LUXE",
+    p1: "We provide transport on any number of identical Hyundai Staria vans — from individual rides to large-scale events. One model line, the same level of comfort and the ability to add more cars quickly to match your request.",
     p2: "Quiet cabin, full clean before every ride, captain leather seats, warm ambient light. Whether you need a private driver in Astana for the day or a single airport transfer, you get the same level of service — no matter which car shows up.",
     hint: "Open the door — see inside",
   },
   perks: {
     title: "Why clients choose us?",
     items: [
-      { t: "Our own fleet", d: "5 identical Staria LUXE — no last-minute swaps" },
+      { t: "Unified fleet", d: "Identical Staria LUXE — no last-minute swaps" },
       { t: "Single standard", d: "Same level of service in every car" },
       { t: "Quiet cabin", d: "Sound insulation and captain seats" },
       { t: "On time", d: "To the minute. No excuses." },
@@ -1119,7 +1119,7 @@ const en: Dict = {
   marquee: [
     "10 YEARS IN MARKET",
     "3000+ RIDES",
-    "FLEET OF 5 CARS",
+    "UNIFIED FLEET",
     "CAPTAIN SEATS",
     "EXPERT DRIVERS",
     "24/7 AVAILABLE",
@@ -1229,11 +1229,11 @@ const en: Dict = {
   fleetGallery: {
     eyebrow: "Our fleet",
     title: "Real cars — real rides",
-    sub: "Photographed on our actual jobs. 5 identical Hyundai Staria LUXE — always clean and ready.",
+    sub: "Photographed on our actual jobs. Identical Hyundai Staria LUXE — always clean and ready.",
   },
   fleetPage: {
     title: "Hyundai Staria LUXE",
-    sub: "Top-trim VIP minivan with driver. All 5 cars — identical, well-maintained, with captain seats — for VIP transfer and group transfer in Astana.",
+    sub: "Top-trim VIP minivan with driver. Every car is identical, well-maintained, with captain seats — for VIP transfer and group transfer in Astana.",
     specTitle: "Transfer options",
     spec: [
       { label: "Passenger seats", value: "up to 6" },

@@ -52,7 +52,7 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
         { type: "h2", text: "Почему важен свой автопарк?" },
         {
           type: "p",
-          text: "Мы не агрегатор: 5 собственных Hyundai Staria LUXE и постоянная команда водителей. Это значит, что несколько машин будут действительно одинаковыми, а уровень сервиса — предсказуемым. Для делегации, где всё на виду, это решающий момент.",
+          text: "У нас единый автопарк идентичных Hyundai Staria LUXE и постоянная команда водителей, а число машин оперативно увеличиваем под размер делегации. Это значит, что несколько машин будут действительно одинаковыми, а уровень сервиса — предсказуемым. Для делегации, где всё на виду, это решающий момент.",
         },
         { type: "h2", text: "Как заказать?" },
         {
@@ -63,7 +63,7 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
       faq: [
         {
           q: "Сколько машин можно подать на встречу делегации?",
-          a: "От 2 машин и больше. У нас 5 собственных одинаковых Hyundai Staria LUXE — кортеж будет единым по виду и уровню сервиса.",
+          a: "От 2 машин и больше. Подаём столько одинаковых Hyundai Staria LUXE, сколько нужно, — кортеж будет единым по виду и уровню сервиса.",
         },
         {
           q: "Сколько стоит корпоративный трансфер?",
@@ -109,7 +109,7 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
         { type: "h2", text: "Неге өз автопарк маңызды?" },
         {
           type: "p",
-          text: "Біз агрегатор емеспіз: 5 өзіміздің Hyundai Staria LUXE және тұрақты жүргізушілер командасы. Бұл бірнеше көлік шынымен бірдей, ал сервис деңгейі болжамды болатынын білдіреді. Бәрі көз алдында болатын делегация үшін бұл шешуші сәт.",
+          text: "Бізде бірдей Hyundai Staria LUXE бірыңғай автопаркі және тұрақты жүргізушілер командасы бар, көлік санын делегация көлеміне қарай жедел көбейтеміз. Бұл бірнеше көлік шынымен бірдей, ал сервис деңгейі болжамды болатынын білдіреді. Бәрі көз алдында болатын делегация үшін бұл шешуші сәт.",
         },
         { type: "h2", text: "Қалай тапсырыс беру керек?" },
         {
@@ -120,7 +120,7 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
       faq: [
         {
           q: "Делегацияны қарсы алуға қанша көлік беруге болады?",
-          a: "2 көліктен және одан көп. Бізде 5 өзіміздің бірдей Hyundai Staria LUXE бар — кортеж көрінісі мен сервис деңгейі бірыңғай болады.",
+          a: "2 көліктен және одан көп. Қажетінше бірдей Hyundai Staria LUXE береміз — кортеж көрінісі мен сервис деңгейі бірыңғай болады.",
         },
         {
           q: "Корпоративтік трансфер қанша тұрады?",
@@ -166,7 +166,7 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
         { type: "h2", text: "Why does an owned fleet matter?" },
         {
           type: "p",
-          text: "We're not an aggregator: 5 owned Hyundai Staria LUXE and a permanent team of drivers. That means several cars are genuinely identical and the service level is predictable. For a delegation, where everything is on show, that's decisive.",
+          text: "We run a unified fleet of identical Hyundai Staria LUXE with a permanent team of drivers, and quickly add cars to match the size of the delegation. That means several cars are genuinely identical and the service level is predictable. For a delegation, where everything is on show, that's decisive.",
         },
         { type: "h2", text: "A typical delegation day in Astana" },
         {
@@ -180,7 +180,7 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
             ["Airport meet & greet, per car", "from 25 000 ₸"],
             ["Car with driver, hourly (3 hours minimum)", "from 15 000 ₸/hour"],
             ["Full day, 12 hours, per car", "150 000 ₸"],
-            ["Motorcade of 2–5 identical cars", "ask on WhatsApp"],
+            ["Motorcade of 2+ identical cars", "ask on WhatsApp"],
           ],
         },
         { type: "h2", text: "How to book?" },
@@ -192,7 +192,7 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
       faq: [
         {
           q: "How many cars can you provide for a delegation?",
-          a: "From 2 cars and more. We have 5 owned identical Hyundai Staria LUXE — the motorcade will be unified in look and service level.",
+          a: "From 2 cars and more. We send as many identical Hyundai Staria LUXE as you need — the motorcade will be unified in look and service level.",
         },
         {
           q: "How much is a corporate transfer?",
