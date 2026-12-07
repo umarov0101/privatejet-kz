@@ -23,6 +23,8 @@ import { indriverAstanaKaraganda } from "@/content/blog/indriver-astana-karagand
 import { taksiAstanaMezhgorod } from "@/content/blog/taksi-astana-mezhgorod";
 import { transferVOteliBorovoe } from "@/content/blog/transfer-v-oteli-borovoe";
 import { indriverAstanaKokshetau } from "@/content/blog/indriver-astana-kokshetau";
+import { transferAstanaOmskGranica } from "@/content/blog/transfer-astana-omsk-granica";
+import { transferDlyaInostrancevAstana } from "@/content/blog/transfer-dlya-inostrancev-astana";
 
 // Блоки контента статьи — рендерятся в семантический HTML (h2/h3/p/ul/...).
 export type Block =
@@ -93,6 +95,8 @@ export const POSTS: Post[] = [
   taksiAstanaMezhgorod,
   transferVOteliBorovoe,
   indriverAstanaKokshetau,
+  transferAstanaOmskGranica,
+  transferDlyaInostrancevAstana,
 ];
 
 export function allPosts(): Post[] {

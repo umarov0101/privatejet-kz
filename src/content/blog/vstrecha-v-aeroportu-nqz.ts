@@ -14,6 +14,7 @@ export const vstrechaAeroportNqz: Post = {
     "iz-aeroporta-na-vokzal-nurly-zhol",
     "cena-transfera-aeroport-nqz",
     "vstrecha-delegaciy-korporativnyy-transfer",
+    "transfer-dlya-inostrancev-astana",
   ],
   service: "airport",
   t: {

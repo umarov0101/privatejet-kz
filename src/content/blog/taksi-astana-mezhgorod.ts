@@ -34,6 +34,7 @@ export const taksiAstanaMezhgorod: Post = {
     "indriver-astana-borovoe",
     "indriver-astana-karaganda",
     "transfer-astana-kokshetau",
+    "transfer-astana-omsk-granica",
   ],
   service: "services",
   orderSlugs: [
