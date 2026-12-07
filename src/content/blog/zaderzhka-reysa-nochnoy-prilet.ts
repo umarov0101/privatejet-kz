@@ -1,13 +1,13 @@
 import type { Post } from "@/lib/blog";
-import cover from "@/assets/staria-airport-meet.webp";
+import cover from "@/assets/staria-night-city-front.webp";
 
 export const zaderzhkaReysaNochnoyPrilet: Post = {
   slug: "zaderzhka-reysa-nochnoy-prilet",
   date: "2026-12-07",
   updated: "2026-12-07",
   image: cover,
-  imageWidth: 1536,
-  imageHeight: 1024,
+  imageWidth: 750,
+  imageHeight: 1000,
   minutes: 4,
   related: [
     "vstrecha-v-aeroportu-nqz",

@@ -1,13 +1,13 @@
 import type { Post } from "@/lib/blog";
-import cover from "@/assets/staria-interior-captain.webp";
+import cover from "@/assets/staria-top-view-parking.webp";
 
 export const arendaNaPolnyyDen: Post = {
   slug: "arenda-na-polnyy-den",
   date: "2026-06-16",
   updated: "2026-06-16",
   image: cover,
-  imageWidth: 1400,
-  imageHeight: 1050,
+  imageWidth: 750,
+  imageHeight: 1000,
   minutes: 5,
   related: [
     "pochasovaya-arenda-minivena",

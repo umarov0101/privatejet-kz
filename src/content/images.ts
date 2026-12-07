@@ -18,6 +18,15 @@ import imgVipTerminal from "@/assets/staria-vip-terminal.webp";
 import imgHotelEntrance from "@/assets/staria-hotel-entrance.webp";
 import imgRestaurantBusiness from "@/assets/staria-restaurant-business.webp";
 import imgAstanaCity from "@/assets/staria-astana-city.webp";
+import imgTopViewParking from "@/assets/staria-top-view-parking.webp";
+import imgSteppeFront from "@/assets/staria-steppe-front.webp";
+import imgSteppeWide from "@/assets/staria-steppe-wide.webp";
+import imgEveningFront from "@/assets/staria-evening-front.webp";
+import imgNightFuelStation from "@/assets/staria-night-fuel-station.webp";
+import imgMountainRoad from "@/assets/staria-mountain-road.webp";
+import imgNightCityFront from "@/assets/staria-night-city-front.webp";
+import imgNightRoadStop from "@/assets/staria-night-road-stop.webp";
+import imgNightRearCity from "@/assets/staria-night-rear-city.webp";
 
 /**
  * Реестр смысловых фотографий: файл, размеры и описательный alt на трёх языках.
@@ -130,6 +139,51 @@ export const PHOTOS = {
     ru: "Два Hyundai Staria LUXE в центре Астаны на фоне восточной архитектуры и небоскрёба",
     kz: "Астана орталығында шығыс сәулеті мен зәулім ғимарат аясындағы екі Hyundai Staria LUXE",
     en: "Two Hyundai Staria LUXE in central Astana with oriental architecture and a skyscraper behind",
+  }),
+  topViewParking: photo(imgTopViewParking, 750, 1000, {
+    ru: "Hyundai Staria LUXE на парковке, вид сверху",
+    kz: "Тұрақтағы Hyundai Staria LUXE, жоғарыдан көрінісі",
+    en: "Hyundai Staria LUXE in a car park, top view",
+  }),
+  steppeFront: photo(imgSteppeFront, 750, 1333, {
+    ru: "Hyundai Staria LUXE на трассе в степи Казахстана",
+    kz: "Қазақстан даласындағы трассада тұрған Hyundai Staria LUXE",
+    en: "Hyundai Staria LUXE on a highway in the Kazakh steppe",
+  }),
+  steppeWide: photo(imgSteppeWide, 750, 1333, {
+    ru: "Hyundai Staria LUXE на междугородней трассе среди степи",
+    kz: "Дала арасындағы қалааралық трассадағы Hyundai Staria LUXE",
+    en: "Hyundai Staria LUXE on an intercity road across the steppe",
+  }),
+  eveningFront: photo(imgEveningFront, 1400, 1094, {
+    ru: "Чёрный Hyundai Staria LUXE вечером, вид спереди",
+    kz: "Кешкі уақыттағы қара Hyundai Staria LUXE, алдыңғы көрінісі",
+    en: "Black Hyundai Staria LUXE in the evening, front view",
+  }),
+  nightFuelStation: photo(imgNightFuelStation, 750, 1000, {
+    ru: "Hyundai Staria LUXE ночью у заправки",
+    kz: "Түнде жанармай бекетінің жанындағы Hyundai Staria LUXE",
+    en: "Hyundai Staria LUXE at a fuel station at night",
+  }),
+  mountainRoad: photo(imgMountainRoad, 750, 1333, {
+    ru: "Hyundai Staria LUXE на горной дороге",
+    kz: "Тау жолындағы Hyundai Staria LUXE",
+    en: "Hyundai Staria LUXE on a mountain road",
+  }),
+  nightCityFront: photo(imgNightCityFront, 750, 1000, {
+    ru: "Hyundai Staria LUXE ночью в городе, вид спереди",
+    kz: "Түнгі қаладағы Hyundai Staria LUXE, алдыңғы көрінісі",
+    en: "Hyundai Staria LUXE in the city at night, front view",
+  }),
+  nightRoadStop: photo(imgNightRoadStop, 750, 1000, {
+    ru: "Hyundai Staria LUXE ночью на остановке в пути",
+    kz: "Түнде жол бойындағы аялдамадағы Hyundai Staria LUXE",
+    en: "Hyundai Staria LUXE on a night stop during a road trip",
+  }),
+  nightRearCity: photo(imgNightRearCity, 750, 1000, {
+    ru: "Hyundai Staria LUXE вечером на фоне огней Астаны",
+    kz: "Кешкі Астана оттары аясындағы Hyundai Staria LUXE",
+    en: "Hyundai Staria LUXE against the evening lights of Astana",
   }),
 } as const;
 

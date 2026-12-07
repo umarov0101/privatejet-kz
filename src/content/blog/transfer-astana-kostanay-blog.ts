@@ -1,5 +1,5 @@
 import type { Post } from "@/lib/blog";
-import cover from "@/assets/staria-interior-rear.webp";
+import cover from "@/assets/staria-steppe-front.webp";
 import { dirFacts } from "@/content/direction-facts";
 
 const f = dirFacts("kostanay");
@@ -9,8 +9,8 @@ export const transferAstanaKostanayBlog: Post = {
   date: "2026-12-07",
   updated: "2026-12-07",
   image: cover,
-  imageWidth: 1400,
-  imageHeight: 1050,
+  imageWidth: 750,
+  imageHeight: 1333,
   minutes: 4,
   related: [
     "taksi-astana-mezhgorod",

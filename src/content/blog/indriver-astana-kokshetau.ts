@@ -1,13 +1,13 @@
 import type { Post } from "@/lib/blog";
-import cover from "@/assets/staria-interior-rear.webp";
+import cover from "@/assets/staria-night-road-stop.webp";
 
 export const indriverAstanaKokshetau: Post = {
   slug: "indriver-astana-kokshetau",
   date: "2026-12-07",
   updated: "2026-12-07",
   image: cover,
-  imageWidth: 1400,
-  imageHeight: 1050,
+  imageWidth: 750,
+  imageHeight: 1000,
   minutes: 5,
   related: ["transfer-astana-kokshetau", "indriver-astana-borovoe", "taksi-astana-mezhgorod"],
   service: "services",

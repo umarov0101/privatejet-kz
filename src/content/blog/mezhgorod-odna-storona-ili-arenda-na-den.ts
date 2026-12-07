@@ -1,5 +1,5 @@
 import type { Post } from "@/lib/blog";
-import cover from "@/assets/hero-staria-astana.webp";
+import cover from "@/assets/staria-mountain-road.webp";
 import { dirFacts } from "@/content/direction-facts";
 import { fmtKzt } from "@/content/rate";
 
@@ -11,8 +11,8 @@ export const mezhgorodOdnaStoronaIliArendaNaDen: Post = {
   date: "2026-12-07",
   updated: "2026-12-07",
   image: cover,
-  imageWidth: 1536,
-  imageHeight: 1024,
+  imageWidth: 750,
+  imageHeight: 1333,
   minutes: 5,
   related: ["taksi-astana-mezhgorod", "borovoe-na-odin-den-s-voditelem", "arenda-na-polnyy-den"],
   service: "services",

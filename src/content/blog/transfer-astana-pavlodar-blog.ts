@@ -1,5 +1,5 @@
 import type { Post } from "@/lib/blog";
-import cover from "@/assets/staria-side-open.webp";
+import cover from "@/assets/staria-steppe-wide.webp";
 import { dirFacts } from "@/content/direction-facts";
 
 const f = dirFacts("pavlodar");
@@ -9,8 +9,8 @@ export const transferAstanaPavlodarBlog: Post = {
   date: "2026-12-07",
   updated: "2026-12-07",
   image: cover,
-  imageWidth: 1536,
-  imageHeight: 1024,
+  imageWidth: 750,
+  imageHeight: 1333,
   minutes: 5,
   related: [
     "taksi-astana-mezhgorod",

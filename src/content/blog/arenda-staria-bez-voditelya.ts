@@ -1,13 +1,13 @@
 import type { Post } from "@/lib/blog";
-import cover from "@/assets/staria-side-open.webp";
+import cover from "@/assets/staria-evening-front.webp";
 
 export const arendaStariaBezVoditelya: Post = {
   slug: "arenda-staria-bez-voditelya",
   date: "2026-06-15",
   updated: "2026-06-16",
   image: cover,
-  imageWidth: 1536,
-  imageHeight: 1024,
+  imageWidth: 1400,
+  imageHeight: 1094,
   minutes: 6,
   related: [
     "hyundai-staria-luxe-obzor-salona",

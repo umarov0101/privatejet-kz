@@ -1,13 +1,13 @@
 import type { Post } from "@/lib/blog";
-import cover from "@/assets/astana-skyline-night.webp";
+import cover from "@/assets/staria-night-rear-city.webp";
 
 export const astanaVecheromSVoditelem: Post = {
   slug: "astana-vecherom-s-voditelem",
   date: "2026-12-07",
   updated: "2026-12-07",
   image: cover,
-  imageWidth: 1400,
-  imageHeight: 933,
+  imageWidth: 750,
+  imageHeight: 1000,
   minutes: 4,
   related: [
     "tur-po-astane-s-voditelem",
