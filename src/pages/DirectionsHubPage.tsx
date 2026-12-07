@@ -6,6 +6,7 @@ import { getDirectionText } from "@/content/directions-i18n";
 import { DAY_TRIP_KM_RATE, KM_RATE } from "@/content/rate";
 import { PHOTOS } from "@/content/images";
 import { withLocale } from "@/i18n/path";
+import type { Locale } from "@/i18n/dictionaries";
 
 const L = {
   ru: {
@@ -54,9 +55,31 @@ const L = {
     more: "Толығырақ және тапсырыс",
     km: "км",
   },
+  en: {
+    eyebrow: "Intercity",
+    h1: "Intercity and International Trips from Astana",
+    lead: "A Hyundai Staria LUXE with a driver for trips across Kazakhstan and beyond.",
+    cards: [
+      {
+        title: "One-way transfer",
+        price: `from ${KM_RATE} ₸/km`,
+        text: "Transfers from Astana to Borovoe (Burabay), Pavlodar, other cities of Kazakhstan and international destinations. The price is based on the route distance.",
+      },
+      {
+        title: "Day hire with an out-of-town trip",
+        price: "from 150 000 ₸",
+        text: `A car with a driver for 12 hours costs 150 000 ₸. When you leave Astana, intercity mileage is added at ${DAY_TRIP_KM_RATE} ₸/km both ways.`,
+      },
+    ],
+    note: "For multi-day trips, the hire is paid for each day.",
+    choose: "Choose a destination to see the price, travel time and book on WhatsApp.",
+    rate: `from ${KM_RATE} ₸/km`,
+    more: "Details and booking",
+    km: "km",
+  },
 } as const;
 
-export function DirectionsHubPage({ locale = "ru" }: { locale?: "ru" | "kz" }) {
+export function DirectionsHubPage({ locale = "ru" }: { locale?: Locale }) {
   const directions = allDirections();
   const l = L[locale];
 
@@ -114,7 +137,7 @@ export function DirectionsHubPage({ locale = "ru" }: { locale?: "ru" | "kz" }) {
                     </div>
                     <div className="flex flex-1 flex-col p-6">
                       <h2 className="font-display text-2xl leading-tight group-hover:text-gold transition-colors">
-                        Астана — {tx.city}
+                        {locale === "en" ? "Astana" : "Астана"} — {tx.city}
                       </h2>
                       <div className="mt-3 text-sm text-foreground/60">
                         ~{d.km} {l.km} · {tx.duration} · {l.rate}
@@ -143,4 +166,8 @@ export function DirectionsHubRu() {
 
 export function DirectionsHubKz() {
   return <DirectionsHubPage locale="kz" />;
+}
+
+export function DirectionsHubEn() {
+  return <DirectionsHubPage locale="en" />;
 }

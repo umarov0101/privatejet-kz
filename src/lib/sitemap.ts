@@ -92,12 +92,12 @@ export function buildSitemap(): string {
   }
 
   // Хаб направлений: ru + kz
-  const hubLocales: Locale[] = ["ru", "kz"];
+  const hubLocales: Locale[] = ["ru", "kz", "en"];
   for (const locale of hubLocales) {
     entries.push(urlEntry("/directions", locale, LANDINGS_UPDATED, "weekly", 0.8, hubLocales));
   }
 
-  // Межгородские посадочные: ru + kz (Боровое ещё en), с hreflang-альтернативами
+  // Межгородские посадочные: ru + kz + en, с hreflang-альтернативами
   for (const d of allDirections()) {
     const locales = directionLocales(d);
     for (const locale of locales) {

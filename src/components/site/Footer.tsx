@@ -39,7 +39,7 @@ export function Footer() {
             {nav.map((n) => (
               <li key={n.to}>
                 <Link
-                  to={n.to === "/directions" && locale === "en" ? n.to : withLocale(locale, n.to)}
+                  to={withLocale(locale, n.to)}
                   className="text-foreground/80 hover:text-gold transition-colors"
                 >
                   {n.label}

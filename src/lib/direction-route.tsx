@@ -28,23 +28,27 @@ const HUB = {
     title: "Астанадан бағыттар бойынша трансфер | Private Jet KZ",
     description: `Астанадан Hyundai Staria LUXE-те қалааралық трансфер: Бурабай, Щучинск, Қарағанды, Теміртау, Көкшетау, Павлодар, Екібастұз, Омбы және т.б. Бір бағытқа ${KM_RATE} ₸/км-ден, қала сыртына бір күнге жалға алу 150 000 ₸-ден.`,
   },
+  en: {
+    title: "Intercity Transfers from Astana with a Driver | Private Jet KZ",
+    description: `Private intercity transfers from Astana in a Hyundai Staria LUXE: Borovoe (Burabay), Shchuchinsk, Karaganda, Kokshetau, Pavlodar, Petropavl, Omsk and more. One way from ${KM_RATE} ₸/km, out-of-town day hire from 150 000 ₸.`,
+  },
 } as const;
 
-/** Хаб направлений: /directions (ru) и /kz/directions (kz). */
-export function directionsHubRoute(locale: "ru" | "kz") {
+/** Хаб направлений: /directions (ru), /kz/directions (kz), /en/directions (en). */
+export function directionsHubRoute(locale: Locale) {
   return {
     head: () => ({
       ...seo({
         ...HUB[locale],
         path: "/directions",
         locale,
-        locales: ["ru", "kz"],
+        locales: ["ru", "kz", "en"],
       }),
       scripts: [{ type: "application/ld+json", children: directionsHubBreadcrumbLd(locale) }],
     }),
     component: lazyRouteComponent(
       () => import("@/pages/DirectionsHubPage"),
-      locale === "kz" ? "DirectionsHubKz" : "DirectionsHubRu",
+      locale === "kz" ? "DirectionsHubKz" : locale === "en" ? "DirectionsHubEn" : "DirectionsHubRu",
     ),
   };
 }

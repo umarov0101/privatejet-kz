@@ -251,7 +251,7 @@ const KZ_INPUT: Record<string, KzInput> = {
   },
 };
 
-// ---------- EN (только Боровое) ----------
+// ---------- EN: Боровое, Караганда, Кокшетау (ручные тексты) ----------
 
 const EN_TEXT: Record<string, DirectionText> = {
   "transfer-astana-borovoe": {
@@ -416,6 +416,293 @@ const EN_TEXT: Record<string, DirectionText> = {
     ],
   },
 };
+
+// ---------- EN (остальные направления: общий шаблон) ----------
+
+const EN_CAR: Section = {
+  h2: "The car: Hyundai Staria LUXE",
+  text: "You travel in a top-trim Hyundai Staria LUXE: leather captain's seats with ottomans, multi-zone climate control, a panoramic roof and tinted windows with curtains. Wi-Fi, USB charging and bottled water are on board, so you can work, take calls or rest on a long drive. Up to 6 passengers with luggage; child seats are free.",
+};
+
+const EN_ORDER: Section = {
+  h2: "How to book",
+  text: "Send the date, time and pick-up address on WhatsApp — we confirm the car and the final price within minutes. The price is fixed in advance and does not change on the road. For intercity trips, book 1–2 days ahead. Our drivers speak basic conversational English and use a translation app when needed.",
+};
+
+const EN_BORDER: Section = {
+  h2: "Border and documents",
+  text: "This is an international route across the Kazakhstan–Russia border. Citizens of Kazakhstan and Russia do not need a visa — a valid passport is enough. Travellers with other passports should check Russian entry requirements before booking. Bring documents for every passenger, including birth certificates for children. The driver knows the border procedure and will guide you through it.",
+};
+
+type EnInput = {
+  city: string;
+  duration: string;
+  /** Короткое время для title: «9–11 h». */
+  short: string;
+  intro: string;
+  route: string;
+  extra?: Section;
+  timeAnswer: string;
+  extraFaq: { q: string; a: string }[];
+};
+
+function enText(d: Direction, k: EnInput): DirectionText {
+  const oneWay = fmtKzt(d.km * KM_RATE);
+  return {
+    city: k.city,
+    title: `Astana to ${k.city} Transfer: ${d.km} km, ${k.short}, Price`,
+    description: `Private transfer from Astana to ${k.city} in a Hyundai Staria LUXE with a driver: ~${d.km} km, ${k.duration}, from ${KM_RATE} ₸/km. Fixed price, book on WhatsApp.`,
+    h1: `Astana to ${k.city} Transfer`,
+    duration: k.duration,
+    intro: `${k.intro} The distance is about ${d.km} km and the drive takes ${k.duration}. The rate is from ${KM_RATE} ₸ per km, and we fix the total on WhatsApp before the trip.`,
+    sections: [
+      { h2: "Route and travel time", text: k.route },
+      ...(k.extra ? [k.extra] : []),
+      {
+        h2: "Price and what is included",
+        text: `The base rate is from ${KM_RATE} ₸ per km. The price includes pick-up at your address in Astana or at the airport, an experienced driver, fuel, toll road fees, water and Wi-Fi on board, and stops along the way. See the table below for one-way, return and return-with-waiting estimates.`,
+      },
+      EN_CAR,
+      ...(d.intl ? [EN_BORDER] : []),
+      EN_ORDER,
+    ],
+    faq: [
+      {
+        q: `How much is a transfer from Astana to ${k.city}?`,
+        a: `From ${KM_RATE} ₸ per km. At ~${d.km} km one way that is from ~${oneWay} ₸ per car for up to 6 passengers; we fix the exact total on WhatsApp when you book.`,
+      },
+      { q: `How long is the drive to ${k.city}?`, a: k.timeAnswer },
+      ...k.extraFaq,
+    ],
+  };
+}
+
+const VISA_FAQ = {
+  q: "Do I need a visa?",
+  a: "Citizens of Kazakhstan and Russia do not need a visa — a valid passport is enough. With another passport, check Russian entry requirements before the trip.",
+};
+
+const EN_INPUT: Record<string, EnInput> = {
+  "transfer-astana-omsk": {
+    city: "Omsk",
+    duration: "9–11 hours",
+    short: "9–11 h",
+    intro:
+      "A private transfer from Astana to Omsk in a Hyundai Staria LUXE takes you across the border to Russia with a personal driver and no changes.",
+    route:
+      "The road from Astana to Omsk runs north via Petropavl (Petropavlovsk) and the Kazakhstan–Russia border crossing. The drive takes 9–11 hours one way; time at the border depends on the queue. We stop for rest, food and fuel whenever you ask.",
+    timeAnswer:
+      "About 9–11 hours one way, including the border crossing. The exact time depends on how busy the checkpoint is.",
+    extraFaq: [
+      VISA_FAQ,
+      {
+        q: "Can I book the return trip from Omsk to Astana?",
+        a: "Yes. We arrange trips in both directions and can confirm the return transfer when you book.",
+      },
+    ],
+  },
+  "transfer-astana-chelyabinsk": {
+    city: "Chelyabinsk",
+    duration: "12–14 hours",
+    short: "12–14 h",
+    intro:
+      "A private transfer from Astana to Chelyabinsk in a Hyundai Staria LUXE is a direct ride with a driver — no train stations and no changes.",
+    route:
+      "The road from Astana to Chelyabinsk goes via Kostanay and the Kazakhstan–Russia border crossing. The drive takes 12–14 hours one way; time at the border depends on the queue. We stop for rest, food and fuel along the way.",
+    timeAnswer: "About 12–14 hours one way, including the border crossing via Kostanay.",
+    extraFaq: [VISA_FAQ],
+  },
+  "transfer-astana-barnaul": {
+    city: "Barnaul",
+    duration: "13–15 hours",
+    short: "13–15 h",
+    intro:
+      "A private transfer from Astana to Barnaul in a Hyundai Staria LUXE is a long-distance ride with a driver straight to your address, with no changes.",
+    route:
+      "The road from Astana to Barnaul runs via Pavlodar and the Kazakhstan–Russia border crossing. The drive takes 13–15 hours one way, so we make several stops for rest and food on the way.",
+    timeAnswer: "About 13–15 hours one way via Pavlodar and the border crossing.",
+    extraFaq: [VISA_FAQ],
+  },
+  "transfer-astana-magnitogorsk": {
+    city: "Magnitogorsk",
+    duration: "10–12 hours",
+    short: "10–12 h",
+    intro:
+      "A private transfer from Astana to Magnitogorsk in a Hyundai Staria LUXE is a direct ride with a personal driver, with no changes.",
+    route:
+      "The road from Astana to Magnitogorsk goes via Kostanay and the Kazakhstan–Russia border crossing. The drive takes 10–12 hours one way; time at the border depends on the queue. We stop for rest and food along the way.",
+    timeAnswer: "About 10–12 hours one way via Kostanay and the border crossing.",
+    extraFaq: [VISA_FAQ],
+  },
+  "transfer-astana-pavlodar": {
+    city: "Pavlodar",
+    duration: "5–6 hours",
+    short: "5–6 h",
+    intro:
+      "A private transfer from Astana to Pavlodar in a Hyundai Staria LUXE is a direct ride east with a personal driver, with no changes.",
+    route:
+      "The road from Astana to Pavlodar follows the national highway east and takes 5–6 hours one way. In winter or bad weather, allow extra time. We stop for rest and fuel whenever you ask.",
+    extra: {
+      h2: "On the way",
+      text: "Ekibastuz lies on the Astana–Pavlodar highway, about 130 km before Pavlodar, so both cities fit into one trip. For business trips with several meetings in Ekibastuz and Pavlodar, book the car with waiting time — we will agree the timing when you book.",
+    },
+    timeAnswer: "About 5–6 hours one way (~440 km on the national highway).",
+    extraFaq: [
+      {
+        q: "Can I go there and back on the same day?",
+        a: "Yes, with a tight schedule it is possible — tell us your timing on WhatsApp when you book.",
+      },
+    ],
+  },
+  "transfer-astana-petropavlovsk": {
+    city: "Petropavl (Petropavlovsk)",
+    duration: "5–6 hours",
+    short: "5–6 h",
+    intro:
+      "A private transfer from Astana to Petropavl (Petropavlovsk) in a Hyundai Staria LUXE is a comfortable ride with a driver to the north of Kazakhstan.",
+    route:
+      "The road from Astana to Petropavl goes north and takes 5–6 hours one way. Petropavl is on the way to Omsk, so you can continue into Russia in the same trip.",
+    extra: {
+      h2: "On the way",
+      text: "The road follows the A-1 highway via Shchuchinsk, past Borovoe (Burabay) and through Kokshetau. You can stop for lunch in Borovoe or for a meeting in Kokshetau — just list all stops when you book. From Petropavl you can continue to Omsk, our international route.",
+    },
+    timeAnswer: "About 5–6 hours one way (~450 km on the northern highway).",
+    extraFaq: [
+      {
+        q: "Can I continue to Omsk?",
+        a: "Yes. Petropavl is on the way to Omsk — we can book the transfer straight to your final destination.",
+      },
+    ],
+  },
+  "transfer-astana-kostanay": {
+    city: "Kostanay",
+    duration: "6.5–7 hours",
+    short: "6.5–7 h",
+    intro:
+      "A private transfer from Astana to Kostanay in a Hyundai Staria LUXE is a long-distance ride with a personal driver, with no changes.",
+    route:
+      "The road from Astana to Kostanay heads north-west and takes 6.5–7 hours one way. On a drive this long, one or two stops for rest and food are easy to arrange — just ask.",
+    timeAnswer: "About 6.5–7 hours one way (~570 km).",
+    extraFaq: [
+      {
+        q: "Can we stop on the way?",
+        a: "Yes. Stops for rest and food are included on this route — just tell the driver.",
+      },
+    ],
+  },
+  "transfer-astana-temirtau": {
+    city: "Temirtau",
+    duration: "about 2.5 hours",
+    short: "~2.5 h",
+    intro:
+      "A private transfer from Astana to Temirtau in a Hyundai Staria LUXE takes you door to door — most often for work: to the steel plant, contractors or meetings.",
+    route:
+      "Temirtau lies on the Astana–Karaganda highway, about 20–30 minutes before Karaganda. The road is a four-lane highway with no difficult sections, so the travel time is predictable — about 2.5 hours. Allow extra time in winter. If you need to go on to Karaganda, the route is easy to extend.",
+    extra: {
+      h2: "Popular ways to book",
+      list: [
+        "Business trip to industrial sites and back on the same day",
+        "Guests or contractors met at Astana airport (NQZ) and driven straight to Temirtau",
+        "Trip with waiting: the driver waits while your meetings run",
+        "Temirtau and Karaganda in one trip",
+      ],
+    },
+    timeAnswer: "About 2.5 hours on the Astana–Karaganda highway in normal conditions.",
+    extraFaq: [
+      {
+        q: "Can I go and come back on the same day?",
+        a: "Yes. The driver can wait for you and drive you back — we agree the waiting price on WhatsApp in advance.",
+      },
+      {
+        q: "Can we also stop in Karaganda?",
+        a: "Yes, Temirtau is on the way to Karaganda. List all stops when you book and we will price the full route.",
+      },
+    ],
+  },
+  "transfer-astana-ekibastuz": {
+    city: "Ekibastuz",
+    duration: "about 5 hours",
+    short: "~5 h",
+    intro:
+      "A private transfer from Astana to Ekibastuz in a Hyundai Staria LUXE is a direct ride with a driver to the energy centre of the Pavlodar region.",
+    route:
+      "Ekibastuz lies east of Astana on the Astana–Pavlodar highway, about 130 km before Pavlodar. The drive takes about 5 hours, with one convenient stop for coffee and fuel. If you need to go on to Pavlodar, the trip can be extended without changing cars.",
+    extra: {
+      h2: "Who it suits",
+      list: [
+        "Engineers and specialists travelling to coal mines and power stations",
+        "Teams of several people: the Staria seats up to 6 passengers with luggage",
+        "Travellers who land in Astana and want to go straight to Ekibastuz",
+        "Families who find the train inconvenient with children and luggage",
+      ],
+    },
+    timeAnswer: "About 5 hours one way (~400 km on the highway towards Pavlodar).",
+    extraFaq: [
+      {
+        q: "Can the trip continue to Pavlodar?",
+        a: "Yes, Ekibastuz is on the way to Pavlodar. Tell us your final destination when you book and we will price the whole route.",
+      },
+    ],
+  },
+  "transfer-astana-shchuchinsk": {
+    city: "Shchuchinsk",
+    duration: "2.5–3 hours",
+    short: "2.5–3 h",
+    intro:
+      "A private transfer from Astana to Shchuchinsk in a Hyundai Staria LUXE takes you to Lake Shchuchye and the Burabay resort area — to sanatoriums, hotels and holiday homes.",
+    route:
+      "The road follows the A-1 highway towards Kokshetau. Shchuchinsk is the first large town of the resort area, about 20 km from the village of Burabay (Borovoe). The drive takes 2.5–3 hours; on summer Fridays and holidays traffic leaving Astana can be heavy.",
+    extra: {
+      h2: "Where we drive",
+      list: [
+        "Sanatoriums and holiday resorts on Lake Shchuchye",
+        "Hotels and holiday homes around Shchuchinsk",
+        "On to Burabay (Borovoe) or Kokshetau",
+        "Back to Astana or straight to Astana airport (NQZ)",
+      ],
+    },
+    timeAnswer: "About 2.5–3 hours on the A-1 highway towards Kokshetau.",
+    extraFaq: [
+      {
+        q: "Can you drive me right to the sanatorium?",
+        a: "Yes. Give us the address or the name of the sanatorium — we drop you at the entrance and help with luggage.",
+      },
+      {
+        q: "Can I book the return trip for another date?",
+        a: "Yes. Book the return transfer now or later — just send the date and time on WhatsApp.",
+      },
+    ],
+  },
+  "transfer-astana-stepnogorsk": {
+    city: "Stepnogorsk",
+    duration: "2.5–3 hours",
+    short: "2.5–3 h",
+    intro:
+      "A private transfer from Astana to Stepnogorsk in a Hyundai Staria LUXE takes you with a driver to the north-east of the Akmola region.",
+    route:
+      "Stepnogorsk lies north-east of Astana. There is no direct motorway and part of the route runs on regional roads, so allow 2.5–3 hours one way, and more in winter. The driver checks the road and weather conditions in advance.",
+    extra: {
+      h2: "When a transfer is convenient",
+      list: [
+        "Business trips to Stepnogorsk industrial sites",
+        "Pick-up at Astana airport (NQZ) and straight on to Stepnogorsk",
+        "Visiting relatives with luggage and children",
+        "There and back in one day, with the driver waiting",
+      ],
+    },
+    timeAnswer: "About 2.5–3 hours one way; in winter it may take longer.",
+    extraFaq: [
+      {
+        q: "Can I return to Astana on the same day?",
+        a: "Yes. The driver waits and drives you back — we agree the waiting terms when you book.",
+      },
+    ],
+  },
+};
+
+for (const d of DIRECTIONS) {
+  if (!EN_TEXT[d.slug] && EN_INPUT[d.slug]) EN_TEXT[d.slug] = enText(d, EN_INPUT[d.slug]);
+}
 
 const KZ_TEXT: Record<string, DirectionText> = Object.fromEntries(
   DIRECTIONS.map((d) => [d.slug, kzText(d, KZ_INPUT[d.slug])]),

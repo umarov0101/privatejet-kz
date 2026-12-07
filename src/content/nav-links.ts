@@ -23,7 +23,7 @@ export const SERVICE_LINKS: Record<Locale, NavLink[]> = {
   ],
   en: [
     { to: "/en/airport", label: "Astana airport (NQZ) transfer" },
-    { to: "/en/transfer-astana-borovoe", label: "Astana — Borovoe transfer" },
+    { to: "/en/directions", label: "Intercity transfers from Astana" },
     { to: "/en/services", label: "All services & prices" },
   ],
 };
@@ -51,8 +51,13 @@ export const DIRECTION_LINKS: Record<Locale, NavLink[]> = {
   ],
   en: [
     { to: "/en/transfer-astana-borovoe", label: "Astana — Borovoe (Burabay)" },
+    { to: "/en/transfer-astana-shchuchinsk", label: "Astana — Shchuchinsk" },
     { to: "/en/transfer-astana-karaganda", label: "Astana — Karaganda" },
+    { to: "/en/transfer-astana-temirtau", label: "Astana — Temirtau" },
     { to: "/en/transfer-astana-kokshetau", label: "Astana — Kokshetau" },
+    { to: "/en/transfer-astana-ekibastuz", label: "Astana — Ekibastuz" },
+    { to: "/en/transfer-astana-stepnogorsk", label: "Astana — Stepnogorsk" },
+    { to: "/en/directions", label: "All destinations →" },
   ],
 };
 

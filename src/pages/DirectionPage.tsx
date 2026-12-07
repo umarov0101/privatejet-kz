@@ -54,7 +54,7 @@ const L = {
     wa: (city: string) => `Сәлеметсіз бе! Астана — ${city} трансферіне тапсырыс бергім келеді.`,
   },
   en: {
-    back: "← Home",
+    back: "← All destinations",
     distance: "Distance",
     duration: "Travel time",
     price: "Price",
@@ -87,7 +87,7 @@ export function DirectionPage({ dir, locale = "ru" }: { dir: Direction; locale?:
   const tx = getDirectionText(dir, locale);
   const photo = PHOTOS[dir.photo];
   const oneWay = dir.km * KM_RATE;
-  const hubPath = locale === "en" ? "/en" : withLocale(locale, "/directions");
+  const hubPath = withLocale(locale, "/directions");
 
   return (
     <>

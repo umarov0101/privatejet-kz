@@ -23,12 +23,8 @@ export const DIRECTION_SLUGS = [
   "transfer-astana-stepnogorsk",
 ] as const;
 
-/** Направления, у которых есть английская версия. */
-export const DIRECTION_EN_SLUGS: readonly string[] = [
-  "transfer-astana-borovoe",
-  "transfer-astana-karaganda",
-  "transfer-astana-kokshetau",
-];
+/** Направления, у которых есть английская версия (сейчас — все). */
+export const DIRECTION_EN_SLUGS: readonly string[] = DIRECTION_SLUGS;
 
 export const LANDING_SLUGS: readonly string[] = [
   "arenda-hyundai-staria",

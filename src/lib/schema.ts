@@ -435,7 +435,7 @@ export function directionServiceLd(dir: Direction, tx: DirectionText, locale: Lo
 /** Хаб направлений есть на ru и kz; для en крошка ведёт сразу на страницу. */
 export function directionBreadcrumbLd(dir: Direction, tx: DirectionText, locale: Locale): string {
   const items = [crumb(locale, HOME_LABEL[locale], "/")];
-  if (locale !== "en") items.push(crumb(locale, DIRECTIONS_LABEL[locale], "/directions"));
+  items.push(crumb(locale, DIRECTIONS_LABEL[locale], "/directions"));
   items.push(crumb(locale, tx.h1, `/${dir.slug}`));
   return crumbsLd(locale, items);
 }
