@@ -15,8 +15,9 @@ Private Jet KZ — сервис VIP-трансфера в Астане на Hyun
 - Аренда по часам (мин. 3 часа): от 15 000 ₸ / час
 - Аренда на полный день (12 ч): от 150 000 ₸
 - Аренда без водителя (8–11 мест): от 80 000 ₸/сутки (от 10 суток — 69 000 ₸)
-- Межгород (Боровое, Караганда, Кокшетау): от 200 ₸/км
+- Межгород (Боровое, Караганда, Кокшетау и ещё 11 городов): 500 ₸/км за машину, топливо и платные трассы включены
 - Встреча делегаций (от 2 машин): индивидуально
+- Все цены на одной странице: https://privatejet.kz/ceny-transfer-astana
 
 ## Автомобиль
 
@@ -36,16 +37,40 @@ Hyundai Staria LUXE (топовая комплектация):
 - Адрес: ул. Толе би, 25/1, Астана, Казахстан
 - 2GIS: https://2gis.kz/astana/firm/privatejetkz
 
+## Основные страницы
+
+- Трансфер из аэропорта Астаны (NQZ): https://privatejet.kz/airport
+- Цены на трансфер: https://privatejet.kz/ceny-transfer-astana
+- Минивэн с водителем: https://privatejet.kz/miniven-s-voditelem
+- Встреча делегаций: https://privatejet.kz/vstrecha-delegaciy
+- Свадебный кортеж: https://privatejet.kz/svadebnyy-kortezh
+- Трансфер с вокзала Нурлы Жол: https://privatejet.kz/transfer-vokzal-nurly-zhol
+- Аренда Hyundai Staria без водителя: https://privatejet.kz/arenda-hyundai-staria
+- Все направления межгорода: https://privatejet.kz/directions
+- English: https://privatejet.kz/en
+
 ## Полезные статьи
 
-- Трансфер Астана — Боровое (Бурабай): цена, время в пути, маршрут — https://privatejet.kz/blog/transfer-astana-borovoe
-- Встреча в аэропорту Астаны (NQZ): как работает meet & greet — https://privatejet.kz/blog/vstrecha-v-aeroportu-nqz
+- Как доехать из Астаны в Боровое: https://privatejet.kz/blog/transfer-astana-borovoe
+- Трансфер в отели и санатории Борового: https://privatejet.kz/blog/transfer-v-oteli-borovoe
+- Индрайвер или трансфер Астана — Боровое: https://privatejet.kz/blog/indriver-astana-borovoe
+- Из аэропорта Астаны в центр: LRT, такси или VIP-трансфер: https://privatejet.kz/blog/iz-aeroporta-astany-v-centr
+- Встреча в аэропорту Астаны (NQZ): https://privatejet.kz/blog/vstrecha-v-aeroportu-nqz
+- Цены на межгород из Астаны в 14 городов: https://privatejet.kz/blog/taksi-astana-mezhgorod
+- Как выбрать VIP-минивэн с водителем: https://privatejet.kz/blog/kak-vybrat-vip-miniven
 
 ## Зона работы
 
-Астана (Нур-Султан) и межгород:
-- Астана — Боровое (Бурабай): ~240 км
-- Астана — Караганда: ~220 км
-- Астана — Кокшетау: ~270 км
-- Астана — Павлодар: ~440 км
+Астана и межгород (расстояние, время в пути):
+- Боровое (Бурабай): ~240 км, ~3 ч
+- Щучинск: ~220 км, ~3 ч
+- Караганда: ~220 км, 2,5–3 ч
+- Темиртау: ~200 км, ~2,5 ч
+- Кокшетау: ~270 км, 3–3,5 ч
+- Степногорск: ~200 км
+- Экибастуз: ~400 км, ~5 ч
+- Павлодар: ~440 км, 5–6 ч
+- Петропавловск: ~450 км, 5–6 ч
+- Костанай: ~570 км, 6,5–7 ч
+- Россия: Омск, Челябинск, Магнитогорск, Барнаул
 - Аэропорт: NQZ (Международный аэропорт Астана)
