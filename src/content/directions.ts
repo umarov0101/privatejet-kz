@@ -41,7 +41,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-omsk",
     city: "Омск",
-    title: "Трансфер Астана — Омск: цена, время в пути | Private Jet KZ",
+    title: "Трансфер Астана — Омск: 760 км, 9–11 ч в пути, цена",
     description:
       "Трансфер Астана — Омск на Hyundai Staria LUXE с водителем: ~760 км, 9–11 часов в пути, от 500 ₸/км. Комфортная междугородняя поездка, заказ в WhatsApp.",
     h1: "Трансфер Астана — Омск",
@@ -95,7 +95,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-borovoe",
     city: "Боровое",
-    title: "Трансфер Астана — Боровое: цена и заказ | Private Jet KZ",
+    title: "Трансфер Астана — Боровое: 240 км, ~3 ч в пути, цена",
     description:
       "Трансфер Астана — Боровое (Бурабай) на Hyundai Staria LUXE: ~240 км, около 3 часов, от 500 ₸/км. Поездка с водителем и остановками, заказ в WhatsApp.",
     h1: "Трансфер Астана — Боровое (Бурабай)",
@@ -135,7 +135,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-chelyabinsk",
     city: "Челябинск",
-    title: "Трансфер Астана — Челябинск: цена, время | Private Jet KZ",
+    title: "Трансфер Астана — Челябинск: 870 км, 12–14 ч в пути, цена",
     description:
       "Трансфер Астана — Челябинск на Hyundai Staria LUXE: ~870 км, 12–14 часов, от 500 ₸/км. Междугородняя поездка с водителем через границу, заказ в WhatsApp.",
     h1: "Трансфер Астана — Челябинск",
@@ -185,7 +185,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-karaganda",
     city: "Караганда",
-    title: "Трансфер Астана — Караганда: цена и заказ | Private Jet KZ",
+    title: "Трансфер Астана — Караганда: 220 км, 2,5–3 ч в пути, цена",
     description:
       "Трансфер Астана — Караганда на Hyundai Staria LUXE: ~220 км, 2,5–3 часа, от 500 ₸/км. Быстрая поездка с водителем, заказ в WhatsApp за 10 минут.",
     h1: "Трансфер Астана — Караганда",
@@ -225,7 +225,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-kokshetau",
     city: "Кокшетау",
-    title: "Трансфер Астана — Кокшетау: цена, время | Private Jet KZ",
+    title: "Трансфер Астана — Кокшетау: 270 км, 3–3,5 ч в пути, цена",
     description:
       "Трансфер Астана — Кокшетау на Hyundai Staria LUXE: ~270 км, 3–3,5 часа, от 500 ₸/км. Поездка с водителем, по пути в Боровое, заказ в WhatsApp.",
     h1: "Трансфер Астана — Кокшетау",
@@ -265,7 +265,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-barnaul",
     city: "Барнаул",
-    title: "Трансфер Астана — Барнаул: цена и время | Private Jet KZ",
+    title: "Трансфер Астана — Барнаул: 1000 км, 13–15 ч в пути, цена",
     description:
       "Трансфер Астана — Барнаул на Hyundai Staria LUXE: ~1000 км, 13–15 часов, от 500 ₸/км. Дальняя поездка с водителем через границу, заказ в WhatsApp.",
     h1: "Трансфер Астана — Барнаул",
@@ -315,7 +315,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-magnitogorsk",
     city: "Магнитогорск",
-    title: "Трансфер Астана — Магнитогорск: цена | Private Jet KZ",
+    title: "Трансфер Астана — Магнитогорск: 760 км, 10–12 ч в пути, цена",
     description:
       "Трансфер Астана — Магнитогорск на Hyundai Staria LUXE: ~760 км, 10–12 часов, от 500 ₸/км. Поездка с водителем через границу, заказ в WhatsApp.",
     h1: "Трансфер Астана — Магнитогорск",
@@ -359,7 +359,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-pavlodar",
     city: "Павлодар",
-    title: "Трансфер Астана — Павлодар: цена и заказ | Private Jet KZ",
+    title: "Трансфер Астана — Павлодар: 440 км, 5–6 ч в пути, цена",
     description:
       "Трансфер Астана — Павлодар на Hyundai Staria LUXE с водителем: ~440 км, 5–6 часов в пути, от 500 ₸/км. Комфортная межгородняя поездка, заказ в WhatsApp.",
     h1: "Трансфер Астана — Павлодар",
@@ -404,7 +404,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-petropavlovsk",
     city: "Петропавловск",
-    title: "Трансфер Астана — Петропавловск | Private Jet KZ",
+    title: "Трансфер Астана — Петропавловск: 450 км, 5–6 ч в пути, цена",
     description:
       "Трансфер Астана — Петропавловск на Hyundai Staria LUXE: ~450 км, 5–6 часов, от 500 ₸/км. Поездка с водителем, по пути в Омск, заказ в WhatsApp.",
     h1: "Трансфер Астана — Петропавловск",
@@ -443,7 +443,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-kostanay",
     city: "Костанай",
-    title: "Трансфер Астана — Костанай: цена и время | Private Jet KZ",
+    title: "Трансфер Астана — Костанай: 570 км, 6,5–7 ч в пути, цена",
     description:
       "Трансфер Астана — Костанай на Hyundai Staria LUXE: ~570 км, 6,5–7 часов, от 500 ₸/км. Комфортная поездка с водителем, заказ в WhatsApp.",
     h1: "Трансфер Астана — Костанай",
@@ -488,7 +488,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-temirtau",
     city: "Темиртау",
-    title: "Трансфер Астана — Темиртау: цена и заказ | Private Jet KZ",
+    title: "Трансфер Астана — Темиртау: 200 км, ~2,5 ч в пути, цена",
     description:
       "Трансфер Астана — Темиртау на Hyundai Staria LUXE с водителем: ~200 км, около 2,5 часа, от 500 ₸/км. Поездка на завод, встречу или домой, заказ в WhatsApp.",
     h1: "Трансфер Астана — Темиртау",
@@ -541,7 +541,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-ekibastuz",
     city: "Экибастуз",
-    title: "Трансфер Астана — Экибастуз: цена, время | Private Jet KZ",
+    title: "Трансфер Астана — Экибастуз: 400 км, ~5 ч в пути, цена",
     description:
       "Трансфер Астана — Экибастуз на Hyundai Staria LUXE: ~400 км, около 5 часов, от 500 ₸/км. Поездка с водителем без пересадок, цена фиксируется заранее.",
     h1: "Трансфер Астана — Экибастуз",
@@ -589,7 +589,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-shchuchinsk",
     city: "Щучинск",
-    title: "Трансфер Астана — Щучинск: цена и заказ | Private Jet KZ",
+    title: "Трансфер Астана — Щучинск: 220 км, ~2,5–3 ч в пути, цена",
     description:
       "Трансфер Астана — Щучинск на Hyundai Staria LUXE: ~220 км, 2,5–3 часа, от 500 ₸/км. До санатория, базы отдыха или в Бурабай, заказ в WhatsApp.",
     h1: "Трансфер Астана — Щучинск",
@@ -642,7 +642,7 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-stepnogorsk",
     city: "Степногорск",
-    title: "Трансфер Астана — Степногорск: цена | Private Jet KZ",
+    title: "Трансфер Астана — Степногорск: 200 км, ~2,5–3 ч в пути, цена",
     description:
       "Трансфер Астана — Степногорск на Hyundai Staria LUXE с водителем: ~200 км, 2,5–3 часа, от 500 ₸/км. Поездка без пересадок, цена фиксируется заранее.",
     h1: "Трансфер Астана — Степногорск",

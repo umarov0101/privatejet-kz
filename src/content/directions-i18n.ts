@@ -53,7 +53,7 @@ function kzText(d: Direction, k: KzInput): DirectionText {
   ];
   return {
     city: k.city,
-    title: `Астана — ${k.city} трансфері: бағасы мен уақыты | Private Jet KZ`,
+    title: `Астана — ${k.city} трансфері: ${d.km} км, жолда ${k.duration}, бағасы`,
     description: `Hyundai Staria LUXE-те жүргізушімен Астана — ${k.city} трансфері: ~${d.km} км, жолда ${k.duration}, 500 ₸/км-ден. Баға алдын ала бекітіледі, тапсырыс WhatsApp арқылы.`,
     h1: `Астана — ${k.city} трансфері`,
     duration: k.duration,
@@ -262,7 +262,7 @@ const KZ_INPUT: Record<string, KzInput> = {
 const EN_TEXT: Record<string, DirectionText> = {
   "transfer-astana-borovoe": {
     city: "Borovoe",
-    title: "Astana to Borovoe (Burabay) Transfer: Price & Booking | Private Jet KZ",
+    title: "Astana to Borovoe (Burabay) Transfer: 240 km, ~3 h, Price",
     description:
       "Private transfer from Astana to Borovoe (Burabay) in a Hyundai Staria LUXE with a driver: ~240 km, about 3 hours, from 500 ₸/km. Fixed price, book on WhatsApp.",
     h1: "Astana to Borovoe (Burabay) Transfer",
