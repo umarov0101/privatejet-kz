@@ -1,3 +1,4 @@
+import { formatPostDate } from "@/lib/format-date";
 import { Link } from "@tanstack/react-router";
 import { useLocale } from "@/i18n/context";
 import { photoAltBySrc } from "@/content/images";
@@ -7,12 +8,7 @@ import { FinalCTA } from "@/components/site/FinalCTA";
 import { allPosts } from "@/lib/blog";
 
 function formatDate(iso: string, locale: string) {
-  const map: Record<string, string> = { ru: "ru-RU", kz: "kk-KZ", en: "en-US" };
-  return new Intl.DateTimeFormat(map[locale] ?? "ru-RU", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  }).format(new Date(iso));
+  return formatPostDate(iso, locale);
 }
 
 export function BlogIndexPage() {

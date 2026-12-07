@@ -1,3 +1,4 @@
+import { formatPostDate } from "@/lib/format-date";
 import { Link, useLoaderData } from "@tanstack/react-router";
 import type { PostData } from "@/lib/route-data";
 import { useLocale } from "@/i18n/context";
@@ -40,6 +41,12 @@ const SERVICE_LINKS: Record<
   },
 };
 
+const WA_ASK: Record<string, string> = {
+  ru: "Уточнить в WhatsApp",
+  kz: "WhatsApp арқылы нақтылау",
+  en: "Ask on WhatsApp",
+};
+
 const ORDER_TITLE: Record<string, string> = {
   ru: "Готовы заказать?",
   kz: "Тапсырыс беруге дайынсыз ба?",
@@ -47,12 +54,7 @@ const ORDER_TITLE: Record<string, string> = {
 };
 
 function formatDate(iso: string, locale: string) {
-  const map: Record<string, string> = { ru: "ru-RU", kz: "kk-KZ", en: "en-US" };
-  return new Intl.DateTimeFormat(map[locale] ?? "ru-RU", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  }).format(new Date(iso));
+  return formatPostDate(iso, locale);
 }
 
 function renderBlock(block: Block, i: number) {
@@ -148,6 +150,12 @@ export function BlogPostPage({ post }: { post: Post }) {
   const orders = (post.orderSlugs ?? [])
     .map((slug) => orderLink(slug, locale))
     .filter((x): x is NonNullable<typeof x> => x !== null);
+  // Если коммерческой страницы нет на этом языке — ведём на страницу услуги,
+  // чтобы блок заказа был в каждой статье.
+  if (orders.length === 0 && post.service) {
+    const s = SERVICE_LINKS[post.service];
+    orders.push({ to: withLocale(locale, s.to), label: s.label[locale] });
+  }
 
   return (
     <>
@@ -214,6 +222,14 @@ export function BlogPostPage({ post }: { post: Post }) {
                   </li>
                 ))}
               </ul>
+              <a
+                href={wa(c.title)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium text-background bg-gradient-to-br from-[var(--gold-bright)] to-[var(--gold)] hover:scale-[1.02] transition-transform"
+              >
+                {WA_ASK[locale]}
+              </a>
             </div>
           )}
 

@@ -25,6 +25,26 @@ import { transferVOteliBorovoe } from "@/content/blog/transfer-v-oteli-borovoe";
 import { indriverAstanaKokshetau } from "@/content/blog/indriver-astana-kokshetau";
 import { transferAstanaOmskGranica } from "@/content/blog/transfer-astana-omsk-granica";
 import { transferDlyaInostrancevAstana } from "@/content/blog/transfer-dlya-inostrancev-astana";
+import { transferAeroportOteliAstany } from "@/content/blog/transfer-aeroport-oteli-astany";
+import { zaderzhkaReysaNochnoyPrilet } from "@/content/blog/zaderzhka-reysa-nochnoy-prilet";
+import { transferAstanaPavlodarBlog } from "@/content/blog/transfer-astana-pavlodar-blog";
+import { transferAstanaPetropavlovskBlog } from "@/content/blog/transfer-astana-petropavlovsk-blog";
+import { transferAstanaKostanayBlog } from "@/content/blog/transfer-astana-kostanay-blog";
+import { astanaEkibastuzBayanaul } from "@/content/blog/astana-ekibastuz-bayanaul";
+import { borovoeNaOdinDenSVoditelem } from "@/content/blog/borovoe-na-odin-den-s-voditelem";
+import { mezhgorodOdnaStoronaIliArendaNaDen } from "@/content/blog/mezhgorod-odna-storona-ili-arenda-na-den";
+import { vipTransferIliTaksiBiznesKlassa } from "@/content/blog/vip-transfer-ili-taksi-biznes-klassa";
+import { transferEkspoKongressCentr } from "@/content/blog/transfer-ekspo-kongress-centr";
+import { komandirovkaVAstanuTransport } from "@/content/blog/komandirovka-v-astanu-transport";
+import { vstrechaInostrannogoGostyaChekList } from "@/content/blog/vstrecha-inostrannogo-gostya-chek-list";
+import { transportKorporativnoeMeropriyatie } from "@/content/blog/transport-korporativnoe-meropriyatie";
+import { transferArtistovKoncerty } from "@/content/blog/transfer-artistov-koncerty";
+import { kortezhToyUzatuKudalyk } from "@/content/blog/kortezh-toy-uzatu-kudalyk";
+import { astanaVecheromSVoditelem } from "@/content/blog/astana-vecherom-s-voditelem";
+import { shopingAstanaSVoditelem } from "@/content/blog/shoping-astana-s-voditelem";
+import { astanaZaPoldnyaPeresadka } from "@/content/blog/astana-za-poldnya-peresadka";
+import { transferPozhilyhRoditeley } from "@/content/blog/transfer-pozhilyh-roditeley";
+import { poezdkaSDetmiPoKazakhstanu } from "@/content/blog/poezdka-s-detmi-po-kazakhstanu";
 
 // Блоки контента статьи — рендерятся в семантический HTML (h2/h3/p/ul/...).
 export type Block =
@@ -97,6 +117,26 @@ export const POSTS: Post[] = [
   indriverAstanaKokshetau,
   transferAstanaOmskGranica,
   transferDlyaInostrancevAstana,
+  transferAeroportOteliAstany,
+  zaderzhkaReysaNochnoyPrilet,
+  transferAstanaPavlodarBlog,
+  transferAstanaPetropavlovskBlog,
+  transferAstanaKostanayBlog,
+  astanaEkibastuzBayanaul,
+  borovoeNaOdinDenSVoditelem,
+  mezhgorodOdnaStoronaIliArendaNaDen,
+  vipTransferIliTaksiBiznesKlassa,
+  transferEkspoKongressCentr,
+  komandirovkaVAstanuTransport,
+  vstrechaInostrannogoGostyaChekList,
+  transportKorporativnoeMeropriyatie,
+  transferArtistovKoncerty,
+  kortezhToyUzatuKudalyk,
+  astanaVecheromSVoditelem,
+  shopingAstanaSVoditelem,
+  astanaZaPoldnyaPeresadka,
+  transferPozhilyhRoditeley,
+  poezdkaSDetmiPoKazakhstanu,
 ];
 
 export function allPosts(): Post[] {
