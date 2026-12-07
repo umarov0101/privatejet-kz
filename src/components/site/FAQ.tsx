@@ -11,8 +11,8 @@ const faqTitles = {
 const faqs = {
   ru: [
     {
-      q: "Можно ли оплатить картой?",
-      a: "Да, принимаем оплату картой, наличными и переводом на карту. Уточните удобный способ при бронировании.",
+      q: "Какие способы оплаты вы принимаете?",
+      a: "Оплатить поездку можно любым удобным способом:\n💳 Перевод на карту Visa to Visa\n🌐 PayPal\n💵 Наличными — ₸ / $ / € / ₽\nСпособ оплаты уточните при бронировании в WhatsApp.",
     },
     {
       q: "Что если рейс задержали?",
@@ -20,11 +20,11 @@ const faqs = {
     },
     {
       q: "Как далеко вы едете?",
-      a: "По всему Казахстану. Астана — Боровое, Караганда, Кокшетау, Павлодар и любые другие направления. Стоимость рассчитывается индивидуально.",
+      a: "По всему Казахстану и за его пределы: Боровое, Караганда, Кокшетау, Павлодар и другие направления. Трансфер в одну сторону, в том числе сразу из аэропорта, — 500 ₸/км за машину, топливо и платная трасса включены. Если нужно провести день в другом городе и вернуться — аренда на день 150 000 ₸ за 12 часов + 200 ₸/км в обе стороны.",
     },
     {
       q: "Нужно ли платить заранее?",
-      a: "Для подтверждения бронирования просим предоплату 10–20%. Остаток оплачивается по факту поездки — наличными, картой или переводом.",
+      a: "Для подтверждения бронирования просим предоплату 10–20%. Остаток оплачивается по факту поездки — переводом на карту, через PayPal или наличными.",
     },
     {
       q: "Сколько мест в автомобиле?",
@@ -61,8 +61,8 @@ const faqs = {
   ],
   kz: [
     {
-      q: "Картамен төлеуге бола ма?",
-      a: "Иә, карта, қолма-қол ақша және аударым арқылы қабылдаймыз. Брондау кезінде ыңғайлы тәсілді нақтылаңыз.",
+      q: "Қандай төлем тәсілдерін қабылдайсыздар?",
+      a: "Сапарды кез келген ыңғайлы тәсілмен төлеуге болады:\n💳 Visa to Visa картаға аударым\n🌐 PayPal\n💵 Қолма-қол — ₸ / $ / € / ₽\nТөлем тәсілін WhatsApp арқылы брондау кезінде нақтылаңыз.",
     },
     {
       q: "Рейс кешіктірілсе не болады?",
@@ -70,11 +70,11 @@ const faqs = {
     },
     {
       q: "Қаншалықты алыс жүресіздер?",
-      a: "Бүкіл Қазақстан бойынша. Астана — Бурабай, Қарағанды, Көкшетау, Павлодар және басқа бағыттар.",
+      a: "Бүкіл Қазақстан бойынша және одан тыс: Бурабай, Қарағанды, Көкшетау, Павлодар және басқа бағыттар. Бір бағытқа трансфер, оның ішінде әуежайдан тікелей, — көлікке 500 ₸/км, жанармай мен ақылы жол кіреді. Басқа қалада бір күн болып қайту керек болса — күндік жалға алу: 12 сағатқа 150 000 ₸ + екі бағытта 200 ₸/км.",
     },
     {
       q: "Алдын ала төлеу керек пе?",
-      a: "Брондауды растау үшін 10–20% алдын ала төлем сұраймыз. Қалғаны сапардан кейін — қолма-қол, картамен немесе аударыммен.",
+      a: "Брондауды растау үшін 10–20% алдын ала төлем сұраймыз. Қалғаны сапардан кейін — картаға аударым, PayPal немесе қолма-қол.",
     },
     {
       q: "Көлікте неше орын бар?",
@@ -111,8 +111,8 @@ const faqs = {
   ],
   en: [
     {
-      q: "Can I pay by card?",
-      a: "Yes, we accept card, cash and bank transfer. Let us know your preferred method when booking.",
+      q: "Which payment methods do you accept?",
+      a: "You can pay in whichever way suits you:\n💳 Card transfer (Visa to Visa)\n🌐 PayPal\n💵 Cash — ₸ / $ / € / ₽\nLet us know your preferred method when booking on WhatsApp.",
     },
     {
       q: "What if my flight is delayed?",
@@ -120,11 +120,11 @@ const faqs = {
     },
     {
       q: "How far do you travel?",
-      a: "Across all of Kazakhstan. Astana to Burabay, Karaganda, Kokshetau, Pavlodar and beyond. Custom quote per route.",
+      a: "Across Kazakhstan and beyond: Burabay, Karaganda, Kokshetau, Pavlodar and more. A one-way transfer, including straight from the airport, is 500 ₸/km per car with fuel and tolls included. Spending the day in another city and coming back? A day rental is 150 000 ₸ for 12 hours + 200 ₸/km both ways.",
     },
     {
       q: "Do I need to pay in advance?",
-      a: "We ask for a 10–20% deposit to confirm the booking. The remaining balance is paid after the ride — by cash, card or transfer.",
+      a: "We ask for a 10–20% deposit to confirm the booking. The remaining balance is paid after the ride — by card transfer, PayPal or cash.",
     },
     {
       q: "How many passengers fit?",
@@ -210,7 +210,9 @@ export function FAQ() {
                   className="overflow-hidden transition-all duration-400"
                   style={{ maxHeight: open === i ? "600px" : "0px" }}
                 >
-                  <p className="px-7 pb-6 text-foreground/70 leading-relaxed">{item.a}</p>
+                  <p className="px-7 pb-6 text-foreground/70 leading-relaxed whitespace-pre-line">
+                    {item.a}
+                  </p>
                 </div>
               </div>
             </Reveal>

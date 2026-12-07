@@ -2,23 +2,54 @@ import { Link } from "@tanstack/react-router";
 import { Reveal } from "@/components/site/Reveal";
 import { FinalCTA } from "@/components/site/FinalCTA";
 import { allDirections } from "@/content/directions";
-import { getDirectionText, KM_RATE } from "@/content/directions-i18n";
+import { getDirectionText } from "@/content/directions-i18n";
+import { DAY_TRIP_KM_RATE, KM_RATE } from "@/content/rate";
 import { PHOTOS } from "@/content/images";
 import { withLocale } from "@/i18n/path";
 
 const L = {
   ru: {
     eyebrow: "Межгород",
-    h1: "Трансфер по направлениям",
-    lead: `Междугородние и международные поездки из Астаны на Hyundai Staria LUXE с водителем — от ${KM_RATE} ₸/км. Выберите направление: цена, время в пути и заказ в WhatsApp.`,
+    h1: "Междугородние и международные поездки из Астаны",
+    lead: "Hyundai Staria LUXE с водителем для поездок по Казахстану и за его пределы.",
+    cards: [
+      {
+        title: "Поездка в одну сторону",
+        price: `от ${KM_RATE} ₸/км`,
+        text: "Трансфер из Астаны в Боровое, Павлодар, другие города Казахстана и международные направления. Стоимость рассчитывается по километражу маршрута.",
+      },
+      {
+        title: "Аренда на день с выездом за город",
+        price: "от 150 000 ₸",
+        text: `Аренда автомобиля с водителем на 12 часов — 150 000 ₸. При выезде за пределы Астаны дополнительно оплачивается междугородний пробег — ${DAY_TRIP_KM_RATE} ₸/км в обе стороны.`,
+      },
+    ],
+    note: "При многодневных поездках аренда оплачивается за каждый день.",
+    choose:
+      "Выберите направление, чтобы узнать стоимость поездки, время в пути и оформить заказ в WhatsApp.",
     rate: `от ${KM_RATE} ₸/км`,
     more: "Подробнее и заказ",
     km: "км",
   },
   kz: {
     eyebrow: "Қалааралық",
-    h1: "Бағыттар бойынша трансфер",
-    lead: `Астанадан Hyundai Staria LUXE-те жүргізушімен қалааралық және халықаралық сапарлар — ${KM_RATE} ₸/км-ден. Бағытты таңдаңыз: баға, жол уақыты және WhatsApp арқылы тапсырыс.`,
+    h1: "Астанадан қалааралық және халықаралық сапарлар",
+    lead: "Қазақстан бойынша және одан тыс сапарларға жүргізушісі бар Hyundai Staria LUXE.",
+    cards: [
+      {
+        title: "Бір бағытқа сапар",
+        price: `${KM_RATE} ₸/км-ден`,
+        text: "Астанадан Бурабайға, Павлодарға, Қазақстанның басқа қалаларына және халықаралық бағыттарға трансфер. Құны маршруттың шақырымы бойынша есептеледі.",
+      },
+      {
+        title: "Қала сыртына шығумен бір күнге жалға алу",
+        price: "150 000 ₸-ден",
+        text: `Жүргізушісі бар көлікті 12 сағатқа жалға алу — 150 000 ₸. Астанадан тыс шыққанда қалааралық жүріс қосымша төленеді — екі бағытта ${DAY_TRIP_KM_RATE} ₸/км.`,
+      },
+    ],
+    note: "Көп күндік сапарларда жалға алу әр күн үшін төленеді.",
+    choose:
+      "Сапар құнын, жол уақытын білу және WhatsApp арқылы тапсырыс беру үшін бағытты таңдаңыз.",
     rate: `${KM_RATE} ₸/км-ден`,
     more: "Толығырақ және тапсырыс",
     km: "км",
@@ -39,6 +70,22 @@ export function DirectionsHubPage({ locale = "ru" }: { locale?: "ru" | "kz" }) {
             </div>
             <h1 className="font-display text-5xl md:text-7xl leading-[1.02]">{l.h1}</h1>
             <p className="mt-6 max-w-2xl text-foreground/70 text-lg">{l.lead}</p>
+          </Reveal>
+          <Reveal delay={100}>
+            <div className="mt-10 grid md:grid-cols-2 gap-5">
+              {l.cards.map((c) => (
+                <div
+                  key={c.title}
+                  className="rounded-2xl border border-gold/25 bg-[var(--surface)]/60 p-6 md:p-7"
+                >
+                  <h2 className="font-display text-2xl leading-tight">{c.title}</h2>
+                  <div className="mt-2 font-display text-3xl gradient-gold-text">{c.price}</div>
+                  <p className="mt-4 text-foreground/75 leading-relaxed">{c.text}</p>
+                </div>
+              ))}
+            </div>
+            <p className="mt-5 text-sm text-foreground/60">{l.note}</p>
+            <p className="mt-8 text-foreground/80">{l.choose}</p>
           </Reveal>
         </div>
       </section>
