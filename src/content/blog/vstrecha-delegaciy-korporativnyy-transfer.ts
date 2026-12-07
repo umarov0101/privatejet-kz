@@ -4,12 +4,13 @@ import cover from "@/assets/fleet-real-4.webp";
 export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
   slug: "vstrecha-delegaciy-korporativnyy-transfer",
   date: "2026-06-16",
-  updated: "2026-06-16",
+  updated: "2026-12-07",
   image: cover,
   imageWidth: 750,
   imageHeight: 1000,
   minutes: 6,
   related: [
+    "kak-vybrat-vip-miniven",
     "vstrecha-v-aeroportu-nqz",
     "transfer-na-konferentsii-astana",
     "svadebnyy-kortezh-astana",
@@ -166,6 +167,21 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
         {
           type: "p",
           text: "We're not an aggregator: 5 owned Hyundai Staria LUXE and a permanent team of drivers. That means several cars are genuinely identical and the service level is predictable. For a delegation, where everything is on show, that's decisive.",
+        },
+        { type: "h2", text: "A typical delegation day in Astana" },
+        {
+          type: "p",
+          text: "Guests land at NQZ on different flights — each is met with a name sign and taken to the hotel. The next morning the motorcade picks the group up for meetings at ministries, offices or business centres, waits between stops and takes everyone to lunch and back. In the evening — a dinner or a cultural programme, then back to the hotel. On the last day each guest is driven to the airport according to their own flight. One coordinator on WhatsApp keeps the whole schedule.",
+        },
+        {
+          type: "table",
+          head: ["Service", "Price"],
+          rows: [
+            ["Airport meet & greet, per car", "from 25 000 ₸"],
+            ["Car with driver, hourly (3 hours minimum)", "from 15 000 ₸/hour"],
+            ["Full day, 12 hours, per car", "150 000 ₸"],
+            ["Motorcade of 2–5 identical cars", "ask on WhatsApp"],
+          ],
         },
         { type: "h2", text: "How to book?" },
         {

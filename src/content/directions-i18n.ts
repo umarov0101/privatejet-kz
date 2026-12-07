@@ -45,7 +45,7 @@ function kzText(d: Direction, k: KzInput): DirectionText {
     ...(k.extra ? [k.extra] : []),
     {
       h2: "Бағасы және оған не кіреді",
-      text: "Негізгі тариф — километріне 500 ₸-ден. Бағаға Астанадағы мекенжайға көлік беру, тәжірибелі жүргізуші, жанармай, су мен Wi-Fi, жолдағы аялдамалар кіреді. Бір бағытқа, барып-қайтуға және күтумен есеп — төмендегі кестеде.",
+      text: "Негізгі тариф — километріне 500 ₸-ден. Бағаға Астанадағы мекенжайға көлік беру, тәжірибелі жүргізуші, жанармай, ақылы жол учаскелерінің ақысы, су мен Wi-Fi, жолдағы аялдамалар кіреді. Бір бағытқа, барып-қайтуға және күтумен есеп — төмендегі кестеде.",
     },
     KZ_CAR,
     ...(d.intl ? [KZ_BORDER] : []),
@@ -285,7 +285,7 @@ const EN_TEXT: Record<string, DirectionText> = {
       },
       {
         h2: "Price and what is included",
-        text: "The base rate is from 500 ₸ per km. The price includes pick-up at your address in Astana, an experienced driver, fuel, water and Wi-Fi on board, and stops along the way. See the table below for one-way, return and return-with-waiting estimates.",
+        text: "The base rate is from 500 ₸ per km. The price includes pick-up at your address in Astana, an experienced driver, fuel, toll road fees, water and Wi-Fi on board, and stops along the way. See the table below for one-way, return and return-with-waiting estimates.",
       },
       {
         h2: "The car: Hyundai Staria LUXE",

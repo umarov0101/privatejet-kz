@@ -126,6 +126,18 @@ export default {
       });
     }
 
+    // /blog/ → /blog: постоянный 301 вместо временного 307 от роутера,
+    // чтобы Google склеивал адреса со слешем и без него.
+    if (url.pathname.length > 1 && url.pathname.endsWith("/")) {
+      return new Response(null, {
+        status: 301,
+        headers: {
+          Location: `${url.pathname.replace(/\/+$/, "") || "/"}${url.search}`,
+          ...SECURITY_HEADERS,
+        },
+      });
+    }
+
     // Serve clean robots.txt — bypasses Cloudflare's AI bot injection
     if (url.pathname === "/robots.txt") {
       return new Response(ROBOTS_TXT, {

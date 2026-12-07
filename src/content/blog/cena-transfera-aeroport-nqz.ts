@@ -4,12 +4,13 @@ import cover from "@/assets/staria-airport-fleet.webp";
 export const cenaTransferaAeroportNqz: Post = {
   slug: "cena-transfera-aeroport-nqz",
   date: "2026-06-15",
-  updated: "2026-06-16",
+  updated: "2026-12-07",
   image: cover,
   imageWidth: 900,
   imageHeight: 866,
   minutes: 5,
   related: [
+    "iz-aeroporta-astany-v-centr",
     "vstrecha-v-aeroportu-nqz",
     "vstrecha-delegaciy-korporativnyy-transfer",
     "tur-po-astane-s-voditelem",
@@ -161,6 +162,18 @@ export const cenaTransferaAeroportNqz: Post = {
             "Travelling as a group of up to 6 — one Staria beats two taxis.",
             "Need a round trip — agree both rides at once.",
             "Frequent flyer — discuss monthly corporate terms.",
+          ],
+        },
+        { type: "h2", text: "Arriving from abroad: what to expect" },
+        {
+          type: "ul",
+          items: [
+            "Passport control and baggage claim usually take a while on international flights — that is why 60 minutes of waiting after landing are free",
+            "Your driver speaks English and holds a sign with your name or company in the arrivals hall",
+            "Message us on WhatsApp once you land — mobile data or airport Wi-Fi is enough",
+            "The price is fixed in tenge before the trip; you can pay by cash, card or bank transfer",
+            "Need to change money or buy a local SIM card first? Tell the driver — waiting is included",
+            "Child seats are free; tell us the children's ages when booking",
           ],
         },
         { type: "h2", text: "How to book and pay?" },

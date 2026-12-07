@@ -4,15 +4,16 @@ import cover from "@/assets/staria-airport-meet.webp";
 export const vstrechaAeroportNqz: Post = {
   slug: "vstrecha-v-aeroportu-nqz",
   date: "2026-06-14",
-  updated: "2026-06-16",
+  updated: "2026-12-07",
   image: cover,
   imageWidth: 1536,
   imageHeight: 1024,
   minutes: 5,
   related: [
+    "iz-aeroporta-astany-v-centr",
+    "iz-aeroporta-na-vokzal-nurly-zhol",
     "cena-transfera-aeroport-nqz",
     "vstrecha-delegaciy-korporativnyy-transfer",
-    "nochnoy-transfer-v-astane",
   ],
   service: "airport",
   t: {
@@ -158,6 +159,18 @@ export const vstrechaAeroportNqz: Post = {
         {
           type: "p",
           text: "A transfer from NQZ to central Astana is from 25,000 ₸ per trip. The price is fixed at booking and does not change due to a delayed flight or traffic. Pay by cash, card or transfer — whatever suits you.",
+        },
+        { type: "h2", text: "Arriving from abroad: practical tips" },
+        {
+          type: "ul",
+          items: [
+            "Passport control and baggage claim usually take a while on international flights — that is why 60 minutes of waiting after landing are free",
+            "Your driver speaks English and holds a sign with your name or company in the arrivals hall",
+            "Message us on WhatsApp once you land — mobile data or airport Wi-Fi is enough",
+            "Going straight to Borovoe (Burabay) or another city? The driver can take you there directly, no stop in Astana",
+            "Need to change money or buy a local SIM card first? Tell the driver — waiting is included",
+            "Child seats are free; tell us the children's ages when booking",
+          ],
         },
         { type: "h2", text: "How to book meet & greet?" },
         {

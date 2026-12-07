@@ -9,7 +9,7 @@ export const transferAstanaBorovoe: Post = {
   imageWidth: 1536,
   imageHeight: 1024,
   minutes: 6,
-  related: ["transfer-astana-kokshetau", "transfer-astana-karaganda", "indriver-astana-borovoe"],
+  related: ["indriver-astana-borovoe", "transfer-astana-kokshetau", "transfer-astana-karaganda"],
   service: "services",
   orderSlugs: ["transfer-astana-borovoe", "transfer-astana-shchuchinsk"],
   t: {
@@ -43,6 +43,7 @@ export const transferAstanaBorovoe: Post = {
           items: [
             "Подача Hyundai Staria LUXE к вашему адресу в Астане в назначенное время",
             "Опытный водитель, знающий трассу и точки отдыха",
+            "Топливо и оплата платной трассы А-1 — уже в цене",
             "Бутылка воды, Wi-Fi и зарядка USB-C / Type-A в салоне",
             "Остановки в пути по запросу — кафе, заправка, фото",
             "Помощь с багажом и встреча/проводы у входа в отель",
@@ -64,7 +65,7 @@ export const transferAstanaBorovoe: Post = {
         { type: "h2", text: "Поезд, автобус или VIP-трансфер: что выбрать" },
         {
           type: "p",
-          text: "В Боровое можно добраться тремя способами. Поезд из Астаны идёт до станции «Курорт Боровое» — оттуда до отелей ещё нужно доехать на такси. Автобусы ходят с автовокзала, часто с пересадкой в Щучинске. На машине дорога идёт по платной трассе А-1, а на въезде в национальный парк «Бурабай» взимается плата за посещение — суммы уточняйте на месте, они меняются.",
+          text: "В Боровое можно добраться тремя способами. Поезд из Астаны идёт до станции «Курорт Боровое» — оттуда до отелей ещё нужно доехать на такси. Автобусы ходят с автовокзала, часто с пересадкой в Щучинске. На машине дорога идёт по платной трассе А-1 (в нашем трансфере оплата трассы уже входит в цену), а на въезде в национальный парк «Бурабай» взимается плата за посещение — суммы уточняйте на месте, они меняются.",
         },
         {
           type: "table",
@@ -158,7 +159,7 @@ export const transferAstanaBorovoe: Post = {
         { type: "h2", text: "Пойыз, автобус немесе VIP трансфер" },
         {
           type: "p",
-          text: "Пойыз Астанадан «Курорт Боровое» бекетіне дейін барады — одан қонақүйге таксимен жету керек. Автобустар автовокзалдан жүреді, жиі Щучинскіде ауысумен. Көлікпен жол ақылы А-1 трассасымен өтеді, «Бурабай» ұлттық паркіне кіру ақылы — сомасын орнында нақтылаңыз. VIP трансфер есіктен есікке дейін жеткізеді: жүргізуші сізді үйден немесе әуежайдан алып, тікелей қонақүйге апарады, жолда сіз қалаған жерде тоқтайды.",
+          text: "Пойыз Астанадан «Курорт Боровое» бекетіне дейін барады — одан қонақүйге таксимен жету керек. Автобустар автовокзалдан жүреді, жиі Щучинскіде ауысумен. Көлікпен жол ақылы А-1 трассасымен өтеді (біздің трансферде жол ақысы бағаға кіреді), «Бурабай» ұлттық паркіне кіру ақылы — сомасын орнында нақтылаңыз. VIP трансфер есіктен есікке дейін жеткізеді: жүргізуші сізді үйден немесе әуежайдан алып, тікелей қонақүйге апарады, жолда сіз қалаған жерде тоқтайды.",
         },
         { type: "h2", text: "Қалай брондау керек?" },
         {
@@ -232,7 +233,7 @@ export const transferAstanaBorovoe: Post = {
         { type: "h2", text: "Train, bus or VIP transfer" },
         {
           type: "p",
-          text: "The train from Astana runs to Kurort Borovoe station — from there you still need a taxi to your hotel. Buses leave from the bus station, often with a change in Shchuchinsk. By car, the route follows the A-1 toll road, and there is an entry fee for Burabay National Park — check the current amounts locally. A VIP transfer is door to door: your driver picks you up at home or at the airport and takes you straight to your hotel, with stops wherever you like.",
+          text: "The train from Astana runs to Kurort Borovoe station — from there you still need a taxi to your hotel. Buses leave from the bus station, often with a change in Shchuchinsk. By car, the route follows the A-1 toll road (with our transfer the toll is included in the price), and there is an entry fee for Burabay National Park — check the current amounts locally. A VIP transfer is door to door: your driver picks you up at home or at the airport and takes you straight to your hotel, with stops wherever you like.",
         },
         { type: "h2", text: "How to book?" },
         {

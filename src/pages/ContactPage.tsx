@@ -3,13 +3,17 @@ import { Reveal } from "@/components/site/Reveal";
 import { ADDRESS_RU, PHONE, TEL, wa } from "@/i18n/dictionaries";
 import skyline from "@/assets/astana-skyline-night.webp";
 import { Instagram, Youtube } from "lucide-react";
+import { PageExtraSections } from "@/components/site/PageExtraSections";
+import { CONTACT_EXTRA } from "@/content/page-extra";
 
 const INSTAGRAM_URL = "https://www.instagram.com/private_jet.kz";
 const YOUTUBE_URL = "https://www.youtube.com/channel/UCAAx3YHdlbb7GMpiIXscRwA";
 const MAP_SRC = `https://www.google.com/maps?q=${encodeURIComponent(`Private Jet KZ, ${ADDRESS_RU}`)}&z=15&output=embed`;
 
 export function ContactPage() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
+  const manager = { ru: "Менеджер · 24/7", kz: "Менеджер · 24/7", en: "Manager · 24/7" }[locale];
+  const social = { ru: "Мы в соцсетях", kz: "Әлеуметтік желілер", en: "Follow us" }[locale];
   const c = t.contactPage;
   return (
     <section className="relative min-h-screen pt-32 md:pt-44 pb-24 overflow-hidden">
@@ -44,7 +48,7 @@ export function ContactPage() {
               <div className="mt-3 font-display text-3xl group-hover:gradient-gold-text transition-colors">
                 {PHONE}
               </div>
-              <div className="mt-2 text-sm text-foreground/60">WhatsApp · {"Менеджер · 24/7"}</div>
+              <div className="mt-2 text-sm text-foreground/60">WhatsApp · {manager}</div>
             </a>
             <a
               href={`tel:${TEL}`}
@@ -54,16 +58,14 @@ export function ContactPage() {
               <div className="mt-3 font-display text-3xl group-hover:gradient-gold-text transition-colors">
                 {PHONE}
               </div>
-              <div className="mt-2 text-sm text-foreground/60">{"Менеджер · 24/7"}</div>
+              <div className="mt-2 text-sm text-foreground/60">{manager}</div>
             </a>
           </div>
         </Reveal>
 
         <Reveal delay={300}>
           <div className="mt-10 flex items-center gap-4">
-            <span className="text-xs uppercase tracking-[0.25em] text-foreground/50">
-              Мы в соцсетях
-            </span>
+            <span className="text-xs uppercase tracking-[0.25em] text-foreground/50">{social}</span>
             <a
               href={INSTAGRAM_URL}
               target="_blank"
@@ -113,6 +115,9 @@ export function ContactPage() {
             />
           </div>
         </Reveal>
+      </div>
+      <div className="relative mt-16">
+        <PageExtraSections data={CONTACT_EXTRA[locale]} />
       </div>
     </section>
   );

@@ -2,6 +2,8 @@ import { useLocale } from "@/i18n/context";
 import { PHOTOS, type PhotoKey } from "@/content/images";
 import { Reveal } from "@/components/site/Reveal";
 import { FinalCTA } from "@/components/site/FinalCTA";
+import { PageExtraSections } from "@/components/site/PageExtraSections";
+import { FLEET_EXTRA } from "@/content/page-extra";
 import interior from "@/assets/staria-interior-captain.webp";
 import detail from "@/assets/staria-airport-fleet.webp";
 import front from "@/assets/staria-front-headlights.webp";
@@ -125,6 +127,8 @@ export function FleetPage() {
           ))}
         </div>
       </section>
+
+      <PageExtraSections data={FLEET_EXTRA[locale]} />
 
       <FinalCTA />
     </>

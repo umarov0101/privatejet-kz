@@ -4,24 +4,29 @@ import cover from "@/assets/fleet-real-2.webp";
 export const transferAstanaKokshetau: Post = {
   slug: "transfer-astana-kokshetau",
   date: "2026-06-16",
-  updated: "2026-06-16",
+  updated: "2026-12-07",
   image: cover,
   imageWidth: 750,
   imageHeight: 1000,
   minutes: 5,
-  related: ["transfer-astana-borovoe", "transfer-astana-karaganda", "tur-po-astane-s-voditelem"],
+  related: [
+    "taksi-astana-mezhgorod",
+    "transfer-astana-borovoe",
+    "transfer-astana-karaganda",
+    "tur-po-astane-s-voditelem",
+  ],
   service: "services",
   orderSlugs: ["transfer-astana-kokshetau", "transfer-astana-shchuchinsk"],
   t: {
     ru: {
       title: "Дорога Астана — Кокшетау и Щучинск: маршрут, время, остановки",
-      tldr: "Трансфер из Астаны: до Кокшетау ~270 км (3–3,5 ч), до Щучинска ~230 км (~3 ч). Поездка на Hyundai Staria LUXE — от 500 ₸/км, итог фиксируем в WhatsApp. Щучинск по пути в Боровое — маршрут удобно совместить с отдыхом в Бурабае.",
+      tldr: "Трансфер из Астаны: до Кокшетау ~270 км (3–3,5 ч), до Щучинска ~220 км (~3 ч). Поездка на Hyundai Staria LUXE — от 500 ₸/км, итог фиксируем в WhatsApp. Щучинск по пути в Боровое — маршрут удобно совместить с отдыхом в Бурабае.",
       description:
-        "Дорога из Астаны в Кокшетау (~270 км) и Щучинск (~230 км): время в пути, остановки и как совместить поездку с отдыхом в Боровом.",
+        "Дорога из Астаны в Кокшетау (~270 км) и Щучинск (~220 км): время в пути, остановки и как совместить поездку с отдыхом в Боровом.",
       body: [
         {
           type: "p",
-          text: "Из Астаны до Кокшетау — около 270 км и 3–3,5 часов, до Щучинска — около 230 км и 3 часов. Поездка на Hyundai Staria LUXE с водителем стоит от 500 ₸/км; итог туда-обратно фиксируем при бронировании в WhatsApp.",
+          text: "Из Астаны до Кокшетау — около 270 км и 3–3,5 часов, до Щучинска — около 220 км и 3 часов. Поездка на Hyundai Staria LUXE с водителем стоит от 500 ₸/км; итог туда-обратно фиксируем при бронировании в WhatsApp.",
         },
         { type: "h2", text: "Расстояние и время" },
         {
@@ -29,7 +34,7 @@ export const transferAstanaKokshetau: Post = {
           head: ["Направление", "Расстояние", "Время в пути"],
           rows: [
             ["Кокшетау", "~270 км", "3–3,5 ч"],
-            ["Щучинск", "~230 км", "~3 ч"],
+            ["Щучинск", "~220 км", "~3 ч"],
             ["Боровое (по пути)", "~240 км", "~3 ч"],
           ],
         },
@@ -37,7 +42,7 @@ export const transferAstanaKokshetau: Post = {
           type: "ul",
           items: [
             "Астана — Кокшетау: ~270 км, 3–3,5 часа",
-            "Астана — Щучинск: ~230 км, около 3 часов",
+            "Астана — Щучинск: ~220 км, около 3 часов",
             "Щучинск — ворота в Боровое (Бурабай), удобно совместить",
           ],
         },
@@ -70,7 +75,7 @@ export const transferAstanaKokshetau: Post = {
         },
         {
           q: "Сколько ехать до Щучинска?",
-          a: "Около 3 часов (~230 км). Щучинск по пути в Боровое, поездку можно совместить.",
+          a: "Около 3 часов (~220 км). Щучинск по пути в Боровое, поездку можно совместить.",
         },
         {
           q: "Можно ли доехать до Борового этим же маршрутом?",
@@ -80,13 +85,13 @@ export const transferAstanaKokshetau: Post = {
     },
     kz: {
       title: "Астана — Көкшетау және Щучинск трансфері: баға мен уақыт",
-      tldr: "Астанадан трансфер: Көкшетауға ~270 км (3–3,5 сағ), Щучинскіге ~230 км (~3 сағ). Hyundai Staria LUXE сапары — 500 ₸/км бастап, қорытындыны WhatsApp-та бекітеміз. Щучинск Бурабайға баратын жолда — маршрутты демалыспен ұштастыруға болады.",
+      tldr: "Астанадан трансфер: Көкшетауға ~270 км (3–3,5 сағ), Щучинскіге ~220 км (~3 сағ). Hyundai Staria LUXE сапары — 500 ₸/км бастап, қорытындыны WhatsApp-та бекітеміз. Щучинск Бурабайға баратын жолда — маршрутты демалыспен ұштастыруға болады.",
       description:
-        "Астана — Көкшетау (~270 км) және Щучинск (~230 км) трансфері Hyundai Staria LUXE-те 500 ₸/км бастап. Жол уақыты және Бурабаймен қалай ұштастыруға болады.",
+        "Астана — Көкшетау (~270 км) және Щучинск (~220 км) трансфері Hyundai Staria LUXE-те 500 ₸/км бастап. Жол уақыты және Бурабаймен қалай ұштастыруға болады.",
       body: [
         {
           type: "p",
-          text: "Астанадан Көкшетауға дейін — шамамен 270 км және 3–3,5 сағат, Щучинскіге дейін — шамамен 230 км және 3 сағат. Жүргізушімен Hyundai Staria LUXE сапары 500 ₸/км бастап; барып-қайту қорытындысын WhatsApp-та брондау кезінде бекітеміз.",
+          text: "Астанадан Көкшетауға дейін — шамамен 270 км және 3–3,5 сағат, Щучинскіге дейін — шамамен 220 км және 3 сағат. Жүргізушімен Hyundai Staria LUXE сапары 500 ₸/км бастап; барып-қайту қорытындысын WhatsApp-та брондау кезінде бекітеміз.",
         },
         { type: "h2", text: "Қашықтық пен уақыт" },
         {
@@ -94,7 +99,7 @@ export const transferAstanaKokshetau: Post = {
           head: ["Бағыт", "Қашықтық", "Жол уақыты"],
           rows: [
             ["Көкшетау", "~270 км", "3–3,5 сағ"],
-            ["Щучинск", "~230 км", "~3 сағ"],
+            ["Щучинск", "~220 км", "~3 сағ"],
             ["Бурабай (жолда)", "~240 км", "~3 сағ"],
           ],
         },
@@ -102,7 +107,7 @@ export const transferAstanaKokshetau: Post = {
           type: "ul",
           items: [
             "Астана — Көкшетау: ~270 км, 3–3,5 сағат",
-            "Астана — Щучинск: ~230 км, шамамен 3 сағат",
+            "Астана — Щучинск: ~220 км, шамамен 3 сағат",
             "Щучинск — Бурабайға кіреберіс, ұштастыру ыңғайлы",
           ],
         },
@@ -135,7 +140,7 @@ export const transferAstanaKokshetau: Post = {
         },
         {
           q: "Щучинскіге дейін қанша уақыт?",
-          a: "Шамамен 3 сағат (~230 км). Щучинск Бурабайға баратын жолда, сапарды ұштастыруға болады.",
+          a: "Шамамен 3 сағат (~220 км). Щучинск Бурабайға баратын жолда, сапарды ұштастыруға болады.",
         },
         {
           q: "Осы маршрутпен Бурабайға жетуге бола ма?",
@@ -145,13 +150,13 @@ export const transferAstanaKokshetau: Post = {
     },
     en: {
       title: "Astana to Kokshetau & Shchuchinsk Transfer: Price and Time",
-      tldr: "From Astana: Kokshetau ~270 km (3–3.5 h), Shchuchinsk ~230 km (~3 h). A Hyundai Staria LUXE trip is from 500 ₸/km; we fix the total on WhatsApp. Shchuchinsk is on the way to Borovoe — easy to combine the route with a Burabay break.",
+      tldr: "From Astana: Kokshetau ~270 km (3–3.5 h), Shchuchinsk ~220 km (~3 h). A Hyundai Staria LUXE trip is from 500 ₸/km; we fix the total on WhatsApp. Shchuchinsk is on the way to Borovoe — easy to combine the route with a Burabay break.",
       description:
-        "Astana to Kokshetau (~270 km) and Shchuchinsk (~230 km) transfer in the Hyundai Staria LUXE from 500 ₸/km. Travel time and combining with a Borovoe trip.",
+        "Astana to Kokshetau (~270 km) and Shchuchinsk (~220 km) transfer in the Hyundai Staria LUXE from 500 ₸/km. Travel time and combining with a Borovoe trip.",
       body: [
         {
           type: "p",
-          text: "From Astana to Kokshetau is about 270 km and 3–3.5 hours; to Shchuchinsk about 230 km and 3 hours. A chauffeured Hyundai Staria LUXE trip costs from 500 ₸/km; we fix the round-trip total at booking on WhatsApp.",
+          text: "From Astana to Kokshetau is about 270 km and 3–3.5 hours; to Shchuchinsk about 220 km and 3 hours. A chauffeured Hyundai Staria LUXE trip costs from 500 ₸/km; we fix the round-trip total at booking on WhatsApp.",
         },
         { type: "h2", text: "Distance and time" },
         {
@@ -159,7 +164,7 @@ export const transferAstanaKokshetau: Post = {
           head: ["Destination", "Distance", "Travel time"],
           rows: [
             ["Kokshetau", "~270 km", "3–3.5 h"],
-            ["Shchuchinsk", "~230 km", "~3 h"],
+            ["Shchuchinsk", "~220 km", "~3 h"],
             ["Borovoe (en route)", "~240 km", "~3 h"],
           ],
         },
@@ -167,7 +172,7 @@ export const transferAstanaKokshetau: Post = {
           type: "ul",
           items: [
             "Astana — Kokshetau: ~270 km, 3–3.5 hours",
-            "Astana — Shchuchinsk: ~230 km, about 3 hours",
+            "Astana — Shchuchinsk: ~220 km, about 3 hours",
             "Shchuchinsk is the gateway to Borovoe (Burabay) — easy to combine",
           ],
         },
@@ -187,6 +192,20 @@ export const transferAstanaKokshetau: Post = {
           type: "p",
           text: "Shchuchinsk is on the way to Borovoe, so trips are often planned together: Kokshetau or Shchuchinsk plus a rest in Burabay. For such routes it's convenient to hire the car with waiting or for a full day.",
         },
+        { type: "h2", text: "How much does it cost?" },
+        {
+          type: "table",
+          head: ["Route", "Distance", "One way, per car"],
+          rows: [
+            ["Astana — Kokshetau", "~270 km", "from ~135 000 ₸"],
+            ["Astana — Shchuchinsk", "~220 km", "from ~110 000 ₸"],
+            ["Astana — Borovoe (Burabay)", "~240 km", "from ~120 000 ₸"],
+          ],
+        },
+        {
+          type: "p",
+          text: "Prices are per car for up to 6 passengers with luggage, based on 500 ₸/km. Fuel, toll roads, water and Wi-Fi are included. The car seats you in leather captain's chairs — a comfortable way to spend three hours on the road compared with a train or a shared taxi.",
+        },
         { type: "h2", text: "How to book?" },
         {
           type: "p",
@@ -200,7 +219,7 @@ export const transferAstanaKokshetau: Post = {
         },
         {
           q: "How long is the drive to Shchuchinsk?",
-          a: "About 3 hours (~230 km). Shchuchinsk is on the way to Borovoe, so trips can be combined.",
+          a: "About 3 hours (~220 km). Shchuchinsk is on the way to Borovoe, so trips can be combined.",
         },
         {
           q: "Can I reach Borovoe on this route?",

@@ -10,6 +10,7 @@ export const nochnoyTransferVAstane: Post = {
   imageHeight: 1024,
   minutes: 4,
   related: [
+    "iz-aeroporta-astany-v-centr",
     "vstrecha-v-aeroportu-nqz",
     "cena-transfera-aeroport-nqz",
     "pochasovaya-arenda-minivena",
