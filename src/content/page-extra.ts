@@ -1,6 +1,6 @@
 import type { Locale } from "@/i18n/dictionaries";
 import { ADDRESS_RU } from "@/i18n/dictionaries";
-import { KM_RATE } from "@/content/directions-i18n";
+import { KM_RATE } from "@/content/rate";
 
 /**
  * Текстовые блоки для страниц «Автопарк» и «Контакты». Раньше на этих страницах

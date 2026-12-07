@@ -1,5 +1,5 @@
 import type { Locale } from "@/i18n/dictionaries";
-import { KM_RATE } from "@/content/directions-i18n";
+import { KM_RATE } from "@/content/rate";
 
 /**
  * Дополнительный контент страницы аэропорта (/airport, /kz/airport, /en/airport):
@@ -186,6 +186,8 @@ export const AIRPORT_EXTRA: Record<Locale, AirportExtra> = {
     routesTitle: "Popular routes from the airport",
     routes: [
       { to: "/en/transfer-astana-borovoe", label: "Airport — Borovoe (Burabay)" },
+      { to: "/en/transfer-astana-karaganda", label: "Airport — Karaganda" },
+      { to: "/en/transfer-astana-kokshetau", label: "Airport — Kokshetau" },
       { to: "/en/services", label: "All services & prices" },
       { to: "/en/fleet", label: "Our Hyundai Staria LUXE fleet" },
     ],

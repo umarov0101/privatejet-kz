@@ -1,4 +1,5 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useLoaderData } from "@tanstack/react-router";
+import type { DirectionData } from "@/lib/route-data";
 import { Reveal } from "@/components/site/Reveal";
 import { FinalCTA } from "@/components/site/FinalCTA";
 import { PHONE, wa, type Locale } from "@/i18n/dictionaries";
@@ -22,7 +23,7 @@ const L = {
     withWait: "Туда-обратно с ожиданием на месте",
     waitExtra: "+ ожидание — уточняйте в WhatsApp",
     from: "от ~",
-    priceNote: `Расчёт по тарифу ${KM_RATE} ₸/км и примерному расстоянию по трассе. Точную сумму фиксируем при бронировании и не меняем в пути.`,
+    priceNote: `Расчёт по тарифу ${KM_RATE} ₸/км и примерному расстоянию по трассе. Топливо и платные трассы уже включены. Точную сумму фиксируем при бронировании и не меняем в пути.`,
     faq: "Частые вопросы",
     blog: "Подробнее о дороге:",
     blogCta: "маршрут, остановки и советы →",
@@ -44,7 +45,7 @@ const L = {
     withWait: "Орнында күтумен барып-қайту",
     waitExtra: "+ күту — WhatsApp-та нақтылаңыз",
     from: "~",
-    priceNote: `Есеп ${KM_RATE} ₸/км тарифі және трасса бойынша шамамен алынған қашықтық негізінде. Нақты соманы брондау кезінде бекітеміз, жолда өзгермейді.`,
+    priceNote: `Есеп ${KM_RATE} ₸/км тарифі және трасса бойынша шамамен алынған қашықтық негізінде. Жанармай мен ақылы жолдар бағаға кіреді. Нақты соманы брондау кезінде бекітеміз, жолда өзгермейді.`,
     faq: "Жиі қойылатын сұрақтар",
     blog: "Жол туралы толығырақ:",
     blogCta: "бағыт, аялдамалар және кеңестер →",
@@ -66,7 +67,7 @@ const L = {
     withWait: "Return with waiting on site",
     waitExtra: "+ waiting — ask on WhatsApp",
     from: "from ~",
-    priceNote: `Based on the ${KM_RATE} ₸/km rate and the approximate road distance. We fix the exact total when you book; it does not change on the road.`,
+    priceNote: `Based on the ${KM_RATE} ₸/km rate and the approximate road distance. Fuel and tolls are included. We fix the exact total when you book; it does not change on the road.`,
     faq: "FAQ",
     blog: "More about the road:",
     blogCta: "route, stops and tips →",
@@ -237,4 +238,10 @@ export function DirectionPage({ dir, locale = "ru" }: { dir: Direction; locale?:
       <FinalCTA />
     </>
   );
+}
+
+/** Компонент маршрута: данные приходят из loader'а (см. lib/direction-route). */
+export function DirectionRouted() {
+  const data = useLoaderData({ strict: false }) as DirectionData;
+  return <DirectionPage dir={data.dir} locale={data.locale} />;
 }

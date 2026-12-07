@@ -2,9 +2,9 @@ import { SITE_URL } from "./site";
 import { withLocale } from "@/i18n/path";
 import { ADDRESS_STREET_RU, type Locale } from "@/i18n/dictionaries";
 import type { Post } from "./blog";
-import type { Direction } from "@/content/directions";
+import type { Direction, DirectionText } from "@/content/directions";
 import type { Landing } from "@/content/landings";
-import { getDirectionText, KM_RATE } from "@/content/directions-i18n";
+import { KM_RATE } from "@/content/rate";
 
 const ORG_ID = `${SITE_URL}/#organization`;
 const BUSINESS_ID = `${SITE_URL}/#business`;
@@ -403,8 +403,7 @@ const DIRECTION_SERVICE_TYPE: Record<Locale, string> = {
 
 const KM_UNIT: Record<Locale, string> = { ru: "км", kz: "км", en: "km" };
 
-export function directionServiceLd(dir: Direction, locale: Locale = "ru"): string {
-  const tx = getDirectionText(dir, locale);
+export function directionServiceLd(dir: Direction, tx: DirectionText, locale: Locale): string {
   const url = `${SITE_URL}${withLocale(locale, `/${dir.slug}`)}`;
   const price = String(KM_RATE);
   return JSON.stringify({
@@ -434,8 +433,7 @@ export function directionServiceLd(dir: Direction, locale: Locale = "ru"): strin
 }
 
 /** Хаб направлений есть на ru и kz; для en крошка ведёт сразу на страницу. */
-export function directionBreadcrumbLd(dir: Direction, locale: Locale = "ru"): string {
-  const tx = getDirectionText(dir, locale);
+export function directionBreadcrumbLd(dir: Direction, tx: DirectionText, locale: Locale): string {
   const items = [crumb(locale, HOME_LABEL[locale], "/")];
   if (locale !== "en") items.push(crumb(locale, DIRECTIONS_LABEL[locale], "/directions"));
   items.push(crumb(locale, tx.h1, `/${dir.slug}`));

@@ -1,27 +1,11 @@
-import { LandingPage } from "@/pages/LandingPage";
-import { seoStandalone, SITE_URL } from "@/lib/site";
-import { getLanding } from "@/content/landings";
-import { PHOTOS } from "@/content/images";
-import { faqPageLd, landingBreadcrumbLd, landingServiceLd } from "@/lib/schema";
+import { lazyRouteComponent } from "@tanstack/react-router";
+import type { LandingData } from "@/lib/route-data";
 
-/** Опции маршрута для RU-посадочной услуги: meta, canonical, Service + FAQPage + Breadcrumb. */
+/** Опции маршрута для RU-посадочной услуги; текст и meta — из ленивого loader'а. */
 export function landingRoute(slug: string) {
-  const page = getLanding(slug);
-  if (!page) throw new Error(`Unknown landing: ${slug}`);
   return {
-    head: () => ({
-      ...seoStandalone({
-        title: page.title,
-        description: page.description,
-        path: `/${page.slug}`,
-        ogImage: `${SITE_URL}${PHOTOS[page.photo].src}`,
-      }),
-      scripts: [
-        { type: "application/ld+json", children: landingServiceLd(page) },
-        { type: "application/ld+json", children: faqPageLd(page.faq) },
-        { type: "application/ld+json", children: landingBreadcrumbLd(page) },
-      ],
-    }),
-    component: () => <LandingPage page={page} />,
+    loader: async (): Promise<LandingData> => (await import("@/lib/route-data")).landingData(slug),
+    head: ({ loaderData }: { loaderData?: LandingData }) => loaderData?.head ?? {},
+    component: lazyRouteComponent(() => import("@/pages/LandingPage"), "LandingRouted"),
   };
 }

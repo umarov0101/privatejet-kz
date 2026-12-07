@@ -2,9 +2,13 @@ import { useEffect, useRef, useState } from "react";
 import { useLocale } from "@/i18n/context";
 
 function useCountUp(end: number, duration = 2000, start = false) {
-  const [count, setCount] = useState(() => (typeof window === "undefined" ? end : 0));
+  // Итоговое число на сервере и при гидратации; анимация с нуля — после монтирования.
+  const [count, setCount] = useState(end);
   useEffect(() => {
-    if (!start) return;
+    if (!start) {
+      setCount(0);
+      return;
+    }
     let startTime: number | null = null;
     const step = (timestamp: number) => {
       if (!startTime) startTime = timestamp;

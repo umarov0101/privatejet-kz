@@ -1,4 +1,5 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useLoaderData } from "@tanstack/react-router";
+import type { PostData } from "@/lib/route-data";
 import { useLocale } from "@/i18n/context";
 import { withLocale } from "@/i18n/path";
 import { Reveal } from "@/components/site/Reveal";
@@ -297,4 +298,10 @@ export function BlogPostPage({ post }: { post: Post }) {
       <FinalCTA />
     </>
   );
+}
+
+/** Компонент маршрута: статья приходит из loader'а (см. lib/post-route). */
+export function PostRouted() {
+  const data = useLoaderData({ strict: false }) as PostData;
+  return <BlogPostPage post={data.post} />;
 }

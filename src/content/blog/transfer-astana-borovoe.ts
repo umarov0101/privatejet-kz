@@ -9,7 +9,12 @@ export const transferAstanaBorovoe: Post = {
   imageWidth: 1536,
   imageHeight: 1024,
   minutes: 6,
-  related: ["indriver-astana-borovoe", "transfer-astana-kokshetau", "transfer-astana-karaganda"],
+  related: [
+    "transfer-v-oteli-borovoe",
+    "indriver-astana-borovoe",
+    "transfer-astana-kokshetau",
+    "transfer-astana-karaganda",
+  ],
   service: "services",
   orderSlugs: ["transfer-astana-borovoe", "transfer-astana-shchuchinsk"],
   t: {

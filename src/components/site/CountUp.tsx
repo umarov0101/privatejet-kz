@@ -12,12 +12,15 @@ export function CountUp({
   suffix?: string;
 }) {
   const ref = useRef<HTMLSpanElement | null>(null);
-  const [val, setVal] = useState(() => (typeof window === "undefined" ? end : 0));
+  // Сервер и первый рендер в браузере показывают итоговое число (без расхождения
+  // при гидратации); счёт с нуля запускается уже после монтирования.
+  const [val, setVal] = useState(end);
   const started = useRef(false);
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
+    setVal(0);
     const io = new IntersectionObserver(
       (entries) => {
         if (entries.some((e) => e.isIntersecting) && !started.current) {

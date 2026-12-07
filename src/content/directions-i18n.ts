@@ -1,15 +1,9 @@
 import type { Locale } from "@/i18n/dictionaries";
 import { DIRECTIONS, type Direction, type DirectionText, type Section } from "./directions";
 
-/** Формат суммы в тенге с неразрывным пробелом: 48000 → "48 000". */
-export function fmtKzt(n: number): string {
-  return Math.round(n)
-    .toString()
-    .replace(/\B(?=(\d{3})+(?!\d))/g, " ");
-}
-
-/** Тариф межгорода, ₸/км (как на сайте: «от 500 ₸/км»). */
-export const KM_RATE = 500;
+export { fmtKzt, KM_RATE } from "./rate";
+import { fmtKzt, KM_RATE } from "./rate";
+import { directionLocalesBySlug } from "./slugs";
 
 // ---------- KZ ----------
 
@@ -315,6 +309,112 @@ const EN_TEXT: Record<string, DirectionText> = {
       },
     ],
   },
+  "transfer-astana-karaganda": {
+    city: "Karaganda",
+    title: "Astana to Karaganda Transfer: 220 km, 2.5–3 h, Price",
+    description:
+      "Private transfer from Astana to Karaganda in a Hyundai Staria LUXE with a driver: ~220 km, 2.5–3 hours, from 500 ₸/km with tolls included. Fixed price, book on WhatsApp.",
+    h1: "Astana to Karaganda Transfer",
+    duration: "2.5–3 hours",
+    intro:
+      "A private transfer from Astana to Karaganda in a Hyundai Staria LUXE is the easiest way to get to a meeting, a plant visit or a hotel without changing vehicles. The distance is about 220 km and the drive takes 2.5–3 hours on a four-lane highway. The rate is from 500 ₸ per km, fuel and tolls included, and we fix the total on WhatsApp before the trip.",
+    sections: [
+      {
+        h2: "Route and travel time",
+        text: "The highway from Astana to Karaganda is a modern four-lane road. Temirtau lies on the same route, about 20–30 minutes before Karaganda, so both cities can be covered in one trip. Allow extra time in winter and when leaving Astana at rush hour.",
+      },
+      {
+        h2: "Popular ways to book",
+        list: [
+          "Business day trip: there in the morning, meetings with the car waiting, back in the evening",
+          "Straight from Astana airport (NQZ) to Karaganda or Temirtau after landing — no stop in the city",
+          "One-way transfer to a hotel or office in Karaganda",
+          "Several identical cars for a delegation or a team",
+        ],
+      },
+      {
+        h2: "Price and what is included",
+        text: "The base rate is from 500 ₸ per km, so a one-way trip is from about 110 000 ₸ per car for up to 6 passengers. The price includes pick-up at your address or at the airport, an experienced driver, fuel, toll road fees, water and Wi-Fi on board, and stops along the way.",
+      },
+      {
+        h2: "The car: Hyundai Staria LUXE",
+        text: "You travel in a top-trim Hyundai Staria LUXE: leather captain's seats with ottomans, multi-zone climate control and tinted windows with curtains — comfortable for work calls on the way. Up to 6 passengers with luggage; child seats are free.",
+      },
+      {
+        h2: "How to book",
+        text: "Send the date, time, pick-up address and destination on WhatsApp — we confirm the car and the final price within minutes. The price is fixed in advance and does not change on the road.",
+      },
+    ],
+    faq: [
+      {
+        q: "How much is a transfer from Astana to Karaganda?",
+        a: "From 500 ₸ per km — from about 110 000 ₸ one way per car for up to 6 passengers, with fuel and tolls included.",
+      },
+      {
+        q: "How long is the drive?",
+        a: "About 2.5–3 hours (~220 km) on the highway.",
+      },
+      {
+        q: "Can you pick me up at Astana airport and drive me straight to Karaganda?",
+        a: "Yes. The driver meets you in the arrivals hall with a name sign; we track your flight and waiting up to 60 minutes after landing is free.",
+      },
+      {
+        q: "Can the car wait for me in Karaganda?",
+        a: "Yes. For meetings and same-day returns we offer the car with waiting or for a full day — we agree the terms in advance.",
+      },
+    ],
+  },
+  "transfer-astana-kokshetau": {
+    city: "Kokshetau",
+    title: "Astana to Kokshetau Transfer: 270 km, 3–3.5 h, Price",
+    description:
+      "Private transfer from Astana to Kokshetau via Shchuchinsk and Borovoe in a Hyundai Staria LUXE: ~270 km, 3–3.5 hours, from 500 ₸/km with tolls included. Book on WhatsApp.",
+    h1: "Astana to Kokshetau Transfer",
+    duration: "3–3.5 hours",
+    intro:
+      "A private transfer from Astana to Kokshetau in a Hyundai Staria LUXE takes you door to door without changing vehicles. The distance is about 270 km and the drive takes 3–3.5 hours on the A-1 highway through Shchuchinsk and past Borovoe (Burabay). The rate is from 500 ₸ per km, fuel and tolls included.",
+    sections: [
+      {
+        h2: "Route and travel time",
+        text: "The A-1 highway runs north from Astana to Kokshetau and passes Shchuchinsk and the Burabay resort area on the way. The drive takes 3–3.5 hours each way. You can stop in Borovoe for lunch or a walk by the lake — just tell us when booking.",
+      },
+      {
+        h2: "Popular ways to book",
+        list: [
+          "One-way transfer to a hotel, office or home in Kokshetau",
+          "Kokshetau plus a stop in Borovoe (Burabay) on the way",
+          "From Astana airport (NQZ) straight to Kokshetau after landing",
+          "Return trip with the car waiting for you",
+        ],
+      },
+      {
+        h2: "Price and what is included",
+        text: "The base rate is from 500 ₸ per km, so a one-way trip is from about 135 000 ₸ per car for up to 6 passengers. The price includes pick-up, an experienced driver, fuel, toll road fees, water and Wi-Fi on board, and stops along the way.",
+      },
+      {
+        h2: "The car: Hyundai Staria LUXE",
+        text: "Leather captain's seats with ottomans, multi-zone climate control, a panoramic roof and privacy curtains make three hours on the road feel short. Up to 6 passengers with luggage; child seats are free.",
+      },
+      {
+        h2: "How to book",
+        text: "Send the date, time and addresses on WhatsApp — we confirm the car and fix the price within minutes. For weekend trips, book 1–2 days ahead.",
+      },
+    ],
+    faq: [
+      {
+        q: "How much is a transfer from Astana to Kokshetau?",
+        a: "From 500 ₸ per km — from about 135 000 ₸ one way per car for up to 6 passengers, with fuel and tolls included.",
+      },
+      {
+        q: "How long is the drive to Kokshetau?",
+        a: "About 3–3.5 hours (~270 km) on the A-1 highway.",
+      },
+      {
+        q: "Can we stop in Borovoe on the way?",
+        a: "Yes. Borovoe (Burabay) and Shchuchinsk are on the way — tell us all stops when booking and we will price the full route.",
+      },
+    ],
+  },
 };
 
 const KZ_TEXT: Record<string, DirectionText> = Object.fromEntries(
@@ -323,7 +423,7 @@ const KZ_TEXT: Record<string, DirectionText> = Object.fromEntries(
 
 /** Языки, на которых есть страница направления. */
 export function directionLocales(d: Direction): Locale[] {
-  return EN_TEXT[d.slug] ? ["ru", "kz", "en"] : ["ru", "kz"];
+  return directionLocalesBySlug(d.slug) ?? ["ru", "kz"];
 }
 
 export function getDirectionText(d: Direction, locale: Locale): DirectionText {

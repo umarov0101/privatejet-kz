@@ -43,11 +43,11 @@ export const cenaTransferaAeroportNqz: Post = {
           type: "p",
           text: "В обычном такси сумма растёт из-за пробок и времени ожидания. У нас цена известна заранее: задержался рейс на час — доплаты нет, попали в пробку — тариф не меняется. Это удобно для планирования бюджета командировки.",
         },
-        { type: "h2", text: "Как сэкономить?" },
+        { type: "h2", text: "Как сделать поездку удобнее" },
         {
           type: "ol",
           items: [
-            "Едете компанией до 6 человек — одна Staria выгоднее двух такси.",
+            "Едете компанией до 6 человек — все поедут вместе в одном салоне, каждый в отдельном кресле.",
             "Нужен трансфер туда и обратно — согласуйте обе поездки сразу.",
             "Частые перелёты — обсудите корпоративные условия на месяц.",
           ],
@@ -99,11 +99,11 @@ export const cenaTransferaAeroportNqz: Post = {
           type: "p",
           text: "Кәдімгі таксиде сома кептеліс пен күту уақытынан өседі. Бізде баға алдын ала белгілі: рейс бір сағат кешіксе — қосымша ақы жоқ, кептеліске тап болсаңыз — тариф өзгермейді. Бұл іссапар бюджетін жоспарлауға ыңғайлы.",
         },
-        { type: "h2", text: "Қалай үнемдеуге болады?" },
+        { type: "h2", text: "Сапарды қалай ыңғайлы етуге болады?" },
         {
           type: "ol",
           items: [
-            "6 адамға дейін компаниямен жүрсеңіз — бір Staria екі таксиден тиімді.",
+            "6 адамға дейін компаниямен жүрсеңіз — бәріңіз бір салонда, әрқайсысы жеке креслода.",
             "Барып-қайту трансфері керек болса — екі сапарды бірден келісіңіз.",
             "Жиі ұшсаңыз — айлық корпоративтік шарттарды талқылаңыз.",
           ],
@@ -155,11 +155,11 @@ export const cenaTransferaAeroportNqz: Post = {
           type: "p",
           text: "In a regular taxi the fare grows with traffic and waiting time. With us the price is known upfront: the flight is an hour late — no surcharge; you hit traffic — the rate stays the same. That makes budgeting a business trip easy.",
         },
-        { type: "h2", text: "How to save?" },
+        { type: "h2", text: "How to make the trip easier" },
         {
           type: "ol",
           items: [
-            "Travelling as a group of up to 6 — one Staria beats two taxis.",
+            "Travelling as a group of up to 6 — everyone rides together, each in their own captain's seat.",
             "Need a round trip — agree both rides at once.",
             "Frequent flyer — discuss monthly corporate terms.",
           ],

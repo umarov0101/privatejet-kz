@@ -8,6 +8,7 @@ export type NavLink = { to: string; label: string };
  */
 export const SERVICE_LINKS: Record<Locale, NavLink[]> = {
   ru: [
+    { to: "/ceny-transfer-astana", label: "Цены на трансфер" },
     { to: "/airport", label: "Трансфер из аэропорта NQZ" },
     { to: "/miniven-s-voditelem", label: "Минивэн с водителем" },
     { to: "/arenda-hyundai-staria", label: "Аренда Hyundai Staria" },
@@ -48,7 +49,11 @@ export const DIRECTION_LINKS: Record<Locale, NavLink[]> = {
     { to: "/kz/transfer-astana-stepnogorsk", label: "Астана — Степногорск" },
     { to: "/kz/directions", label: "Барлық бағыттар →" },
   ],
-  en: [{ to: "/en/transfer-astana-borovoe", label: "Astana — Borovoe (Burabay)" }],
+  en: [
+    { to: "/en/transfer-astana-borovoe", label: "Astana — Borovoe (Burabay)" },
+    { to: "/en/transfer-astana-karaganda", label: "Astana — Karaganda" },
+    { to: "/en/transfer-astana-kokshetau", label: "Astana — Kokshetau" },
+  ],
 };
 
 export const LINKS_TITLE: Record<Locale, { services: string; directions: string }> = {

@@ -1,46 +1,21 @@
-import { DirectionPage } from "@/pages/DirectionPage";
-import { DirectionsHubPage } from "@/pages/DirectionsHubPage";
-import { seo, SITE_URL } from "@/lib/site";
-import { getDirection } from "@/content/directions";
-import { directionLocales, getDirectionText, KM_RATE } from "@/content/directions-i18n";
-import { PHOTOS } from "@/content/images";
-import {
-  directionBreadcrumbLd,
-  directionServiceLd,
-  directionsHubBreadcrumbLd,
-  faqPageLd,
-} from "@/lib/schema";
+import { lazyRouteComponent } from "@tanstack/react-router";
+import { seo } from "@/lib/site";
+import { KM_RATE } from "@/content/rate";
+import { directionsHubBreadcrumbLd } from "@/lib/schema";
 import type { Locale } from "@/i18n/dictionaries";
+import type { DirectionData } from "@/lib/route-data";
 
 /**
- * Опции файлового маршрута для посадочной направления на нужном языке:
- * title/description, canonical + hreflang (только существующие языки) и JSON-LD
- * (Service, FAQPage, BreadcrumbList).
+ * Опции файлового маршрута для посадочной направления на нужном языке.
+ * Текст и meta приходят из loader'а (динамический импорт route-data), а
+ * компонент страницы грузится лениво — общий скрипт сайта остаётся лёгким.
  */
 export function directionRoute(slug: string, locale: Locale) {
-  const dir = getDirection(slug);
-  if (!dir) throw new Error(`Unknown direction: ${slug}`);
-  const tx = getDirectionText(dir, locale);
   return {
-    head: () => {
-      const base = seo({
-        title: tx.title,
-        description: tx.description,
-        path: `/${dir.slug}`,
-        locale,
-        locales: directionLocales(dir),
-        ogImage: `${SITE_URL}${PHOTOS[dir.photo].src}`,
-      });
-      return {
-        ...base,
-        scripts: [
-          { type: "application/ld+json", children: directionServiceLd(dir, locale) },
-          { type: "application/ld+json", children: faqPageLd(tx.faq) },
-          { type: "application/ld+json", children: directionBreadcrumbLd(dir, locale) },
-        ],
-      };
-    },
-    component: () => <DirectionPage dir={dir} locale={locale} />,
+    loader: async (): Promise<DirectionData> =>
+      (await import("@/lib/route-data")).directionData(slug, locale),
+    head: ({ loaderData }: { loaderData?: DirectionData }) => loaderData?.head ?? {},
+    component: lazyRouteComponent(() => import("@/pages/DirectionPage"), "DirectionRouted"),
   };
 }
 
@@ -67,6 +42,9 @@ export function directionsHubRoute(locale: "ru" | "kz") {
       }),
       scripts: [{ type: "application/ld+json", children: directionsHubBreadcrumbLd(locale) }],
     }),
-    component: () => <DirectionsHubPage locale={locale} />,
+    component: lazyRouteComponent(
+      () => import("@/pages/DirectionsHubPage"),
+      locale === "kz" ? "DirectionsHubKz" : "DirectionsHubRu",
+    ),
   };
 }

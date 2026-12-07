@@ -1,20 +1,26 @@
-import { useState } from "react";
-import { format } from "date-fns";
-import { ru as ruLocale, kk as kkLocale, enUS } from "date-fns/locale";
+import { lazy, Suspense, useState } from "react";
 import { CalendarIcon, CheckCircle2 } from "lucide-react";
 import { useLocale } from "@/i18n/context";
 import { wa } from "@/i18n/dictionaries";
 import { Reveal } from "./Reveal";
-import { Calendar } from "@/components/ui/calendar";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
+// Календарь (react-day-picker + date-fns) грузится только при открытии поля даты,
+// чтобы не утяжелять главную страницу на телефонах.
+const Calendar = lazy(() =>
+  import("@/components/ui/calendar").then((m) => ({ default: m.Calendar })),
+);
+
+const INTL_LOCALE = { ru: "ru-RU", kz: "kk-KZ", en: "en-US" } as const;
+
 export function Booking() {
   const { t, locale } = useLocale();
-  const dfLocale = locale === "ru" ? ruLocale : locale === "kz" ? kkLocale : enUS;
+  const fmtDate = (d: Date) =>
+    new Intl.DateTimeFormat(INTL_LOCALE[locale], { dateStyle: "long" }).format(d);
 
   const [date, setDate] = useState<Date | undefined>();
   const [service, setService] = useState<string>(t.booking.services[0]);
@@ -37,7 +43,7 @@ export function Booking() {
       return;
     }
     setErrors({});
-    const dateStr = date ? format(date, "PPP", { locale: dfLocale }) : "—";
+    const dateStr = date ? fmtDate(date) : "—";
     const lines = [
       t.booking.waHeader,
       ``,
@@ -122,25 +128,23 @@ export function Booking() {
                         )}
                       >
                         <CalendarIcon className="mr-2 h-4 w-4 text-gold" />
-                        {date ? (
-                          format(date, "PPP", { locale: dfLocale })
-                        ) : (
-                          <span>{t.booking.pickDate}</span>
-                        )}
+                        {date ? fmtDate(date) : <span>{t.booking.pickDate}</span>}
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-auto p-0" align="start">
-                      <Calendar
-                        mode="single"
-                        selected={date}
-                        onSelect={(d) => {
-                          setDate(d);
-                          setErrors((prev) => ({ ...prev, date: undefined }));
-                        }}
-                        disabled={(d) => d < new Date(new Date().setHours(0, 0, 0, 0))}
-                        initialFocus
-                        className={cn("p-3 pointer-events-auto")}
-                      />
+                      <Suspense fallback={<div className="w-[280px] h-[300px]" />}>
+                        <Calendar
+                          mode="single"
+                          selected={date}
+                          onSelect={(d) => {
+                            setDate(d);
+                            setErrors((prev) => ({ ...prev, date: undefined }));
+                          }}
+                          disabled={(d) => d < new Date(new Date().setHours(0, 0, 0, 0))}
+                          initialFocus
+                          className={cn("p-3 pointer-events-auto")}
+                        />
+                      </Suspense>
                     </PopoverContent>
                   </Popover>
                   {errors.date && <p className="text-red-500 text-xs mt-1">{errors.date}</p>}

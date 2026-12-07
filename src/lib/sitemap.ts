@@ -12,7 +12,7 @@ const HREFLANG: Record<Locale, string> = { ru: "ru", kz: "kk", en: "en" };
 // Дата последнего обновления статических страниц.
 const SITE_UPDATED = "2026-06-16";
 // Дата обновления посадочных направлений и коммерческих страниц.
-const LANDINGS_UPDATED = "2026-12-06";
+const LANDINGS_UPDATED = "2026-12-07";
 
 type PageDef = {
   path: string; // базовый путь без языкового префикса

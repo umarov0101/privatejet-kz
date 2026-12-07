@@ -31,6 +31,7 @@ import { Route as MinivenSVoditelemRouteImport } from './routes/miniven-s-vodite
 import { Route as FleetRouteImport } from './routes/fleet'
 import { Route as DirectionsRouteImport } from './routes/directions'
 import { Route as ContactRouteImport } from './routes/contact'
+import { Route as CenyTransferAstanaRouteImport } from './routes/ceny-transfer-astana'
 import { Route as ArendaHyundaiStariaRouteImport } from './routes/arenda-hyundai-staria'
 import { Route as AirportRouteImport } from './routes/airport'
 import { Route as IndexRouteImport } from './routes/index'
@@ -56,6 +57,8 @@ import { Route as KzFleetRouteImport } from './routes/kz/fleet'
 import { Route as KzDirectionsRouteImport } from './routes/kz/directions'
 import { Route as KzContactRouteImport } from './routes/kz/contact'
 import { Route as KzAirportRouteImport } from './routes/kz/airport'
+import { Route as EnTransferAstanaKokshetauRouteImport } from './routes/en/transfer-astana-kokshetau'
+import { Route as EnTransferAstanaKaragandaRouteImport } from './routes/en/transfer-astana-karaganda'
 import { Route as EnTransferAstanaBorovoeRouteImport } from './routes/en/transfer-astana-borovoe'
 import { Route as EnServicesRouteImport } from './routes/en/services'
 import { Route as EnFleetRouteImport } from './routes/en/fleet'
@@ -180,6 +183,11 @@ const DirectionsRoute = DirectionsRouteImport.update({
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CenyTransferAstanaRoute = CenyTransferAstanaRouteImport.update({
+  id: '/ceny-transfer-astana',
+  path: '/ceny-transfer-astana',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ArendaHyundaiStariaRoute = ArendaHyundaiStariaRouteImport.update({
@@ -318,6 +326,18 @@ const KzAirportRoute = KzAirportRouteImport.update({
   path: '/kz/airport',
   getParentRoute: () => rootRouteImport,
 } as any)
+const EnTransferAstanaKokshetauRoute =
+  EnTransferAstanaKokshetauRouteImport.update({
+    id: '/en/transfer-astana-kokshetau',
+    path: '/en/transfer-astana-kokshetau',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EnTransferAstanaKaragandaRoute =
+  EnTransferAstanaKaragandaRouteImport.update({
+    id: '/en/transfer-astana-karaganda',
+    path: '/en/transfer-astana-karaganda',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const EnTransferAstanaBorovoeRoute = EnTransferAstanaBorovoeRouteImport.update({
   id: '/en/transfer-astana-borovoe',
   path: '/en/transfer-astana-borovoe',
@@ -373,6 +393,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/airport': typeof AirportRoute
   '/arenda-hyundai-staria': typeof ArendaHyundaiStariaRoute
+  '/ceny-transfer-astana': typeof CenyTransferAstanaRoute
   '/contact': typeof ContactRoute
   '/directions': typeof DirectionsRoute
   '/fleet': typeof FleetRoute
@@ -401,6 +422,8 @@ export interface FileRoutesByFullPath {
   '/en/fleet': typeof EnFleetRoute
   '/en/services': typeof EnServicesRoute
   '/en/transfer-astana-borovoe': typeof EnTransferAstanaBorovoeRoute
+  '/en/transfer-astana-karaganda': typeof EnTransferAstanaKaragandaRoute
+  '/en/transfer-astana-kokshetau': typeof EnTransferAstanaKokshetauRoute
   '/kz/airport': typeof KzAirportRoute
   '/kz/contact': typeof KzContactRoute
   '/kz/directions': typeof KzDirectionsRoute
@@ -432,6 +455,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/airport': typeof AirportRoute
   '/arenda-hyundai-staria': typeof ArendaHyundaiStariaRoute
+  '/ceny-transfer-astana': typeof CenyTransferAstanaRoute
   '/contact': typeof ContactRoute
   '/directions': typeof DirectionsRoute
   '/fleet': typeof FleetRoute
@@ -460,6 +484,8 @@ export interface FileRoutesByTo {
   '/en/fleet': typeof EnFleetRoute
   '/en/services': typeof EnServicesRoute
   '/en/transfer-astana-borovoe': typeof EnTransferAstanaBorovoeRoute
+  '/en/transfer-astana-karaganda': typeof EnTransferAstanaKaragandaRoute
+  '/en/transfer-astana-kokshetau': typeof EnTransferAstanaKokshetauRoute
   '/kz/airport': typeof KzAirportRoute
   '/kz/contact': typeof KzContactRoute
   '/kz/directions': typeof KzDirectionsRoute
@@ -492,6 +518,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/airport': typeof AirportRoute
   '/arenda-hyundai-staria': typeof ArendaHyundaiStariaRoute
+  '/ceny-transfer-astana': typeof CenyTransferAstanaRoute
   '/contact': typeof ContactRoute
   '/directions': typeof DirectionsRoute
   '/fleet': typeof FleetRoute
@@ -520,6 +547,8 @@ export interface FileRoutesById {
   '/en/fleet': typeof EnFleetRoute
   '/en/services': typeof EnServicesRoute
   '/en/transfer-astana-borovoe': typeof EnTransferAstanaBorovoeRoute
+  '/en/transfer-astana-karaganda': typeof EnTransferAstanaKaragandaRoute
+  '/en/transfer-astana-kokshetau': typeof EnTransferAstanaKokshetauRoute
   '/kz/airport': typeof KzAirportRoute
   '/kz/contact': typeof KzContactRoute
   '/kz/directions': typeof KzDirectionsRoute
@@ -553,6 +582,7 @@ export interface FileRouteTypes {
     | '/'
     | '/airport'
     | '/arenda-hyundai-staria'
+    | '/ceny-transfer-astana'
     | '/contact'
     | '/directions'
     | '/fleet'
@@ -581,6 +611,8 @@ export interface FileRouteTypes {
     | '/en/fleet'
     | '/en/services'
     | '/en/transfer-astana-borovoe'
+    | '/en/transfer-astana-karaganda'
+    | '/en/transfer-astana-kokshetau'
     | '/kz/airport'
     | '/kz/contact'
     | '/kz/directions'
@@ -612,6 +644,7 @@ export interface FileRouteTypes {
     | '/'
     | '/airport'
     | '/arenda-hyundai-staria'
+    | '/ceny-transfer-astana'
     | '/contact'
     | '/directions'
     | '/fleet'
@@ -640,6 +673,8 @@ export interface FileRouteTypes {
     | '/en/fleet'
     | '/en/services'
     | '/en/transfer-astana-borovoe'
+    | '/en/transfer-astana-karaganda'
+    | '/en/transfer-astana-kokshetau'
     | '/kz/airport'
     | '/kz/contact'
     | '/kz/directions'
@@ -671,6 +706,7 @@ export interface FileRouteTypes {
     | '/'
     | '/airport'
     | '/arenda-hyundai-staria'
+    | '/ceny-transfer-astana'
     | '/contact'
     | '/directions'
     | '/fleet'
@@ -699,6 +735,8 @@ export interface FileRouteTypes {
     | '/en/fleet'
     | '/en/services'
     | '/en/transfer-astana-borovoe'
+    | '/en/transfer-astana-karaganda'
+    | '/en/transfer-astana-kokshetau'
     | '/kz/airport'
     | '/kz/contact'
     | '/kz/directions'
@@ -731,6 +769,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AirportRoute: typeof AirportRoute
   ArendaHyundaiStariaRoute: typeof ArendaHyundaiStariaRoute
+  CenyTransferAstanaRoute: typeof CenyTransferAstanaRoute
   ContactRoute: typeof ContactRoute
   DirectionsRoute: typeof DirectionsRoute
   FleetRoute: typeof FleetRoute
@@ -759,6 +798,8 @@ export interface RootRouteChildren {
   EnFleetRoute: typeof EnFleetRoute
   EnServicesRoute: typeof EnServicesRoute
   EnTransferAstanaBorovoeRoute: typeof EnTransferAstanaBorovoeRoute
+  EnTransferAstanaKaragandaRoute: typeof EnTransferAstanaKaragandaRoute
+  EnTransferAstanaKokshetauRoute: typeof EnTransferAstanaKokshetauRoute
   KzAirportRoute: typeof KzAirportRoute
   KzContactRoute: typeof KzContactRoute
   KzDirectionsRoute: typeof KzDirectionsRoute
@@ -943,6 +984,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ceny-transfer-astana': {
+      id: '/ceny-transfer-astana'
+      path: '/ceny-transfer-astana'
+      fullPath: '/ceny-transfer-astana'
+      preLoaderRoute: typeof CenyTransferAstanaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/arenda-hyundai-staria': {
       id: '/arenda-hyundai-staria'
       path: '/arenda-hyundai-staria'
@@ -1118,6 +1166,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KzAirportRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/en/transfer-astana-kokshetau': {
+      id: '/en/transfer-astana-kokshetau'
+      path: '/en/transfer-astana-kokshetau'
+      fullPath: '/en/transfer-astana-kokshetau'
+      preLoaderRoute: typeof EnTransferAstanaKokshetauRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/transfer-astana-karaganda': {
+      id: '/en/transfer-astana-karaganda'
+      path: '/en/transfer-astana-karaganda'
+      fullPath: '/en/transfer-astana-karaganda'
+      preLoaderRoute: typeof EnTransferAstanaKaragandaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/en/transfer-astana-borovoe': {
       id: '/en/transfer-astana-borovoe'
       path: '/en/transfer-astana-borovoe'
@@ -1195,6 +1257,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AirportRoute: AirportRoute,
   ArendaHyundaiStariaRoute: ArendaHyundaiStariaRoute,
+  CenyTransferAstanaRoute: CenyTransferAstanaRoute,
   ContactRoute: ContactRoute,
   DirectionsRoute: DirectionsRoute,
   FleetRoute: FleetRoute,
@@ -1223,6 +1286,8 @@ const rootRouteChildren: RootRouteChildren = {
   EnFleetRoute: EnFleetRoute,
   EnServicesRoute: EnServicesRoute,
   EnTransferAstanaBorovoeRoute: EnTransferAstanaBorovoeRoute,
+  EnTransferAstanaKaragandaRoute: EnTransferAstanaKaragandaRoute,
+  EnTransferAstanaKokshetauRoute: EnTransferAstanaKokshetauRoute,
   KzAirportRoute: KzAirportRoute,
   KzContactRoute: KzContactRoute,
   KzDirectionsRoute: KzDirectionsRoute,

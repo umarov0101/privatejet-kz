@@ -89,3 +89,11 @@ export function DirectionsHubPage({ locale = "ru" }: { locale?: "ru" | "kz" }) {
     </>
   );
 }
+
+export function DirectionsHubRu() {
+  return <DirectionsHubPage locale="ru" />;
+}
+
+export function DirectionsHubKz() {
+  return <DirectionsHubPage locale="kz" />;
+}

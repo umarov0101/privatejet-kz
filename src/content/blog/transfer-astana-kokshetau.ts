@@ -10,10 +10,10 @@ export const transferAstanaKokshetau: Post = {
   imageHeight: 1000,
   minutes: 5,
   related: [
+    "indriver-astana-kokshetau",
     "taksi-astana-mezhgorod",
     "transfer-astana-borovoe",
     "transfer-astana-karaganda",
-    "tur-po-astane-s-voditelem",
   ],
   service: "services",
   orderSlugs: ["transfer-astana-kokshetau", "transfer-astana-shchuchinsk"],

@@ -1,4 +1,5 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useLoaderData } from "@tanstack/react-router";
+import type { LandingData } from "@/lib/route-data";
 import { Reveal } from "@/components/site/Reveal";
 import { FinalCTA } from "@/components/site/FinalCTA";
 import { PHONE, wa } from "@/i18n/dictionaries";
@@ -172,4 +173,10 @@ export function LandingPage({ page }: { page: Landing }) {
       <FinalCTA />
     </>
   );
+}
+
+/** Компонент маршрута: данные приходят из loader'а (см. lib/landing-route). */
+export function LandingRouted() {
+  const data = useLoaderData({ strict: false }) as LandingData;
+  return <LandingPage page={data.page} />;
 }
