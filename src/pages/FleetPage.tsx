@@ -15,11 +15,51 @@ import real4 from "@/assets/fleet-real-4.webp";
 import real5 from "@/assets/fleet-real-5.webp";
 
 const REAL_PHOTOS = [
-  { src: real1, key: "fleetT1", caption: "VIP-терминал T1 · Ночной рейс" },
-  { src: real2, key: "fleetRixos", caption: "Rixos Borovoye · Встреча гостей" },
-  { src: real3, key: "fleetNu", caption: "Назарбаев Университет · Астана" },
-  { src: real4, key: "fleetSaltanat", caption: "Saltanat Saray · Кортеж" },
-  { src: real5, key: "fleetBizAviation", caption: "Терминал бизнес-авиации · Астана" },
+  {
+    src: real1,
+    key: "fleetT1",
+    caption: {
+      ru: "VIP-терминал T1 · Ночной рейс",
+      kz: "T1 VIP-терминалы · Түнгі рейс",
+      en: "VIP Terminal T1 · Night flight",
+    },
+  },
+  {
+    src: real2,
+    key: "fleetRixos",
+    caption: {
+      ru: "Rixos Borovoye · Встреча гостей",
+      kz: "Rixos Borovoye · Қонақтарды қарсы алу",
+      en: "Rixos Borovoye · Guest meeting",
+    },
+  },
+  {
+    src: real3,
+    key: "fleetNu",
+    caption: {
+      ru: "Назарбаев Университет · Астана",
+      kz: "Назарбаев Университеті · Астана",
+      en: "Nazarbayev University · Astana",
+    },
+  },
+  {
+    src: real4,
+    key: "fleetSaltanat",
+    caption: {
+      ru: "Saltanat Saray · Кортеж",
+      kz: "Saltanat Saray · Кортеж",
+      en: "Saltanat Saray · Motorcade",
+    },
+  },
+  {
+    src: real5,
+    key: "fleetBizAviation",
+    caption: {
+      ru: "Терминал бизнес-авиации · Астана",
+      kz: "Бизнес-авиация терминалы · Астана",
+      en: "Business aviation terminal · Astana",
+    },
+  },
 ];
 
 export function FleetPage() {
@@ -83,16 +123,40 @@ export function FleetPage() {
                   />
                   <div className="absolute bottom-0 left-0 right-0 px-3 py-2 bg-gradient-to-t from-background/80 to-transparent">
                     <span className="text-[10px] uppercase tracking-[0.2em] text-gold/80">
-                      {p.caption}
+                      {p.caption[locale]}
                     </span>
                   </div>
                 </div>
               </Reveal>
             ))}
             {[
-              { src: interior, key: "interiorCaptain", caption: "Капитанские кресла · Салон" },
-              { src: detail, key: "airportFleet", caption: "Аэропорт NQZ · Флот" },
-              { src: front, key: "headlights", caption: "Hyundai Staria LUXE · Астана" },
+              {
+                src: interior,
+                key: "interiorCaptain",
+                caption: {
+                  ru: "Капитанские кресла · Салон",
+                  kz: "Капитан креслолары · Салон",
+                  en: "Captain's seats · Interior",
+                },
+              },
+              {
+                src: detail,
+                key: "airportFleet",
+                caption: {
+                  ru: "Аэропорт NQZ · Автопарк",
+                  kz: "NQZ әуежайы · Автопарк",
+                  en: "NQZ Airport · Fleet",
+                },
+              },
+              {
+                src: front,
+                key: "headlights",
+                caption: {
+                  ru: "Hyundai Staria LUXE · Астана",
+                  kz: "Hyundai Staria LUXE · Астана",
+                  en: "Hyundai Staria LUXE · Astana",
+                },
+              },
             ].map((p, i) => (
               <Reveal key={`int-${i}`} delay={(5 + i) * 60}>
                 <div className="group relative aspect-[4/3] rounded-xl overflow-hidden border border-gold/15 hover:border-gold/40 transition-colors bg-[var(--surface)]">
@@ -105,7 +169,7 @@ export function FleetPage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-background/70 via-background/10 to-transparent" />
                   <div className="absolute bottom-0 left-0 right-0 px-3 py-2">
                     <span className="text-[10px] uppercase tracking-[0.2em] text-gold/80">
-                      {p.caption}
+                      {p.caption[locale]}
                     </span>
                   </div>
                 </div>
