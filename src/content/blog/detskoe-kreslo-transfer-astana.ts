@@ -7,7 +7,7 @@ export const detskoeKresloTransferAstana: Post = {
   updated: "2026-07-15",
   image: cover,
   imageWidth: 1400,
-  imageHeight: 933,
+  imageHeight: 1050,
   minutes: 4,
   related: ["svadebnyy-kortezh-astana", "tur-po-astane-s-voditelem", "arenda-na-polnyy-den"],
   service: "services",
