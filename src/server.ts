@@ -109,73 +109,95 @@ function addSecurityHeaders(response: Response): Response {
   });
 }
 
+/**
+ * Технические адреса Cloudflare (*.workers.dev: превью веток и адрес воркера)
+ * отдают копию сайта. Закрываем их от индексации, чтобы в Google попадал
+ * только privatejet.kz и не было дублей.
+ */
+function isTechnicalHost(host: string): boolean {
+  return host.split(":")[0].endsWith(".workers.dev");
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
-    const url = new URL(request.url);
-    const host = request.headers.get("host") ?? url.hostname;
-
-    // www → non-www 301 redirect
-    if (host.startsWith("www.")) {
-      const apex = host.slice(4);
-      return new Response(null, {
-        status: 301,
-        headers: {
-          Location: `${url.protocol}//${apex}${url.pathname}${url.search}`,
-          ...SECURITY_HEADERS,
-        },
-      });
-    }
-
-    // /blog/ → /blog: постоянный 301 вместо временного 307 от роутера,
-    // чтобы Google склеивал адреса со слешем и без него.
-    if (url.pathname.length > 1 && url.pathname.endsWith("/")) {
-      return new Response(null, {
-        status: 301,
-        headers: {
-          Location: `${url.pathname.replace(/\/+$/, "") || "/"}${url.search}`,
-          ...SECURITY_HEADERS,
-        },
-      });
-    }
-
-    // Serve clean robots.txt — bypasses Cloudflare's AI bot injection
-    if (url.pathname === "/robots.txt") {
-      return new Response(ROBOTS_TXT, {
-        status: 200,
-        headers: {
-          "content-type": "text/plain; charset=utf-8",
-          "cache-control": "public, max-age=86400",
-        },
-      });
-    }
-
-    // Google Search Console verification (200 по точному .html, без 307-редиректа)
-    if (url.pathname === "/google1185e793d2c3b02c.html") {
-      return new Response("google-site-verification: google1185e793d2c3b02c.html\n", {
-        status: 200,
-        headers: { "content-type": "text/html; charset=utf-8" },
-      });
-    }
-
-    // Dynamic sitemap — generated from the static pages + blog post registry
-    if (url.pathname === "/sitemap.xml") {
-      return new Response(buildSitemap(), {
-        status: 200,
-        headers: {
-          "content-type": "application/xml; charset=utf-8",
-          "cache-control": "public, max-age=3600",
-        },
-      });
-    }
-
-    try {
-      const handler = await getServerEntry();
-      const response = await handler.fetch(request, env, ctx);
-      const normalized = await normalizeCatastrophicSsrResponse(response);
-      return addSecurityHeaders(normalized);
-    } catch (error) {
-      console.error(error);
-      return brandedErrorResponse();
-    }
+    const host = request.headers.get("host") ?? new URL(request.url).hostname;
+    const response = await handle(request, env, ctx);
+    if (!isTechnicalHost(host)) return response;
+    const headers = new Headers(response.headers);
+    headers.set("X-Robots-Tag", "noindex, nofollow");
+    return new Response(response.body, {
+      status: response.status,
+      statusText: response.statusText,
+      headers,
+    });
   },
 };
+
+async function handle(request: Request, env: unknown, ctx: unknown): Promise<Response> {
+  const url = new URL(request.url);
+  const host = request.headers.get("host") ?? url.hostname;
+
+  // www → non-www 301 redirect
+  if (host.startsWith("www.")) {
+    const apex = host.slice(4);
+    return new Response(null, {
+      status: 301,
+      headers: {
+        Location: `https://${apex}${url.pathname}${url.search}`,
+        ...SECURITY_HEADERS,
+      },
+    });
+  }
+
+  // /blog/ → /blog: постоянный 301 вместо временного 307 от роутера,
+  // чтобы Google склеивал адреса со слешем и без него.
+  if (url.pathname.length > 1 && url.pathname.endsWith("/")) {
+    return new Response(null, {
+      status: 301,
+      headers: {
+        Location: `${url.pathname.replace(/\/+$/, "") || "/"}${url.search}`,
+        ...SECURITY_HEADERS,
+      },
+    });
+  }
+
+  // Serve clean robots.txt — bypasses Cloudflare's AI bot injection
+  if (url.pathname === "/robots.txt") {
+    return new Response(ROBOTS_TXT, {
+      status: 200,
+      headers: {
+        "content-type": "text/plain; charset=utf-8",
+        "cache-control": "public, max-age=86400",
+      },
+    });
+  }
+
+  // Google Search Console verification (200 по точному .html, без 307-редиректа)
+  if (url.pathname === "/google1185e793d2c3b02c.html") {
+    return new Response("google-site-verification: google1185e793d2c3b02c.html\n", {
+      status: 200,
+      headers: { "content-type": "text/html; charset=utf-8" },
+    });
+  }
+
+  // Dynamic sitemap — generated from the static pages + blog post registry
+  if (url.pathname === "/sitemap.xml") {
+    return new Response(buildSitemap(), {
+      status: 200,
+      headers: {
+        "content-type": "application/xml; charset=utf-8",
+        "cache-control": "public, max-age=3600",
+      },
+    });
+  }
+
+  try {
+    const handler = await getServerEntry();
+    const response = await handler.fetch(request, env, ctx);
+    const normalized = await normalizeCatastrophicSsrResponse(response);
+    return addSecurityHeaders(normalized);
+  } catch (error) {
+    console.error(error);
+    return brandedErrorResponse();
+  }
+}
