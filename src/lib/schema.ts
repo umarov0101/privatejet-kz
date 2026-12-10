@@ -47,6 +47,14 @@ export const ORGANIZATION_GRAPH = JSON.stringify({
       name: "Private Jet KZ",
       description:
         "VIP-трансфер с собственным автопарком в Астане на Hyundai Staria LUXE. Встреча делегаций, трансфер из аэропорта NQZ, почасовая аренда, междугородние поездки от 500 ₸/км.",
+      disambiguatingDescription:
+        "Premium private driver and VIP transfer service in Astana, Kazakhstan: identical Hyundai Staria LUXE minivans for up to 6 passengers, Astana airport (NQZ) meet & greet from 25 000 ₸, chauffeur by the hour, intercity trips from 500 ₸/km. Drivers speak basic English. Booking on WhatsApp, 24/7.",
+      paymentAccepted: "Visa to Visa card transfer, PayPal, Cash",
+      currenciesAccepted: "KZT, USD, EUR, RUB",
+      areaServed: [
+        { "@type": "City", name: "Astana" },
+        { "@type": "Country", name: "Kazakhstan" },
+      ],
       url: SITE_URL,
       image: OG_IMAGE,
       telephone: "+77089380800",

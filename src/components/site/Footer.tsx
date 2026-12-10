@@ -35,12 +35,12 @@ export function Footer() {
         </div>
         <div>
           <div className="text-xs uppercase tracking-[0.25em] text-gold mb-4">{t.footer.nav}</div>
-          <ul className="space-y-2 text-sm">
+          <ul className="space-y-0.5 text-sm">
             {nav.map((n) => (
               <li key={n.to}>
                 <Link
                   to={withLocale(locale, n.to)}
-                  className="text-foreground/80 hover:text-gold transition-colors"
+                  className="inline-block py-1.5 text-foreground/80 hover:text-gold transition-colors"
                 >
                   {n.label}
                 </Link>
@@ -52,10 +52,13 @@ export function Footer() {
           <div className="text-xs uppercase tracking-[0.25em] text-gold mb-4">
             {LINKS_TITLE[locale].services}
           </div>
-          <ul className="space-y-2 text-sm">
+          <ul className="space-y-0.5 text-sm">
             {SERVICE_LINKS[locale].map((n) => (
               <li key={n.to}>
-                <Link to={n.to} className="text-foreground/80 hover:text-gold transition-colors">
+                <Link
+                  to={n.to}
+                  className="inline-block py-1.5 text-foreground/80 hover:text-gold transition-colors"
+                >
                   {n.label}
                 </Link>
               </li>
@@ -74,7 +77,7 @@ export function Footer() {
             href={wa(t.cta.bookMsg)}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-2 inline-block text-sm text-foreground/70 hover:text-gold transition-colors"
+            className="mt-1 inline-block py-1.5 text-sm text-foreground/70 hover:text-gold transition-colors"
           >
             WhatsApp
           </a>
@@ -100,7 +103,10 @@ export function Footer() {
           </div>
           <div className="mt-4 space-y-1 text-sm text-muted-foreground">
             <p>
-              <span className="text-foreground/50">Режим работы · </span>
+              <span className="text-foreground/50">
+                {locale === "kz" ? "Жұмыс уақыты" : locale === "en" ? "Hours" : "Режим работы"}{" "}
+                ·{" "}
+              </span>
               {t.footer.hours}
             </p>
             <p>{t.footer.city}</p>

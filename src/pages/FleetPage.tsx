@@ -93,7 +93,7 @@ export function FleetPage() {
 
       <section className="py-12 bg-[var(--surface)]">
         <div className="max-w-7xl mx-auto px-5 md:px-10">
-          <div className="text-[9px] uppercase tracking-[0.3em] text-gold mb-3">{f.specTitle}</div>
+          <div className="text-[10px] uppercase tracking-[0.3em] text-gold mb-3">{f.specTitle}</div>
           <div className="grid md:grid-cols-2 gap-px bg-gold/10 rounded-2xl overflow-hidden">
             {f.spec.map((s) => (
               <div

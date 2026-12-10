@@ -164,7 +164,7 @@ export function BlogPostPage({ post }: { post: Post }) {
           <Reveal>
             <Link
               to={withLocale(locale, "/blog")}
-              className="text-[11px] uppercase tracking-[0.25em] text-gold hover:text-gold-bright transition-colors"
+              className="inline-block py-2 text-[11px] uppercase tracking-[0.25em] text-gold hover:text-gold-bright transition-colors"
             >
               ← {t.blog.backToBlog}
             </Link>

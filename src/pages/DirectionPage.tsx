@@ -96,7 +96,7 @@ export function DirectionPage({ dir, locale = "ru" }: { dir: Direction; locale?:
           <Reveal>
             <Link
               to={hubPath}
-              className="text-[11px] uppercase tracking-[0.25em] text-gold hover:text-gold-bright transition-colors"
+              className="inline-block py-2 text-[11px] uppercase tracking-[0.25em] text-gold hover:text-gold-bright transition-colors"
             >
               {l.back}
             </Link>
