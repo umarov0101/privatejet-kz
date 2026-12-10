@@ -44,7 +44,7 @@ export function ServicesPage() {
             <Reveal key={it.name} delay={i * 100}>
               <div className="group p-7 md:p-10 rounded-2xl border border-gold/15 bg-[var(--surface)] hover:border-gold/40 transition-colors">
                 <div className="flex flex-wrap items-baseline justify-between gap-4">
-                  <h3 className="font-display text-3xl md:text-4xl">{it.name}</h3>
+                  <h2 className="font-display text-3xl md:text-4xl">{it.name}</h2>
                   <div className="text-2xl font-display gradient-gold-text italic">{it.price}</div>
                 </div>
                 <p className="mt-4 text-foreground/70">{it.desc}</p>

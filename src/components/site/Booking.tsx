@@ -54,6 +54,10 @@ export function Booking() {
       .filter(Boolean)
       .join("\n");
     window.open(wa(lines), "_blank", "noopener,noreferrer");
+    // Цель «заявка из формы» без персональных данных
+    if (typeof window.ym === "function") window.ym(109432829, "reachGoal", "booking_form_submit");
+    if (typeof window.fbq === "function")
+      window.fbq("track", "Lead", { content_name: "BookingForm" });
     setSubmitted(true);
   };
 

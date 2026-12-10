@@ -69,6 +69,7 @@ const METRIKA_SNIPPET = `(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=
 declare global {
   interface Window {
     fbq?: (...args: unknown[]) => void;
+    ym?: (...args: unknown[]) => void;
   }
 }
 
@@ -165,12 +166,15 @@ function RootComponent() {
       const a = el?.closest("a");
       if (!a) return;
       const href = a.getAttribute("href") ?? "";
-      const fbq = window.fbq;
-      if (typeof fbq !== "function") return;
+      const fbq = typeof window.fbq === "function" ? window.fbq : undefined;
+      const ym = typeof window.ym === "function" ? window.ym : undefined;
+      // Цели без персональных данных: только тип клика
       if (href.includes("wa.me") || href.includes("api.whatsapp.com")) {
-        fbq("track", "Lead", { content_name: "WhatsApp" });
+        fbq?.("track", "Lead", { content_name: "WhatsApp" });
+        ym?.(METRIKA_ID, "reachGoal", "whatsapp_click");
       } else if (href.startsWith("tel:")) {
-        fbq("track", "Contact", { content_name: "Phone" });
+        fbq?.("track", "Contact", { content_name: "Phone" });
+        ym?.(METRIKA_ID, "reachGoal", "phone_click");
       }
     };
     document.addEventListener("click", onClick, true);

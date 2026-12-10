@@ -177,6 +177,13 @@ export function FleetPage() {
             ))}
           </div>
         </div>
+        <h2 className="sr-only">
+          {locale === "kz"
+            ? "Салон ерекшеліктері"
+            : locale === "en"
+              ? "Cabin features"
+              : "Особенности салона"}
+        </h2>
         <div className="max-w-7xl mx-auto px-5 md:px-10 mt-16 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {f.feature.map((it, i) => (
             <Reveal key={it.t} delay={i * 80}>
