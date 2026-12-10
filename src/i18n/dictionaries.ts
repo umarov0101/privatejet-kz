@@ -463,7 +463,7 @@ const ru: Dict = {
         desc: "Машина с водителем на 12 часов — 150 000 ₸, без лимита поездок по Астане. Водитель весь день рядом, ждёт между встречами, маршрут меняется по ходу дня. Если в течение дня нужно выехать в другой город, к аренде добавляется междугородний пробег — 200 ₸/км в обе стороны.",
         bullets: [
           "12 часов — 150 000 ₸, по Астане без лимита",
-          "Выезд за город: + 200 ₸/км туда и обратно",
+          "Выезд за город в рамках дневной аренды: + 200 ₸/км в обе стороны",
           "Пример: день в Боровом (~240 км в одну сторону) — 150 000 ₸ + 96 000 ₸ пробег",
           "Многодневная поездка — аренда за каждый день",
         ],
@@ -487,7 +487,7 @@ const ru: Dict = {
       {
         name: "Междугородние поездки",
         price: "от 500 ₸/км",
-        desc: "Трансфер в одну сторону: заберём из аэропорта, с вокзала или от вашего адреса в Астане и отвезём в другой город. Цена — 500 ₸ за километр маршрута за всю машину до 6 пассажиров. Топливо и платная трасса уже включены. Нужно остаться в другом городе на день и вернуться? Выгоднее дневная аренда — 150 000 ₸ за 12 часов + 200 ₸/км в обе стороны.",
+        desc: "Трансфер в одну сторону: заберём из аэропорта, с вокзала или от вашего адреса в Астане и отвезём в другой город. Цена — 500 ₸ за километр маршрута за всю машину до 6 пассажиров. Топливо и платная трасса уже включены. Нужно остаться в другом городе на день и вернуться? Удобнее дневная аренда — 150 000 ₸ за 12 часов + 200 ₸/км в обе стороны.",
         bullets: [
           "Боровое (~240 км) — от ~120 000 ₸",
           "Караганда (~220 км) — от ~110 000 ₸",
@@ -877,7 +877,7 @@ const kz: Dict = {
         desc: "Жүргізушісі бар көлік 12 сағатқа — 150 000 ₸, Астана ішінде шектеусіз. Күн ішінде басқа қалаға шығу керек болса, қалааралық жүріс қосылады — екі бағытта 200 ₸/км.",
         bullets: [
           "12 сағат — 150 000 ₸, Астана ішінде шектеусіз",
-          "Қала сыртына шығу: + 200 ₸/км барып-қайту",
+          "Күндік жалға алу кезінде қала сыртына шығу: + екі бағытта 200 ₸/км",
           "Көп күндік сапар — әр күн үшін жалға алу",
         ],
         waText: "Сәлем, Staria-ны күнге тапсырыс бергім келеді.",
@@ -1025,7 +1025,7 @@ const en: Dict = {
     title1: "VIP Transfer",
     title2: "Astana.",
     subtitle:
-      "Premium VIP transfer and chauffeur service in Astana on the Hyundai Staria LUXE. Airport transfer at NQZ with an English-speaking driver — we meet guests, delegations and VIPs on time, every time.",
+      "Premium VIP transfer and chauffeur service in Astana on the Hyundai Staria LUXE. Airport transfer at NQZ with meet-and-greet — we meet guests, delegations and VIPs on time, every time.",
     badge1: "10 years in market",
     badge2: "3,000+ rides",
     badge3: "One unified fleet",
@@ -1127,7 +1127,7 @@ const en: Dict = {
   airport: {
     eyebrow: "At the airport",
     title: "We meet you at the gate with a sign",
-    sub: "Astana airport transfer at NQZ with meet-and-greet and an English-speaking driver. We arrive 30 minutes before landing, help with luggage, warm cabin ready.",
+    sub: "Astana airport transfer at NQZ with meet-and-greet. Drivers speak basic English and use a translation app for details. We arrive 30 minutes before landing, help with luggage, warm cabin ready.",
   },
   reviews: {
     eyebrow: "Reviews",
@@ -1283,7 +1283,7 @@ const en: Dict = {
         desc: "A car with a driver for 12 hours — 150 000 ₸, unlimited driving within Astana. If you need to leave the city during the day, intercity mileage is added at 200 ₸/km both ways.",
         bullets: [
           "12 hours — 150 000 ₸, unlimited in Astana",
-          "Out of town: + 200 ₸/km there and back",
+          "Leaving Astana during a day rental: + 200 ₸/km both ways",
           "Multi-day trips are charged per day",
         ],
         waText: "Hello, I'd like a full-day Staria booking.",

@@ -169,7 +169,7 @@ export const cenaTransferaAeroportNqz: Post = {
           type: "ul",
           items: [
             "Passport control and baggage claim usually take a while on international flights — that is why 60 minutes of waiting after landing are free",
-            "Your driver speaks English and holds a sign with your name or company in the arrivals hall",
+            "Your driver speaks basic English (a translation app helps with details) and holds a sign with your name or company in the arrivals hall",
             "Message us on WhatsApp once you land — mobile data or airport Wi-Fi is enough",
             "The price is fixed in tenge before the trip; you can pay by cash, card or bank transfer",
             "Need to change money or buy a local SIM card first? Tell the driver — waiting is included",

@@ -305,7 +305,7 @@ const EN_TEXT: Record<string, DirectionText> = {
       },
       {
         q: "Do your drivers speak English?",
-        a: "Write to us on WhatsApp in English — we answer in English and will brief the driver on your route and requests.",
+        a: "Drivers speak basic conversational English and use a translation app for detailed conversations. Write to us on WhatsApp in English — we answer in English and brief the driver on your route and requests.",
       },
     ],
   },

@@ -166,7 +166,7 @@ export const vstrechaAeroportNqz: Post = {
           type: "ul",
           items: [
             "Passport control and baggage claim usually take a while on international flights — that is why 60 minutes of waiting after landing are free",
-            "Your driver speaks English and holds a sign with your name or company in the arrivals hall",
+            "Your driver speaks basic English (a translation app helps with details) and holds a sign with your name or company in the arrivals hall",
             "Message us on WhatsApp once you land — mobile data or airport Wi-Fi is enough",
             "Going straight to Borovoe (Burabay) or another city? The driver can take you there directly, no stop in Astana",
             "Need to change money or buy a local SIM card first? Tell the driver — waiting is included",
