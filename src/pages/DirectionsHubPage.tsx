@@ -11,7 +11,7 @@ import type { Locale } from "@/i18n/dictionaries";
 const L = {
   ru: {
     eyebrow: "Межгород",
-    h1: "Междугородние и международные поездки из Астаны",
+    h1: "Межгород из Астаны: трансфер в 14 городов",
     lead: "Hyundai Staria LUXE с водителем для поездок по Казахстану и за его пределы.",
     cards: [
       {
@@ -34,7 +34,7 @@ const L = {
   },
   kz: {
     eyebrow: "Қалааралық",
-    h1: "Астанадан қалааралық және халықаралық сапарлар",
+    h1: "Астанадан қалааралық трансфер: 14 қалаға",
     lead: "Қазақстан бойынша және одан тыс сапарларға жүргізушісі бар Hyundai Staria LUXE.",
     cards: [
       {
@@ -57,7 +57,7 @@ const L = {
   },
   en: {
     eyebrow: "Intercity",
-    h1: "Intercity and International Trips from Astana",
+    h1: "Intercity Transfers from Astana to 14 Cities",
     lead: "A Hyundai Staria LUXE with a driver for trips across Kazakhstan and beyond.",
     cards: [
       {

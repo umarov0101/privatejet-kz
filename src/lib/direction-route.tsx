@@ -21,15 +21,15 @@ export function directionRoute(slug: string, locale: Locale) {
 
 const HUB = {
   ru: {
-    title: "Трансфер по направлениям из Астаны | Private Jet KZ",
+    title: "Межгород из Астаны: трансфер в 14 городов | Private Jet KZ",
     description: `Междугородние трансферы из Астаны на Hyundai Staria LUXE: Боровое, Щучинск, Караганда, Темиртау, Кокшетау, Павлодар, Экибастуз, Омск и другие. В одну сторону от ${KM_RATE} ₸/км, аренда на день с выездом за город от 150 000 ₸.`,
   },
   kz: {
-    title: "Астанадан бағыттар бойынша трансфер | Private Jet KZ",
+    title: "Астанадан қалааралық трансфер: 14 қалаға | Private Jet KZ",
     description: `Астанадан Hyundai Staria LUXE-те қалааралық трансфер: Бурабай, Щучинск, Қарағанды, Теміртау, Көкшетау, Павлодар, Екібастұз, Омбы және т.б. Бір бағытқа ${KM_RATE} ₸/км-ден, қала сыртына бір күнге жалға алу 150 000 ₸-ден.`,
   },
   en: {
-    title: "Intercity Transfers from Astana with a Driver | Private Jet KZ",
+    title: "Intercity Transfers from Astana to 14 Cities | Private Jet KZ",
     description: `Private intercity transfers from Astana in a Hyundai Staria LUXE: Borovoe (Burabay), Shchuchinsk, Karaganda, Kokshetau, Pavlodar, Petropavl, Omsk and more. One way from ${KM_RATE} ₸/km, out-of-town day hire from 150 000 ₸.`,
   },
 } as const;
