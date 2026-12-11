@@ -18,7 +18,7 @@ export const transferEkspoKongressCentr: Post = {
   orderSlugs: ["vstrecha-delegaciy", "miniven-s-voditelem"],
   t: {
     ru: {
-      title: "Трансфер на ЭКСПО, в Конгресс-центр и во Дворец Независимости в Астане",
+      title: "Трансфер на ЭКСПО, в Конгресс-центр и Дворец Независимости",
       tldr: "Возим участников и гостей на площадки ЭКСПО, в Конгресс-центр, Дворец Независимости и другие места деловых событий Астаны. Подача к отелю, высадка у нужного входа, ожидание до окончания программы. Разовая поездка — от 25 000 ₸, почасовая аренда — от 15 000 ₸/час, день — 150 000 ₸ за машину до 6 человек.",
       description:
         "VIP-трансфер на ЭКСПО, в Конгресс-центр и во Дворец Независимости в Астане: подача к отелю, ожидание, несколько машин для делегации. Цены и как заказать.",
@@ -86,7 +86,7 @@ export const transferEkspoKongressCentr: Post = {
       ],
     },
     kz: {
-      title: "Астанада ЭКСПО-ға, Конгресс-орталыққа және Тәуелсіздік сарайына трансфер",
+      title: "ЭКСПО-ға, Конгресс-орталыққа және Тәуелсіздік сарайына трансфер",
       tldr: "Қатысушылар мен қонақтарды ЭКСПО, Конгресс-орталық, Тәуелсіздік сарайы және басқа іскерлік алаңдарға апарамыз. Бір сапар — 25 000 ₸-ден, сағаттық — 15 000 ₸/сағ-тан, толық күн — 150 000 ₸.",
       description:
         "Астанада ЭКСПО-ға, Конгресс-орталыққа, Тәуелсіздік сарайына VIP трансфер: қонақүйден алу, күту, делегацияға бірнеше көлік.",
@@ -109,7 +109,7 @@ export const transferEkspoKongressCentr: Post = {
       ],
     },
     en: {
-      title: "Transfers to EXPO, the Congress Centre and the Palace of Independence in Astana",
+      title: "Transfers to EXPO, Congress Centre & Palace of Independence",
       tldr: "We drive delegates and guests to EXPO, the Congress Centre, the Palace of Independence and other event venues in Astana. Single ride from 25 000 ₸, hourly from 15 000 ₸/hour, full day 150 000 ₸ per car for up to 6 people.",
       description:
         "Private transfers to EXPO, the Congress Centre and the Palace of Independence in Astana: hotel pickup, waiting, matching cars for delegations.",

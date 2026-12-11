@@ -47,7 +47,7 @@ function kzText(d: Direction, k: KzInput): DirectionText {
   ];
   return {
     city: k.city,
-    title: `Астана — ${k.city} трансфері: ${d.km} км, жолда ${k.duration}, бағасы`,
+    title: `Астана — ${k.city} трансфері: ${d.km} км, ${k.duration}, бағасы`,
     description: `Hyundai Staria LUXE-те жүргізушімен Астана — ${k.city} трансфері: ~${d.km} км, жолда ${k.duration}, 500 ₸/км-ден. Баға алдын ала бекітіледі, тапсырыс WhatsApp арқылы.`,
     h1: `Астана — ${k.city} трансфері`,
     duration: k.duration,
@@ -450,7 +450,10 @@ function enText(d: Direction, k: EnInput): DirectionText {
   const oneWay = fmtKzt(d.km * KM_RATE);
   return {
     city: k.city,
-    title: `Astana to ${k.city} Transfer: ${d.km} km, ${k.short}, Price`,
+    title:
+      `Astana to ${k.city} Transfer: ${d.km} km, ${k.short}, Price`.length > 65
+        ? `Astana to ${k.city} Transfer: ${d.km} km, Price`
+        : `Astana to ${k.city} Transfer: ${d.km} km, ${k.short}, Price`,
     description: `Private transfer from Astana to ${k.city} in a Hyundai Staria LUXE with a driver: ~${d.km} km, ${k.duration}, from ${KM_RATE} ₸/km. Fixed price, book on WhatsApp.`,
     h1: `Astana to ${k.city} Transfer`,
     duration: k.duration,

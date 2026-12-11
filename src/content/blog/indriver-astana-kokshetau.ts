@@ -124,7 +124,7 @@ export const indriverAstanaKokshetau: Post = {
       ],
     },
     en: {
-      title: "InDrive or Private Transfer from Astana to Kokshetau and Shchuchinsk",
+      title: "InDrive or Transfer from Astana to Kokshetau & Shchuchinsk",
       tldr: "Shchuchinsk is about 220 km and Kokshetau about 270 km from Astana. A VIP transfer in a Hyundai Staria LUXE has a fixed price per car for up to 6 people: Shchuchinsk from ~110 000 ₸, Kokshetau from ~135 000 ₸ one way, fuel and tolls included.",
       description:
         "InDrive, taxi or VIP transfer from Astana to Kokshetau and Shchuchinsk: price, travel time and what is included.",

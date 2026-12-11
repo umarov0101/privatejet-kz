@@ -19,7 +19,7 @@ export const mezhgorodOdnaStoronaIliArendaNaDen: Post = {
   orderSlugs: ["ceny-transfer-astana", "transfer-astana-karaganda", "transfer-astana-borovoe"],
   t: {
     ru: {
-      title: "Межгород из Астаны: трансфер в одну сторону или аренда на день — что выбрать",
+      title: "Межгород из Астаны: в одну сторону или аренда на день",
       tldr: "Если вы остаётесь в другом городе — берите трансфер в одну сторону: 500 ₸/км, в том числе сразу из аэропорта. Если нужно съездить и вернуться в тот же день с ожиданием на месте — аренду на день: 150 000 ₸ за 12 часов плюс 200 ₸/км в обе стороны. Многодневные поездки оплачиваются за каждый день.",
       description:
         "Два тарифа на междугородние поездки из Астаны: трансфер в одну сторону 500 ₸/км и аренда на день 150 000 ₸ + 200 ₸/км. Когда какой выбрать, примеры расчёта.",
@@ -118,7 +118,7 @@ export const mezhgorodOdnaStoronaIliArendaNaDen: Post = {
       ],
     },
     kz: {
-      title: "Астанадан қалааралық: бір бағытқа трансфер немесе бір күнге жалға алу",
+      title: "Астанадан қалааралық: бір бағытқа немесе күндік жалға алу",
       tldr: "Басқа қалада қалсаңыз — бір бағытқа трансфер: 500 ₸/км, әуежайдан тікелей де. Сол күні қайту керек болса — бір күнге жалға алу: 12 сағатқа 150 000 ₸ + екі бағытта 200 ₸/км. Көп күндік сапарда әр күн төленеді.",
       description:
         "Астанадан қалааралық сапарлардың екі тарифі: бір бағытқа 500 ₸/км және бір күнге жалға алу 150 000 ₸ + 200 ₸/км.",
@@ -141,7 +141,7 @@ export const mezhgorodOdnaStoronaIliArendaNaDen: Post = {
       ],
     },
     en: {
-      title: "Intercity from Astana: One-Way Transfer or Day Rental — Which to Choose",
+      title: "Intercity from Astana: One-Way Transfer or Day Rental",
       tldr: "Staying in the other city? Book a one-way transfer at 500 ₸/km, including straight from the airport. Coming back the same day? A day rental is 150 000 ₸ for 12 hours plus 200 ₸/km both ways. Multi-day trips are charged per day.",
       description:
         "Two intercity rates from Astana: one-way transfer at 500 ₸/km and day rental at 150 000 ₸ + 200 ₸/km. When to choose which.",

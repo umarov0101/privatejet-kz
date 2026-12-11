@@ -89,7 +89,7 @@ export const zaderzhkaReysaNochnoyPrilet: Post = {
       ],
     },
     kz: {
-      title: "Рейс кешіксе немесе түнде ұшып келсеңіз: Астанада трансфер күту қалай жұмыс істейді",
+      title: "Рейс кешіксе немесе түнде келсеңіз: Астанада трансфер күту",
       tldr: "Рейсті нөмірі бойынша бақылап, көлікті кесте бойынша емес, нақты қону уақытына береміз. Қонғаннан кейін 60 минутқа дейін күту тегін. Түнде тариф өзгермейді — әуежайдан қалаға 25 000 ₸-ден.",
       description:
         "Рейс кешіксе немесе түнде ұшып келсеңіз трансфер қалай болады: рейсті бақылау, 60 минут тегін күту, түнгі қосымша ақысыз.",
@@ -117,7 +117,7 @@ export const zaderzhkaReysaNochnoyPrilet: Post = {
       ],
     },
     en: {
-      title: "Flight Delayed or Arriving at Night: How Waiting Works for Your Astana Transfer",
+      title: "Flight Delayed or Night Arrival: Waiting for Astana Transfer",
       tldr: "We track your flight by number and send the car for the actual landing time. Up to 60 minutes of waiting after landing is free and you don't need to rebook. Night transfers cost the same — from 25 000 ₸ per car from Astana airport to the city.",
       description:
         "What happens to your Astana airport transfer if your flight is delayed or lands at night: flight tracking, free waiting up to 60 minutes, no night surcharge.",

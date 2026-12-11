@@ -18,7 +18,7 @@ export const poezdkaSDetmiPoKazakhstanu: Post = {
   orderSlugs: ["transfer-astana-borovoe", "transfer-astana-karaganda", "miniven-s-voditelem"],
   t: {
     ru: {
-      title: "Поездка с маленькими детьми по Казахстану: кресла, остановки, советы",
+      title: "Поездка с детьми по Казахстану: кресла, остановки, советы",
       tldr: "Дальняя дорога с детьми проходит легче в просторной машине с водителем: детские кресла и бустеры бесплатно, остановки по первой просьбе, место для коляски и вещей. Межгород на Hyundai Staria LUXE — 500 ₸/км за машину до 6 человек, например Боровое от ~120 000 ₸ в одну сторону.",
       description:
         "Как ехать с маленькими детьми из Астаны в Боровое, Караганду и другие города: детские кресла, остановки, что взять с собой. Трансфер на минивэне с водителем.",
@@ -87,7 +87,7 @@ export const poezdkaSDetmiPoKazakhstanu: Post = {
       ],
     },
     kz: {
-      title: "Қазақстан бойынша кішкентай балалармен сапар: креслолар, тоқтаулар, кеңестер",
+      title: "Қазақстан бойынша балалармен сапар: креслолар мен кеңестер",
       tldr: "Балалармен алыс жол жүргізушісі бар кең көлікте жеңілірек өтеді: балалар креслолары тегін, бірінші сұраумен тоқтау, арба мен заттарға орын. Қалааралық — көлікке 500 ₸/км, мысалы Бурабай бір бағытқа ~120 000 ₸-ден.",
       description:
         "Астанадан Бурабайға, Қарағандыға кішкентай балалармен қалай бару керек: балалар креслолары, тоқтаулар, кеңестер.",
@@ -122,7 +122,7 @@ export const poezdkaSDetmiPoKazakhstanu: Post = {
       ],
     },
     en: {
-      title: "Travelling Kazakhstan with Small Children: Car Seats, Stops and Tips",
+      title: "Travelling Kazakhstan with Children: Car Seats and Tips",
       tldr: "Long drives with kids are easier in a spacious car with a driver: free child seats and boosters, stops whenever you ask, room for a stroller. Intercity at 500 ₸/km per car — for example Borovoe from ~120 000 ₸ one way.",
       description:
         "Travelling from Astana to Borovoe, Karaganda and other cities with small children: child seats, stops, tips.",

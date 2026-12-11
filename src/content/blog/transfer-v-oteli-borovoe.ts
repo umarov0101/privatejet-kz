@@ -125,7 +125,7 @@ export const transferVOteliBorovoe: Post = {
       ],
     },
     kz: {
-      title: "Бурабай қонақүйлері мен шипажайларына трансфер: Rixos, Оқжетпес, Жұмбақтас",
+      title: "Бурабай қонақүйлеріне трансфер: Rixos, Оқжетпес, Жұмбақтас",
       tldr: "Астанадан немесе NQZ әуежайынан Бурабай мен Щучинскідегі кез келген қонақүйдің немесе шипажайдың есігіне дейін жеткіземіз. Шамамен 240 км, 3 сағат, 6 адамға дейінгі көлікке бір бағытқа ~120 000 ₸-ден, жанармай мен ақылы жол бағаға кіреді.",
       description:
         "Астанадан және әуежайдан Бурабай қонақүйлері мен шипажайларына VIP трансфер: Rixos Borovoe, Оқжетпес, Жұмбақтас, Discovery. Бағасы және жол уақыты.",
@@ -160,7 +160,7 @@ export const transferVOteliBorovoe: Post = {
       ],
     },
     en: {
-      title: "Transfer to Borovoe (Burabay) Hotels: Rixos, Okzhetpes, Zhumbaktas and More",
+      title: "Transfer to Borovoe (Burabay) Hotels: Rixos, Okzhetpes",
       tldr: "We drive from Astana or straight from NQZ airport to the door of any hotel or sanatorium in Borovoe (Burabay) and Shchuchinsk. About 240 km and 3 hours, from ~120 000 ₸ per car for up to 6 people one way, fuel and tolls included.",
       description:
         "Private VIP transfer from Astana and the airport to Borovoe (Burabay) hotels: Rixos Borovoe, Okzhetpes, Zhumbaktas, Discovery. Price and travel time.",

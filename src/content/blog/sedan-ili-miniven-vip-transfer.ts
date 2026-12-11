@@ -18,7 +18,7 @@ export const sedanIliMinivenVipTransfer: Post = {
   orderSlugs: ["miniven-s-voditelem", "vstrecha-delegaciy"],
   t: {
     ru: {
-      title: "Бизнес-седан или VIP-минивэн: что выбрать для встречи гостя в Астане",
+      title: "Бизнес-седан или VIP-минивэн для встречи гостя в Астане",
       tldr: "Бизнес-седан хорош для одного пассажира с портфелем. Если гостей двое и больше, есть багаж, дети или нужно работать в дороге, удобнее VIP-минивэн: отдельные капитанские кресла, место для чемоданов, высокий салон и до 6 пассажиров в одной машине. Мы работаем только на Hyundai Staria LUXE — и честно рассказываем, когда седан был бы уместнее.",
       description:
         "Бизнес-седан или VIP-минивэн с водителем для трансфера в Астане: сравнение по числу гостей, багажу, комфорту и впечатлению. Когда что выбрать.",
@@ -105,7 +105,7 @@ export const sedanIliMinivenVipTransfer: Post = {
       ],
     },
     kz: {
-      title: "Бизнес-седан немесе VIP минивэн: Астанада қонақты қарсы алуға қайсысын таңдау керек",
+      title: "Бизнес-седан немесе VIP минивэн: Астанада қонақты қарсы алу",
       tldr: "Бизнес-седан портфелі бар бір жолаушыға жарайды. Қонақ екеу не одан көп болса, багаж, балалар болса немесе жолда жұмыс істеу керек болса, VIP минивэн ыңғайлы: жеке капитан креслолары, чемодандарға орын, биік салон және бір көлікте 6 жолаушыға дейін.",
       description:
         "Астанада трансферге бизнес-седан немесе жүргізушісі бар VIP минивэн: қонақтар саны, багаж, жайлылық бойынша салыстыру.",
@@ -153,7 +153,7 @@ export const sedanIliMinivenVipTransfer: Post = {
       ],
     },
     en: {
-      title: "Business Sedan or VIP Minivan: Which to Choose for Meeting a Guest in Astana",
+      title: "Business Sedan or VIP Minivan for Meeting a Guest in Astana",
       tldr: "A business sedan suits one passenger with a briefcase. With two or more guests, luggage, children or work to do on the way, a VIP minivan is more comfortable: individual captain's seats, room for suitcases, a tall cabin and up to 6 passengers in one car.",
       description:
         "Business sedan or VIP minivan with a driver for a transfer in Astana: compared by number of guests, luggage, comfort and impression.",

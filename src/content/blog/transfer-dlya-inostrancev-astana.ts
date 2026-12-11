@@ -18,8 +18,7 @@ export const transferDlyaInostrancevAstana: Post = {
   orderSlugs: ["miniven-s-voditelem", "vstrecha-delegaciy"],
   t: {
     ru: {
-      title:
-        "Трансфер для иностранных гостей в Астане: как заказать, оплатить и общаться с водителем",
+      title: "Трансфер для иностранцев в Астане: заказ, оплата, язык",
       tldr: "Иностранного гостя водитель встречает в зале прилёта аэропорта Астаны с табличкой, помогает с багажом и везёт в отель на Hyundai Staria LUXE. Заказ — в WhatsApp, можно на английском. Оплата переводом на карту Visa to Visa, через PayPal или наличными в ₸, $, € или ₽. Водители говорят на базовом английском, для сложных вопросов используют переводчик в смартфоне.",
       description:
         "VIP-трансфер для иностранцев в Астане: встреча в аэропорту с табличкой, оплата PayPal, картой или наличными в долларах и евро, общение с водителем на английском. Как заказать.",
@@ -107,7 +106,7 @@ export const transferDlyaInostrancevAstana: Post = {
       ],
     },
     kz: {
-      title: "Астанада шетелдік қонақтарға трансфер: тапсырыс, төлем және жүргізушімен сөйлесу",
+      title: "Астанада шетелдіктерге трансфер: тапсырыс, төлем, тіл",
       tldr: "Шетелдік қонақты жүргізуші Астана әуежайының келу залында тақтайшамен қарсы алып, Hyundai Staria LUXE-пен қонақүйге жеткізеді. Төлем: Visa to Visa картаға аударым, PayPal немесе қолма-қол ₸, $, € не ₽. Жүргізушілер негізгі ағылшын тілінде сөйлейді, күрделі сұрақтарға смартфондағы аудармашыны қолданады.",
       description:
         "Астанада шетелдіктерге VIP трансфер: әуежайда тақтайшамен қарсы алу, PayPal, картамен немесе долларда, еуромен қолма-қол төлеу, жүргізушімен ағылшынша сөйлесу.",
@@ -149,7 +148,7 @@ export const transferDlyaInostrancevAstana: Post = {
       ],
     },
     en: {
-      title: "Private Driver in Astana for Foreign Visitors: How to Book, Pay and Communicate",
+      title: "Private Driver in Astana for Foreigners: Booking & Payment",
       tldr: "Your driver meets you in the arrivals hall at Astana airport with a name sign, helps with luggage and takes you to your hotel in a Hyundai Staria LUXE. Book on WhatsApp in English. Pay by card transfer (Visa to Visa), PayPal or cash in ₸, $, € or ₽. Drivers speak basic conversational English and use a translation app for anything more detailed.",
       description:
         "Private driver and VIP airport transfer in Astana for foreigners: meet & greet with a name sign, pay by PayPal, card or cash in USD/EUR, English-speaking booking on WhatsApp.",

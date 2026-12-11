@@ -103,7 +103,7 @@ export const transferPozhilyhRoditeley: Post = {
       ],
     },
     en: {
-      title: "Transfers for Elderly Parents: Making the Trip Calm and Comfortable",
+      title: "Transfers for Elderly Parents: a Calm, Comfortable Trip",
       tldr: "For elderly parents what matters is easy boarding, help with luggage and an unhurried driver. A Hyundai Staria LUXE with a tall cabin and wide captain's seats, airport or station pickup, stops on request. In Astana from 25 000 ₸; to a Borovoe sanatorium at 500 ₸/km per car.",
       description:
         "Transfers for elderly parents in Astana and Kazakhstan: easy boarding, luggage help, airport pickup, sanatorium trips.",

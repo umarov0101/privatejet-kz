@@ -18,7 +18,7 @@ export const kakVybratVipMiniven: Post = {
   orderSlugs: ["miniven-s-voditelem", "vstrecha-delegaciy"],
   t: {
     ru: {
-      title: "Как выбрать VIP-минивэн с водителем в Астане: 8 вопросов перевозчику",
+      title: "Как выбрать VIP-минивэн с водителем в Астане: 8 вопросов",
       tldr: "VIP-минивэн выбирают не по марке, а по тому, как проходит поездка: состояние и одинаковость машин, капитанские кресла, приватность салона, водитель, фиксированная цена, отслеживание рейса и работа ночью. Ниже — 8 вопросов, которые стоит задать перевозчику до оплаты, и наши ответы на них.",
       description:
         "Как выбрать VIP-минивэн с водителем в Астане для встречи гостей, делегации или деловой поездки: что проверить у перевозчика, на что смотреть в салоне и как не переплатить.",
@@ -102,7 +102,7 @@ export const kakVybratVipMiniven: Post = {
       ],
     },
     kz: {
-      title: "Астанада жүргізушісі бар VIP минивэнді қалай таңдау керек: тасымалдаушыға 8 сұрақ",
+      title: "Астанада жүргізушісі бар VIP минивэнді қалай таңдау керек",
       tldr: "VIP минивэнді маркасына қарап емес, сапардың қалай өтетініне қарап таңдайды: көліктердің күйі мен бірдейлігі, капитан креслолары, салонның оңашалығы, жүргізуші, тіркелген баға, рейсті бақылау және түнгі жұмыс. Төменде — төлемге дейін қоятын 8 сұрақ.",
       description:
         "Астанада қонақтарды, делегацияны қарсы алуға немесе іскерлік сапарға жүргізушісі бар VIP минивэнді қалай таңдау керек: тасымалдаушыдан не тексеру керек.",
@@ -133,7 +133,7 @@ export const kakVybratVipMiniven: Post = {
       ],
     },
     en: {
-      title: "How to Choose a VIP Minivan with Driver in Astana: 8 Questions to Ask",
+      title: "How to Choose a VIP Minivan with Driver in Astana",
       tldr: "Choose a VIP minivan by how the ride works, not by the brand: matching cars, captain's seats, cabin privacy, the driver, a fixed price, flight tracking and night service. Here are 8 questions to ask before you pay — and our answers.",
       description:
         "How to choose a VIP minivan with a driver in Astana for guests, delegations or business trips: what to check with the operator before booking.",

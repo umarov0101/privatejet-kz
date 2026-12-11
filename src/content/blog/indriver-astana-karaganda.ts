@@ -97,7 +97,7 @@ export const indriverAstanaKaraganda: Post = {
       ],
     },
     kz: {
-      title: "Индрайвер немесе Астана — Қарағанды трансфері: бағасы мен салыстыру",
+      title: "Индрайвер немесе Астана — Қарағанды трансфері: баға",
       tldr: "Қарағандыға дейін шамамен 220 км, жолда 2,5–3 сағат. Индрайверде баға келісімді. Hyundai Staria LUXE-тегі VIP трансфер — бір бағытқа 6 адамға дейінгі көлікке ~110 000 ₸-ден тіркелген баға, ақылы жол мен жанармай бағаға кіреді.",
       description:
         "Астанадан Қарағандыға Индрайвер, такси немесе VIP трансфер: қанша тұрады, қанша жүру керек, бағаға не кіреді.",
@@ -133,7 +133,7 @@ export const indriverAstanaKaraganda: Post = {
       ],
     },
     en: {
-      title: "InDrive or Private Transfer from Astana to Karaganda: Price Comparison",
+      title: "InDrive or Private Transfer Astana to Karaganda: Price",
       tldr: "Karaganda is about 220 km (2.5–3 hours) from Astana. InDrive fares are negotiated and vary. A VIP transfer in a Hyundai Staria LUXE costs from ~110 000 ₸ per car (up to 6 people) one way, with fuel and tolls included.",
       description:
         "InDrive, taxi or VIP transfer from Astana to Karaganda: how much it costs, how long it takes and what is included.",

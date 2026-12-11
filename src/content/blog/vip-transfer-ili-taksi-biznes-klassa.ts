@@ -131,7 +131,7 @@ export const vipTransferIliTaksiBiznesKlassa: Post = {
       ],
     },
     en: {
-      title: "VIP Transfer or Business-Class Taxi in Astana: An Honest Comparison",
+      title: "VIP Transfer or Business-Class Taxi in Astana: Comparison",
       tldr: "A business-class taxi app is fine for a quick ride in town. A VIP transfer is booked in advance when the result matters: meet & greet with a name sign, a fixed price, a known car, waiting and matching cars for groups. In Astana, from 25 000 ₸ per car for up to 6 people.",
       description:
         "VIP transfer vs business-class taxi in Astana: advance booking, fixed price, meet & greet, which to choose.",

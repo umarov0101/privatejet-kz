@@ -18,7 +18,7 @@ export const transferArtistovKoncerty: Post = {
   orderSlugs: ["vstrecha-delegaciy", "miniven-s-voditelem"],
   t: {
     ru: {
-      title: "Трансфер для артистов и гостей концертов в Астане: кортеж и тайминг",
+      title: "Трансфер для артистов и гостей концертов в Астане",
       tldr: "Для артиста, его команды и гостей концерта организуем встречу в аэропорту, трансфер в отель, на саундчек и площадку, ожидание и выезд после выступления. Приватный салон с тонировкой и шторками, одинаковые Hyundai Staria LUXE для всей команды, работа 24/7. Почасовая аренда — от 15 000 ₸/час, день — 150 000 ₸ за машину.",
       description:
         "VIP-трансфер для артистов, их команды и гостей концертов в Астане: встреча в аэропорту, кортеж из одинаковых минивэнов, приватность, тайминг по райдеру.",
@@ -87,7 +87,7 @@ export const transferArtistovKoncerty: Post = {
       ],
     },
     kz: {
-      title: "Астанада әртістер мен концерт қонақтарына трансфер: кортеж және тайминг",
+      title: "Астанада әртістер мен концерт қонақтарына трансфер",
       tldr: "Әртіс пен командасын әуежайда қарсы алып, қонақүйге, саундчекке және алаңға апарып, өнерден кейін бірден аттандырамыз. Тонировка мен перделер, бүкіл командаға бірдей Hyundai Staria LUXE. Сағаттық — 15 000 ₸/сағ-тан, күн — 150 000 ₸.",
       description:
         "Астанада әртістерге және концерт қонақтарына VIP трансфер: әуежайда қарсы алу, бірдей минивэндер кортежі, жекелік.",
@@ -110,7 +110,7 @@ export const transferArtistovKoncerty: Post = {
       ],
     },
     en: {
-      title: "Artist and Concert Guest Transfers in Astana: Motorcade and Timing",
+      title: "Artist and Concert Guest Transfers in Astana",
       tldr: "We meet artists and crew at the airport and drive them to the hotel, soundcheck and venue, then away right after the show. Tinted windows and curtains, matching Hyundai Staria LUXE for the whole team. Hourly from 15 000 ₸/hour, full day 150 000 ₸ per car.",
       description:
         "VIP transfers for artists, crews and concert guests in Astana: airport meet, matching minivans, privacy and rider timing.",

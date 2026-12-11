@@ -14,7 +14,7 @@ export const shopingAstanaSVoditelem: Post = {
   orderSlugs: ["miniven-s-voditelem"],
   t: {
     ru: {
-      title: "Шопинг по Астане с водителем: Хан Шатыр, Mega Silk Way и другие ТРЦ",
+      title: "Шопинг по Астане с водителем: Хан Шатыр, Mega Silk Way",
       tldr: "Для шопинга по Астане удобна почасовая аренда машины с водителем: он возит между Хан Шатыром, Mega Silk Way, Керуеном и бутиками, ждёт у входа, а покупки остаются в машине. От 15 000 ₸/час за Hyundai Staria LUXE, минимум 3 часа, ожидание включено.",
       description:
         "Шопинг по Астане с водителем: Хан Шатыр, Mega Silk Way, Керуен, Abu Dhabi Plaza. Почасовая аренда минивэна от 15 000 ₸/час, ожидание и покупки в машине.",
@@ -72,7 +72,7 @@ export const shopingAstanaSVoditelem: Post = {
       ],
     },
     kz: {
-      title: "Астанада жүргізушімен шопинг: Хан Шатыр, Mega Silk Way және басқа СОО",
+      title: "Астанада жүргізушімен шопинг: Хан Шатыр, Mega Silk Way",
       tldr: "Шопингке жүргізушісі бар көлікті сағаттап жалға алу ыңғайлы: Хан Шатыр, Mega Silk Way, Керуен арасында тасиды, кіреберісте күтеді, сатып алулар көлікте қалады. 15 000 ₸/сағ-тан, кемінде 3 сағат.",
       description:
         "Астанада жүргізушімен шопинг: Хан Шатыр, Mega Silk Way, Керуен. Сағаттық жалға алу 15 000 ₸/сағ-тан.",
@@ -94,7 +94,7 @@ export const shopingAstanaSVoditelem: Post = {
       ],
     },
     en: {
-      title: "Shopping in Astana with a Driver: Khan Shatyr, Mega Silk Way and More",
+      title: "Shopping in Astana with a Driver: Khan Shatyr, Mega Silk Way",
       tldr: "An hourly car with a driver is the easiest way to shop in Astana: he drives you between Khan Shatyr, Mega Silk Way, Keruen and boutiques, waits at the entrance and keeps your bags in the car. From 15 000 ₸/hour, 3 hours minimum.",
       description:
         "Shopping in Astana with a private driver: Khan Shatyr, Mega Silk Way, Keruen. Hourly rental from 15 000 ₸/hour.",

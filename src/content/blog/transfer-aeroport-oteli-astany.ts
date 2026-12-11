@@ -18,8 +18,7 @@ export const transferAeroportOteliAstany: Post = {
   orderSlugs: ["miniven-s-voditelem", "vstrecha-delegaciy"],
   t: {
     ru: {
-      title:
-        "Трансфер из аэропорта в отели Астаны: Ritz-Carlton, St. Regis, Rixos President, Hilton",
+      title: "Трансфер из аэропорта в отели Астаны: Ritz-Carlton, Rixos, Hilton",
       tldr: "Встречаем в зале прилёта аэропорта Астаны с табличкой и довозим до входа в любой отель города: The Ritz-Carlton, St. Regis, Rixos President, Hilton и другие. Трансфер на Hyundai Staria LUXE — от 25 000 ₸ за машину до 6 человек, ожидание до 60 минут после посадки бесплатно, цена фиксируется заранее.",
       description:
         "VIP-трансфер из аэропорта Астаны (NQZ) в отели: The Ritz-Carlton, St. Regis, Rixos President, Hilton и другие. Встреча с табличкой, цена от 25 000 ₸, заказ в WhatsApp.",
@@ -105,8 +104,7 @@ export const transferAeroportOteliAstany: Post = {
       ],
     },
     kz: {
-      title:
-        "Әуежайдан Астана қонақүйлеріне трансфер: Ritz-Carlton, St. Regis, Rixos President, Hilton",
+      title: "Әуежайдан Астана қонақүйлеріне трансфер: Ritz-Carlton, Rixos",
       tldr: "Астана әуежайының келу залында тақтайшамен қарсы алып, қаладағы кез келген қонақүйдің кіреберісіне дейін жеткіземіз. Hyundai Staria LUXE-те 6 адамға дейінгі көлікке 25 000 ₸-ден, қонғаннан кейін 60 минутқа дейін күту тегін.",
       description:
         "Астана әуежайынан қонақүйлерге VIP трансфер: The Ritz-Carlton, St. Regis, Rixos President, Hilton. Тақтайшамен қарсы алу, 25 000 ₸-ден.",
@@ -141,7 +139,7 @@ export const transferAeroportOteliAstany: Post = {
       ],
     },
     en: {
-      title: "Astana Airport to Hotel Transfer: Ritz-Carlton, St. Regis, Rixos President, Hilton",
+      title: "Astana Airport to Hotel Transfer: Ritz-Carlton, Rixos, Hilton",
       tldr: "We meet you in the arrivals hall at Astana airport with a name sign and drive you to the door of any hotel in the city: The Ritz-Carlton, St. Regis, Rixos President, Hilton and others. From 25 000 ₸ per car for up to 6 people, up to 60 minutes of free waiting after landing.",
       description:
         "Private VIP transfer from Astana airport (NQZ) to hotels: The Ritz-Carlton, St. Regis, Rixos President, Hilton. Meet & greet, from 25 000 ₸, book on WhatsApp.",
