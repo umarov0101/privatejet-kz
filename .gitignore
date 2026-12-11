@@ -35,3 +35,6 @@ blog-audit-report.md
 *.njsproj
 *.sln
 *.sw?
+
+# IndexNow: последний отправленный коммит (локально)
+.indexnow-last

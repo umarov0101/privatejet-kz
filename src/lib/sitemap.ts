@@ -5,11 +5,16 @@ import { allPosts } from "./blog";
 import { allDirections } from "../content/directions";
 import { directionLocales } from "../content/directions-i18n";
 import { allLandings } from "../content/landings";
+import { LASTMOD } from "../content/lastmod.generated";
 
 // hreflang-коды (казахский = kk)
 const HREFLANG: Record<Locale, string> = { ru: "ru", kz: "kk", en: "en" };
 
-// Дата последнего обновления статических страниц.
+// Дата фактического изменения страницы — из git (scripts/lastmod.mjs → lastmod.generated.ts).
+// Константы ниже — запасной вариант для страниц, которых ещё нет в файле.
+const lm = (path: string, fallback: string): string => LASTMOD[path] ?? fallback;
+
+// Дата последнего обновления статических страниц (запасная).
 const SITE_UPDATED = "2026-06-16";
 // Дата обновления посадочных направлений и коммерческих страниц.
 const LANDINGS_UPDATED = "2026-12-07";
@@ -80,12 +85,14 @@ export function buildSitemap(): string {
 
   for (const page of STATIC_PAGES) {
     for (const locale of LOCALES) {
-      entries.push(urlEntry(page.path, locale, page.lastmod, page.changefreq, page.priority));
+      entries.push(
+        urlEntry(page.path, locale, lm(page.path, page.lastmod), page.changefreq, page.priority),
+      );
     }
   }
 
   for (const post of allPosts()) {
-    const lastmod = post.updated ?? post.date;
+    const lastmod = lm(`/blog/${post.slug}`, post.updated ?? post.date);
     for (const locale of LOCALES) {
       entries.push(urlEntry(`/blog/${post.slug}`, locale, lastmod, "monthly", 0.6));
     }
@@ -94,20 +101,31 @@ export function buildSitemap(): string {
   // Хаб направлений: ru + kz
   const hubLocales: Locale[] = ["ru", "kz", "en"];
   for (const locale of hubLocales) {
-    entries.push(urlEntry("/directions", locale, LANDINGS_UPDATED, "weekly", 0.8, hubLocales));
+    entries.push(
+      urlEntry(
+        "/directions",
+        locale,
+        lm("/directions", LANDINGS_UPDATED),
+        "weekly",
+        0.8,
+        hubLocales,
+      ),
+    );
   }
 
   // Межгородские посадочные: ru + kz + en, с hreflang-альтернативами
   for (const d of allDirections()) {
     const locales = directionLocales(d);
     for (const locale of locales) {
-      entries.push(urlEntry(`/${d.slug}`, locale, LANDINGS_UPDATED, "monthly", 0.8, locales));
+      entries.push(
+        urlEntry(`/${d.slug}`, locale, lm(`/${d.slug}`, LANDINGS_UPDATED), "monthly", 0.8, locales),
+      );
     }
   }
 
   // Коммерческие посадочные услуг (RU, без локалей)
   for (const l of allLandings()) {
-    entries.push(urlSimple(`/${l.slug}`, LANDINGS_UPDATED, "monthly", "0.9"));
+    entries.push(urlSimple(`/${l.slug}`, lm(`/${l.slug}`, LANDINGS_UPDATED), "monthly", "0.9"));
   }
 
   return `<?xml version="1.0" encoding="UTF-8"?>
