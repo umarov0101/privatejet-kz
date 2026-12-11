@@ -35,7 +35,8 @@ const opt = (name) => {
 };
 const sitemapUrl = opt("--sitemap") ?? `${SITE}/sitemap.xml`;
 
-const git = (a) => execFileSync("git", a, { encoding: "utf8" }).trim();
+const git = (a) =>
+  execFileSync("git", a, { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }).trim();
 const fail = (msg) => {
   console.error(`indexnow: ${msg}`);
   process.exit(1);
@@ -56,7 +57,7 @@ const headSha = git(["rev-parse", "HEAD"]);
 
 const parse = (src) => {
   const m = /=\s*(\{[\s\S]*\});/.exec(src);
-  return m ? JSON.parse(m[1]) : null;
+  return m ? JSON.parse(m[1].replace(/,(\s*\})/, "$1")) : null;
 };
 const now = parse(readFileSync(LASTMOD_FILE, "utf8"));
 if (!now) fail(`не удалось прочитать ${LASTMOD_FILE}`);

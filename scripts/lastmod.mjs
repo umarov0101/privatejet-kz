@@ -143,7 +143,7 @@ for (const b of blocks("src/content/landings.ts", /^\s{4}slug: "([^"]+)"/)) {
 const sorted = Object.fromEntries(Object.entries(result).sort(([a], [b]) => a.localeCompare(b)));
 const body = `// Сгенерировано scripts/lastmod.mjs из истории git — не редактировать вручную.
 // Ключ — путь страницы без языкового префикса; дата одна для RU/KZ/EN.
-export const LASTMOD: Record<string, string> = ${JSON.stringify(sorted, null, 2)};
+export const LASTMOD: Record<string, string> = ${JSON.stringify(sorted, null, 2).replace(/\n}$/, ",\n}")};
 `;
 writeFileSync(OUT, body);
 console.log(`lastmod: ${Object.keys(sorted).length} страниц → ${OUT}`);
