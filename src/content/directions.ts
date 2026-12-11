@@ -144,6 +144,7 @@ export const DIRECTIONS: Direction[] = [
       "Трансфер Астана — Челябинск на Hyundai Staria LUXE: ~870 км, 12–14 часов, от 500 ₸/км. Междугородняя поездка с водителем через границу, заказ в WhatsApp.",
     h1: "Трансфер Астана — Челябинск",
     photo: "sideOpen",
+    blogSlug: "astana-chelyabinsk-rasstoyanie",
     km: 870,
     duration: "12–14 часов",
     intl: true,
@@ -515,7 +516,7 @@ export const DIRECTIONS: Direction[] = [
     photo: "interiorCaptain",
     km: 200,
     duration: "~2,5 часа",
-    blogSlug: "transfer-astana-karaganda",
+    blogSlug: "astana-temirtau-rasstoyanie",
     intro:
       "Трансфер Астана — Темиртау — поездка с водителем на Hyundai Staria LUXE от двери до двери. Расстояние около 200 км, в пути примерно 2,5 часа. Едут обычно по работе: на металлургический комбинат, к подрядчикам, на встречи. Стоимость — от 500 ₸/км, итог фиксируем заранее в WhatsApp.",
     sections: [
@@ -671,6 +672,7 @@ export const DIRECTIONS: Direction[] = [
       "Трансфер Астана — Степногорск на Hyundai Staria LUXE с водителем: ~200 км, 2,5–3 часа, от 500 ₸/км. Поездка без пересадок, цена фиксируется заранее.",
     h1: "Трансфер Астана — Степногорск",
     photo: "fleetBizAviation",
+    blogSlug: "astana-stepnogorsk-rasstoyanie",
     km: 200,
     duration: "~2,5–3 часа",
     intro:

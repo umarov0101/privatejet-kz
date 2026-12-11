@@ -1,10 +1,13 @@
 import type { Post } from "@/lib/blog";
+import { dirFacts } from "@/content/direction-facts";
 import cover from "@/assets/staria-front-headlights.webp";
+
+const K = dirFacts("karaganda");
 
 export const transferAstanaKaraganda: Post = {
   slug: "transfer-astana-karaganda",
   date: "2026-06-16",
-  updated: "2026-06-16",
+  updated: "2026-12-11",
   image: cover,
   imageWidth: 1536,
   imageHeight: 1024,
@@ -19,11 +22,21 @@ export const transferAstanaKaraganda: Post = {
   orderSlugs: ["transfer-astana-karaganda", "transfer-astana-temirtau"],
   t: {
     ru: {
-      title: "Дорога Астана — Караганда: сколько ехать, остановки и советы",
+      title: `Астана — Караганда: расстояние ${K.km} км, сколько ехать`,
       tldr: "Трансфер Астана — Караганда на Hyundai Staria LUXE с водителем: ~220 км, около 2,5–3 часов. Цена — от 500 ₸/км, итог туда-обратно фиксируем в WhatsApp заранее. В поездку входят остановки по запросу, помощь с багажом и вода в салоне.",
-      description:
-        "Дорога Астана — Караганда: ~220 км, 2,5–3 часа в пути, где остановиться и как съездить туда-обратно за день с водителем на Hyundai Staria LUXE.",
+      description: `Расстояние Астана — Караганда ~${K.km} км, на машине ${K.duration}. Поезд, автобус или трансфер с водителем от ${K.oneWay} ₸ за машину до 6 человек.`,
       body: [
+        {
+          type: "table",
+          head: [`Коротко о дороге`, `Астана — Караганда`],
+          rows: [
+            [`Расстояние по трассе`, `~${K.km} км`],
+            [`Время в пути на машине`, `${K.duration}`],
+            [`Маршрут`, `трасса Астана — Караганда на юг, мимо Темиртау`],
+            [`Платные участки`, `если есть на маршруте — оплата уже в цене трансфера`],
+            [`Трансфер в одну сторону`, `от ${K.oneWay} ₸ за машину до 6 человек`],
+          ],
+        },
         {
           type: "p",
           text: "Дорога из Астаны в Караганду — около 220 км и 2,5–3 часов по трассе. Поездка на Hyundai Staria LUXE с водителем стоит от 500 ₸/км; точную сумму туда-обратно фиксируем при бронировании в WhatsApp, без доплат в пути.",
@@ -62,6 +75,19 @@ export const transferAstanaKaraganda: Post = {
             "С ожиданием на месте — удобно для встреч и дел в Караганде.",
           ],
         },
+        { type: "h2", text: `Поезд, автобус, такси или трансфер` },
+        {
+          type: "p",
+          text: `До Караганды из Астаны ходят поезда и междугородние автобусы. Время в пути и цены зависят от рейса и сезона — сверяйте их на [официальном сайте продажи билетов КТЖ](https://bilet.railways.kz) и в расписании автовокзала. От вокзала до адреса придётся добираться отдельно.`,
+        },
+        {
+          type: "p",
+          text: `Такси из приложения на межгород — цена договорная, машину и водителя заранее не знаете. Трансфер на Hyundai Staria LUXE едет ${K.duration} от двери до двери: подача к вашему адресу в Астане, остановки по пути, помощь с багажом.`,
+        },
+        {
+          type: "p",
+          text: `Цена и заказ — на странице [трансфер Астана — Караганда](/transfer-astana-karaganda): в одну сторону от ${K.oneWay} ₸ за всю машину, топливо и платные участки включены.`,
+        },
         { type: "h2", text: "Как забронировать?" },
         {
           type: "p",
@@ -84,11 +110,21 @@ export const transferAstanaKaraganda: Post = {
       ],
     },
     kz: {
-      title: "Астана — Қарағанды трансфері: бағасы мен жол уақыты",
+      title: `Астана — Қарағанды: қашықтығы ${K.km} км, жол уақыты, баға`,
       tldr: "Астана — Қарағанды трансфері Hyundai Staria LUXE-те жүргізушімен: ~220 км, шамамен 2,5–3 сағат. Баға — 500 ₸/км бастап, барып-қайту қорытындысын WhatsApp-та алдын ала бекітеміз. Сапарға сұраныс бойынша аялдамалар, багажға көмек және су кіреді.",
-      description:
-        "Астана — Қарағанды трансфері Hyundai Staria LUXE-те: ~220 км, 2,5–3 сағат, 500 ₸/км бастап. Сапарға не кіреді және барып-қайтуды қалай брондау керек.",
+      description: `Астана — Қарағанды қашықтығы ~${K.km} км, көлікпен ${K.durationKz}. Пойыз, автобус немесе жүргізушімен трансфер — көлікке ~${K.oneWay} ₸-ден.`,
       body: [
+        {
+          type: "table",
+          head: [`Жол туралы қысқаша`, `Астана — Қарағанды`],
+          rows: [
+            [`Трасса бойынша қашықтық`, `~${K.km} км`],
+            [`Көлікпен жол уақыты`, `${K.durationKz}`],
+            [`Маршрут`, `Астана — Қарағанды трассасы, Теміртау арқылы`],
+            [`Ақылы учаскелер`, `маршрутта болса — трансфер бағасына кіреді`],
+            [`Бір бағытқа трансфер`, `~${K.oneWay} ₸-ден, 6 адамға дейінгі көлікке`],
+          ],
+        },
         {
           type: "p",
           text: "Астанадан Қарағандыға дейінгі жол — шамамен 220 км және трасса бойынша 2,5–3 сағат. Жүргізушімен Hyundai Staria LUXE сапары 500 ₸/км бастап; нақты барып-қайту соманы WhatsApp-та брондау кезінде бекітеміз, жолда қосымша ақысыз.",
@@ -127,6 +163,19 @@ export const transferAstanaKaraganda: Post = {
             "Жерде күтумен — Қарағандыдағы кездесулер мен істерге ыңғайлы.",
           ],
         },
+        { type: "h2", text: `Пойыз, автобус, такси немесе трансфер` },
+        {
+          type: "p",
+          text: `Астанадан Қарағанды бағытына пойыздар мен қалааралық автобустар қатынайды. Жол уақыты мен баға рейс пен маусымға байланысты — оларды [ҚТЖ билеттерін сатудың ресми сайтынан](https://bilet.railways.kz) және автовокзал кестесінен тексеріңіз. Вокзалдан мекенжайға дейін бөлек жету керек.`,
+        },
+        {
+          type: "p",
+          text: `Қосымшадағы қалааралық такси — баға келісім бойынша, көлік пен жүргізуші алдын ала белгісіз. Hyundai Staria LUXE трансфері есіктен есікке дейін ${K.durationKz} жүреді: Астанадағы мекенжайыңыздан алып кету, жолда аялдамалар, багажға көмек.`,
+        },
+        {
+          type: "p",
+          text: `Баға мен тапсырыс — [Астана — Қарағанды трансфері](/kz/transfer-astana-karaganda) бетінде: бір бағытқа бүкіл көлікке ~${K.oneWay} ₸-ден, жанармай мен ақылы учаскелер кіреді.`,
+        },
         { type: "h2", text: "Қалай брондау керек?" },
         {
           type: "p",
@@ -149,11 +198,21 @@ export const transferAstanaKaraganda: Post = {
       ],
     },
     en: {
-      title: "Astana to Karaganda Transfer: Price and Travel Time",
+      title: `Astana to Karaganda Distance: ${K.km} km, Travel Time & Transfer`,
       tldr: "Astana–Karaganda transfer in the Hyundai Staria LUXE with a driver: ~220 km, about 2.5–3 hours. From 500 ₸/km; we fix the round-trip total on WhatsApp in advance. The trip includes stops on request, luggage help and water on board.",
-      description:
-        "Astana to Karaganda transfer in the Hyundai Staria LUXE with a driver: ~220 km, 2.5–3 hours, from 500 ₸/km. What's included and how to book a round trip.",
+      description: `Astana to Karaganda is ~${K.km} km, ${K.durationEn} by car. Train, bus or a private transfer from ${K.oneWay} ₸ per car for up to 6 people.`,
       body: [
+        {
+          type: "table",
+          head: [`The road at a glance`, `Astana — Karaganda`],
+          rows: [
+            [`Road distance`, `~${K.km} km`],
+            [`Driving time`, `${K.durationEn}`],
+            [`Route`, `Astana — Karaganda highway south, past Temirtau`],
+            [`Toll sections`, `where there are any, included in the transfer price`],
+            [`One-way transfer`, `from ${K.oneWay} ₸ per car, up to 6 people`],
+          ],
+        },
         {
           type: "p",
           text: "The drive from Astana to Karaganda is about 220 km and 2.5–3 hours by highway. A chauffeured Hyundai Staria LUXE trip costs from 500 ₸/km; we fix the round-trip total at booking on WhatsApp, with no surcharges on the way.",
@@ -191,6 +250,19 @@ export const transferAstanaKaraganda: Post = {
             "Same-day round trip — we fix the amount in advance.",
             "With waiting on site — handy for meetings and errands in Karaganda.",
           ],
+        },
+        { type: "h2", text: `Train, bus, taxi or private transfer` },
+        {
+          type: "p",
+          text: `Trains and intercity buses run from Astana to Karaganda. Travel times and fares depend on the service and season — check them on the [official KTZ ticket website](https://bilet.railways.kz) and the bus station timetable. You still need to get from the station to your address.`,
+        },
+        {
+          type: "p",
+          text: `An app taxi for an intercity trip means a negotiated fare and a car and driver you don't know in advance. A Hyundai Staria LUXE transfer takes ${K.durationEn} door to door: pickup at your Astana address, stops on the way, help with luggage.`,
+        },
+        {
+          type: "p",
+          text: `Price and booking: [Astana to Karaganda transfer](/en/transfer-astana-karaganda) — one way from ${K.oneWay} ₸ for the whole car, fuel and tolls included.`,
         },
         { type: "h2", text: "How to book?" },
         {

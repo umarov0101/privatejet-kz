@@ -1,10 +1,13 @@
 import type { Post } from "@/lib/blog";
 import cover from "@/assets/staria-front-headlights.webp";
+import { dirFacts } from "@/content/direction-facts";
+
+const O = dirFacts("omsk");
 
 export const transferAstanaOmskGranica: Post = {
   slug: "transfer-astana-omsk-granica",
   date: "2026-12-07",
-  updated: "2026-12-07",
+  updated: "2026-12-11",
   image: cover,
   imageWidth: 1536,
   imageHeight: 1024,
@@ -14,11 +17,24 @@ export const transferAstanaOmskGranica: Post = {
   orderSlugs: ["transfer-astana-omsk", "transfer-astana-petropavlovsk"],
   t: {
     ru: {
-      title: "Астана — Омск на машине: граница, документы, время в пути и цена",
+      title: `Астана — Омск: расстояние ${O.km} км, граница, документы и цена`,
       tldr: "От Астаны до Омска около 760 км и 9–11 часов пути через Петропавловск и границу Казахстана с Россией. Гражданам Казахстана и России виза не нужна. VIP-трансфер на Hyundai Staria LUXE — от ~380 000 ₸ за машину до 6 человек в одну сторону, топливо и платные участки трассы включены, сумма фиксируется заранее.",
-      description:
-        "Трансфер из Астаны в Омск с водителем: маршрут через Петропавловск, пересечение границы Казахстана и России, какие нужны документы, сколько ехать и сколько стоит.",
+      description: `Расстояние Астана — Омск ~${O.km} км через Петропавловск и границу, ${O.duration} в пути. Документы, поезд или трансфер от ${O.oneWay} ₸ за машину.`,
       body: [
+        {
+          type: "table",
+          head: [`Коротко о дороге`, `Астана — Омск`],
+          rows: [
+            [`Расстояние по трассе`, `~${O.km} км`],
+            [`Время в пути на машине`, `${O.duration} с учётом границы`],
+            [`Маршрут`, `трасса А-1 через Кокшетау и Петропавловск, граница Казахстан — Россия`],
+            [
+              `Документы`,
+              `гражданам РК и РФ — действующий паспорт; иностранцам — уточните визовый режим`,
+            ],
+            [`Трансфер в одну сторону`, `от ${O.oneWay} ₸ за машину до 6 человек`],
+          ],
+        },
         {
           type: "p",
           text: "Омск — один из самых частых международных маршрутов из Астаны: к родственникам, по работе, на пересадку в российские аэропорты. Поезд идёт долго и не каждый день, а с багажом, детьми или пожилыми родителями удобнее ехать на машине от двери до двери. Рассказываем, как проходит поездка, что нужно для границы и из чего складывается цена.",
@@ -126,11 +142,24 @@ export const transferAstanaOmskGranica: Post = {
       ],
     },
     kz: {
-      title: "Астана — Омбы көлікпен: шекара, құжаттар, жол уақыты және баға",
+      title: `Астана — Омбы: қашықтығы ${O.km} км, шекара, құжаттар, баға`,
       tldr: "Астанадан Омбыға дейін шамамен 760 км, Петропавл мен Қазақстан — Ресей шекарасы арқылы 9–11 сағат. Қазақстан мен Ресей азаматтарына виза қажет емес. Hyundai Staria LUXE-тегі VIP трансфер — 6 адамға дейінгі көлікке бір бағытқа ~380 000 ₸-ден, жанармай мен ақылы жол кіреді.",
-      description:
-        "Астанадан Омбыға жүргізушімен трансфер: Петропавл арқылы маршрут, Қазақстан — Ресей шекарасынан өту, қандай құжаттар керек, қанша жүру керек және баға.",
+      description: `Астана — Омбы ~${O.km} км Петропавл мен шекара арқылы, жолда ${O.durationKz}. Құжаттар, пойыз немесе трансфер ~${O.oneWay} ₸-ден.`,
       body: [
+        {
+          type: "table",
+          head: [`Жол туралы қысқаша`, `Астана — Омбы`],
+          rows: [
+            [`Трасса бойынша қашықтық`, `~${O.km} км`],
+            [`Көлікпен жол уақыты`, `${O.durationKz}, шекараны қоса`],
+            [`Маршрут`, `А-1 трассасы Көкшетау мен Петропавл арқылы, Қазақстан — Ресей шекарасы`],
+            [
+              `Құжаттар`,
+              `ҚР мен РФ азаматтарына — жарамды паспорт; шетелдіктер виза режимін нақтылауы керек`,
+            ],
+            [`Бір бағытқа трансфер`, `~${O.oneWay} ₸-ден, 6 адамға дейінгі көлікке`],
+          ],
+        },
         {
           type: "p",
           text: "Жол Көкшетау мен Петропавл арқылы солтүстікке, одан кейін Қазақстан — Ресей шекарасындағы өткізу пункті арқылы Омбыға дейін барады. Қашықтығы шамамен 760 км, әдетте аялдамалар мен шекараны қоса алғанда 9–11 сағат.",
@@ -178,11 +207,24 @@ export const transferAstanaOmskGranica: Post = {
       ],
     },
     en: {
-      title: "Astana to Omsk by Car: Border Crossing, Documents, Travel Time and Price",
+      title: `Astana to Omsk Distance: ${O.km} km, Border, Documents & Price`,
       tldr: "Omsk is about 760 km from Astana, 9–11 hours via Petropavlovsk and the Kazakhstan–Russia border. Citizens of Kazakhstan and Russia do not need a visa. A VIP transfer in a Hyundai Staria LUXE costs from ~380 000 ₸ per car (up to 6 people) one way, fuel and tolls included.",
-      description:
-        "Private transfer from Astana to Omsk: route via Petropavlovsk, crossing the Kazakhstan–Russia border, required documents, travel time and price.",
+      description: `Astana to Omsk is ~${O.km} km via Petropavl and the border, ${O.durationEn} on the road. Documents, train or a private transfer from ${O.oneWay} ₸.`,
       body: [
+        {
+          type: "table",
+          head: [`The road at a glance`, `Astana — Omsk`],
+          rows: [
+            [`Road distance`, `~${O.km} km`],
+            [`Driving time`, `${O.durationEn} including the border`],
+            [`Route`, `A-1 via Kokshetau and Petropavl, Kazakhstan–Russia border`],
+            [
+              `Documents`,
+              `citizens of Kazakhstan and Russia: a valid passport; others: check visa rules`,
+            ],
+            [`One-way transfer`, `from ${O.oneWay} ₸ per car, up to 6 people`],
+          ],
+        },
         {
           type: "p",
           text: "The road runs north via Kokshetau and Petropavlovsk, then through a checkpoint on the Kazakhstan–Russia border and on to Omsk. It is about 760 km and usually takes 9–11 hours including stops and the border.",

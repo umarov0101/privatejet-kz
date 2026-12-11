@@ -45,6 +45,9 @@ import { shopingAstanaSVoditelem } from "@/content/blog/shoping-astana-s-voditel
 import { astanaZaPoldnyaPeresadka } from "@/content/blog/astana-za-poldnya-peresadka";
 import { transferPozhilyhRoditeley } from "@/content/blog/transfer-pozhilyh-roditeley";
 import { poezdkaSDetmiPoKazakhstanu } from "@/content/blog/poezdka-s-detmi-po-kazakhstanu";
+import { astanaTemirtauRasstoyanie } from "@/content/blog/astana-temirtau-rasstoyanie";
+import { astanaStepnogorskRasstoyanie } from "@/content/blog/astana-stepnogorsk-rasstoyanie";
+import { astanaChelyabinskRasstoyanie } from "@/content/blog/astana-chelyabinsk-rasstoyanie";
 
 // Блоки контента статьи — рендерятся в семантический HTML (h2/h3/p/ul/...).
 export type Block =
@@ -137,6 +140,9 @@ export const POSTS: Post[] = [
   astanaZaPoldnyaPeresadka,
   transferPozhilyhRoditeley,
   poezdkaSDetmiPoKazakhstanu,
+  astanaTemirtauRasstoyanie,
+  astanaStepnogorskRasstoyanie,
+  astanaChelyabinskRasstoyanie,
 ];
 
 export function allPosts(): Post[] {
