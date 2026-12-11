@@ -9,7 +9,12 @@ export const transferVOteliBorovoe: Post = {
   imageWidth: 750,
   imageHeight: 1000,
   minutes: 6,
-  related: ["transfer-astana-borovoe", "indriver-astana-borovoe", "iz-aeroporta-astany-v-centr"],
+  related: [
+    "transfer-astana-borovoe",
+    "indriver-astana-borovoe",
+    "borovoe-na-odin-den-s-voditelem",
+    "iz-aeroporta-astany-v-centr",
+  ],
   service: "services",
   orderSlugs: ["transfer-astana-borovoe", "transfer-astana-shchuchinsk"],
   t: {
@@ -76,7 +81,7 @@ export const transferVOteliBorovoe: Post = {
         { type: "h2", text: "Обратный трансфер из отеля" },
         {
           type: "p",
-          text: "Обратную поездку удобно заказать сразу: назовите дату выезда и время рейса или поезда. Мы подадим машину к отелю с запасом, чтобы вы спокойно успели в аэропорт или на вокзал Нурлы Жол. Если планы меняются, просто напишите в WhatsApp — перенесём подачу.",
+          text: "Обратную поездку удобно заказать сразу: назовите дату выезда и время рейса или поезда. Мы подадим машину к отелю с запасом, чтобы вы спокойно успели в аэропорт или на вокзал Нурлы Жол. Если планы меняются, просто напишите в WhatsApp — перенесём подачу. Цены и заказ — на странице [трансфер Астана — Боровое](/transfer-astana-borovoe). Если едете на день и возвращаетесь вечером, подойдёт [Боровое на один день с водителем](/blog/borovoe-na-odin-den-s-voditelem); про дорогу и электричку — [как доехать из Астаны в Боровое](/blog/transfer-astana-borovoe).",
         },
         { type: "h2", text: "Почему VIP-трансфер, а не поезд или автобус" },
         {

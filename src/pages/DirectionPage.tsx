@@ -16,7 +16,10 @@ const L = {
     price: "Цена",
     rate: `от ${KM_RATE} ₸/км`,
     km: "км",
-    priceTitle: "Сколько стоит поездка",
+    priceTitle: (city: string) => `Сколько стоит такси и трансфер Астана — ${city}`,
+    distLine: (city: string, km: number, dur: string) =>
+      `Расстояние Астана — ${city} — ~${km} км, в пути ${dur}.`,
+    book: "Заказать в WhatsApp",
     head: ["Вариант", "Расстояние", "Стоимость"],
     oneWay: "В одну сторону",
     roundTrip: "Туда-обратно",
@@ -38,7 +41,10 @@ const L = {
     price: "Баға",
     rate: `${KM_RATE} ₸/км-ден`,
     km: "км",
-    priceTitle: "Сапар қанша тұрады",
+    priceTitle: (city: string) => `Астана — ${city}: такси мен трансфер қанша тұрады`,
+    distLine: (city: string, km: number, dur: string) =>
+      `Астана — ${city} арақашықтығы — ~${km} км, жолда ${dur}.`,
+    book: "WhatsApp арқылы тапсырыс беру",
     head: ["Нұсқа", "Қашықтық", "Құны"],
     oneWay: "Бір бағытқа",
     roundTrip: "Барып-қайту",
@@ -60,7 +66,10 @@ const L = {
     price: "Price",
     rate: `from ${KM_RATE} ₸/km`,
     km: "km",
-    priceTitle: "How much the trip costs",
+    priceTitle: (city: string) => `Taxi or transfer from Astana to ${city}: price`,
+    distLine: (city: string, km: number, dur: string) =>
+      `Distance from Astana to ${city}: ~${km} km, ${dur} on the road.`,
+    book: "Book on WhatsApp",
     head: ["Option", "Distance", "Price"],
     oneWay: "One way",
     roundTrip: "Return",
@@ -101,7 +110,10 @@ export function DirectionPage({ dir, locale = "ru" }: { dir: Direction; locale?:
               {l.back}
             </Link>
             <h1 className="mt-5 font-display text-4xl md:text-5xl leading-[1.05]">{tx.h1}</h1>
-            <p className="mt-5 text-foreground/80 leading-relaxed">{tx.intro}</p>
+            <p className="mt-5 text-foreground/90 font-medium leading-relaxed">
+              {l.distLine(tx.city, dir.km, tx.duration)}
+            </p>
+            <p className="mt-3 text-foreground/80 leading-relaxed">{tx.intro}</p>
           </Reveal>
 
           <Reveal delay={100}>
@@ -109,7 +121,7 @@ export function DirectionPage({ dir, locale = "ru" }: { dir: Direction; locale?:
               {[
                 { k: l.distance, v: `~${dir.km} ${l.km}` },
                 { k: l.duration, v: tx.duration },
-                { k: l.price, v: l.rate },
+                { k: l.oneWay, v: priceLabel(locale, oneWay) },
               ].map((f) => (
                 <div
                   key={f.k}
@@ -122,6 +134,14 @@ export function DirectionPage({ dir, locale = "ru" }: { dir: Direction; locale?:
                 </div>
               ))}
             </div>
+            <a
+              href={wa(l.wa(tx.city))}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 inline-flex items-center gap-2 px-6 py-3 rounded-full text-sm font-medium text-background bg-gradient-to-br from-[var(--gold-bright)] to-[var(--gold)] hover:scale-[1.02] transition-transform"
+            >
+              {l.book}
+            </a>
           </Reveal>
 
           <Reveal delay={150}>
@@ -158,7 +178,7 @@ export function DirectionPage({ dir, locale = "ru" }: { dir: Direction; locale?:
           ))}
 
           <h2 className="font-display text-2xl md:text-3xl mt-12 mb-4 leading-tight">
-            {l.priceTitle}
+            {l.priceTitle(tx.city)}
           </h2>
           <div className="overflow-x-auto rounded-xl border border-gold/15">
             <table className="w-full text-sm">

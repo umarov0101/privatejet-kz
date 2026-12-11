@@ -16,6 +16,7 @@ export const borovoeNaOdinDenSVoditelem: Post = {
     "transfer-v-oteli-borovoe",
     "mezhgorod-odna-storona-ili-arenda-na-den",
     "transfer-astana-borovoe",
+    "indriver-astana-borovoe",
   ],
   service: "services",
   orderSlugs: ["transfer-astana-borovoe", "transfer-astana-shchuchinsk"],
@@ -73,7 +74,7 @@ export const borovoeNaOdinDenSVoditelem: Post = {
         { type: "h2", text: "Как заказать" },
         {
           type: "p",
-          text: "Напишите в WhatsApp дату, время выезда, число гостей и что хотите увидеть. Предложим план дня и назовём сумму. В сезон и на выходные бронируйте за 1–2 дня.",
+          text: "Напишите в WhatsApp дату, время выезда, число гостей и что хотите увидеть. Предложим план дня и назовём сумму. В сезон и на выходные бронируйте за 1–2 дня. Если нужна поездка только в одну сторону — смотрите [трансфер Астана — Боровое](/transfer-astana-borovoe); сравнение с приложениями такси — в статье [Индрайвер или трансфер в Боровое](/blog/indriver-astana-borovoe), а про дорогу и электричку — [как доехать из Астаны в Боровое](/blog/transfer-astana-borovoe).",
         },
       ],
       faq: [

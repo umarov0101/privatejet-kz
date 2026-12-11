@@ -1,4 +1,5 @@
 import type { PhotoKey } from "@/content/images";
+import { fmtKzt, KM_RATE } from "@/content/rate";
 
 export type Faq = { q: string; a: string };
 export type Section = { h2: string; text?: string; list?: string[] };
@@ -95,9 +96,8 @@ export const DIRECTIONS: Direction[] = [
   {
     slug: "transfer-astana-borovoe",
     city: "Боровое",
-    title: "Трансфер Астана — Боровое: 240 км, ~3 ч в пути, цена",
-    description:
-      "Трансфер Астана — Боровое (Бурабай) на Hyundai Staria LUXE: ~240 км, около 3 часов, от 500 ₸/км. Поездка с водителем и остановками, заказ в WhatsApp.",
+    title: `Такси и трансфер Астана — Боровое: 240 км, от ${fmtKzt(240 * KM_RATE)} ₸`,
+    description: `Такси и трансфер Астана — Боровое (Бурабай) на Staria LUXE: ~240 км, около 3 часов, от ${fmtKzt(240 * KM_RATE)} ₸ за машину до 6 человек, трасса включена.`,
     h1: "Трансфер Астана — Боровое (Бурабай)",
     photo: "hero",
     km: 240,

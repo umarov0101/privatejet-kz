@@ -57,6 +57,27 @@ function formatDate(iso: string, locale: string) {
   return formatPostDate(iso, locale);
 }
 
+/** Текст с ссылками вида [анкор](/путь) или [анкор](https://...). */
+function rich(text: string) {
+  const parts = text.split(/(\[[^\]]+\]\([^)\s]+\))/g);
+  if (parts.length === 1) return text;
+  return parts.map((part, k) => {
+    const m = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(part);
+    if (!m) return part;
+    const [, label, href] = m;
+    const cls = "text-gold underline underline-offset-4 decoration-gold/40 hover:text-gold-bright";
+    return href.startsWith("/") ? (
+      <Link key={k} to={href} className={cls}>
+        {label}
+      </Link>
+    ) : (
+      <a key={k} href={href} target="_blank" rel="noopener noreferrer" className={cls}>
+        {label}
+      </a>
+    );
+  });
+}
+
 function renderBlock(block: Block, i: number) {
   switch (block.type) {
     case "h2":
@@ -74,7 +95,7 @@ function renderBlock(block: Block, i: number) {
     case "p":
       return (
         <p key={i} className="text-foreground/80 leading-relaxed mb-5">
-          {block.text}
+          {rich(block.text)}
         </p>
       );
     case "ul":
@@ -83,7 +104,7 @@ function renderBlock(block: Block, i: number) {
           {block.items.map((it) => (
             <li key={it} className="flex items-start gap-3 text-foreground/80">
               <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-gold flex-shrink-0" />
-              <span className="leading-relaxed">{it}</span>
+              <span className="leading-relaxed">{rich(it)}</span>
             </li>
           ))}
         </ul>
@@ -96,7 +117,7 @@ function renderBlock(block: Block, i: number) {
               <span className="font-display text-gold text-sm mt-0.5 flex-shrink-0">
                 {String(n + 1).padStart(2, "0")}
               </span>
-              <span className="leading-relaxed">{it}</span>
+              <span className="leading-relaxed">{rich(it)}</span>
             </li>
           ))}
         </ol>

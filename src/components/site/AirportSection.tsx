@@ -34,7 +34,12 @@ export function AirportSection() {
               to={withLocale(locale, "/airport")}
               className="mt-8 inline-flex items-center gap-2 text-sm text-gold border-b border-gold/40 hover:border-gold pb-1 transition-colors"
             >
-              {locale === "en" ? "More details" : locale === "kz" ? "Толығырақ" : "Подробнее"} →
+              {locale === "en"
+                ? "Astana airport transfer"
+                : locale === "kz"
+                  ? "Астана әуежайынан трансфер"
+                  : "Трансфер из аэропорта Астаны"}{" "}
+              →
             </Link>
           </div>
         </Reveal>
