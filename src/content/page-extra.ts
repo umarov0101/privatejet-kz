@@ -51,7 +51,7 @@ export const FLEET_EXTRA: Record<Locale, PageExtra> = {
     faq: [
       {
         q: "Сколько машин в автопарке?",
-        a: "Работаем на идентичных Hyundai Staria LUXE и подаём столько машин, сколько нужно: одну для личной поездки или кортеж для мероприятия. Под крупный заказ оперативно увеличиваем число автомобилей — напишите в WhatsApp дату и количество гостей.",
+        a: "Основной автомобиль — Hyundai Staria LUXE: подаём столько одинаковых машин, сколько нужно, от одной до кортежа. Кроме того, для заказа доступны VIP-седаны Mercedes, внедорожники, микроавтобус Mercedes-Benz Sprinter и автобусы до 50 мест — напишите в WhatsApp дату и количество гостей.",
       },
       {
         q: "Сколько пассажиров помещается в Staria LUXE?",
@@ -59,7 +59,7 @@ export const FLEET_EXTRA: Record<Locale, PageExtra> = {
       },
       {
         q: "Приедет именно та машина, что на фото?",
-        a: "Да. Все машины собственные и одной комплектации, мы не передаём заказы сторонним перевозчикам.",
+        a: "Да. Модель подтверждаем при бронировании, и приедет именно она. Если заказываете несколько Staria LUXE, все машины будут одной комплектации.",
       },
     ],
     linksTitle: "Заказать машину",
@@ -103,7 +103,7 @@ export const FLEET_EXTRA: Record<Locale, PageExtra> = {
     faq: [
       {
         q: "Автопаркте қанша көлік бар?",
-        a: "Бірдей Hyundai Staria LUXE көліктерімен жұмыс істейміз және қажетінше көлік береміз: жеке сапарға біреу немесе іс-шараға кортеж. Ірі тапсырысқа көлік санын жедел көбейтеміз.",
+        a: "Негізгі көлік — Hyundai Staria LUXE: бірдей көліктерді қажетінше береміз, біреуден кортежге дейін. Сонымен қатар VIP-седандар Mercedes, жол талғамайтын көліктер, Mercedes-Benz Sprinter шағын автобусы және 50 орынға дейінгі автобустар бар.",
       },
       {
         q: "Staria LUXE-ке қанша жолаушы сыяды?",
@@ -148,7 +148,7 @@ export const FLEET_EXTRA: Record<Locale, PageExtra> = {
     faq: [
       {
         q: "How many cars do you have?",
-        a: "We run identical Hyundai Staria LUXE vans and send as many as you need: one for a private ride or a motorcade for an event. For large bookings we quickly add more cars.",
+        a: "Our main vehicle is the Hyundai Staria LUXE: we send as many identical vans as you need, from one to a motorcade. We also provide Mercedes VIP sedans, SUVs, a Mercedes-Benz Sprinter minibus and coaches for up to 50 passengers.",
       },
       {
         q: "How many passengers fit in a Staria LUXE?",

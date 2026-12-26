@@ -6,9 +6,9 @@ import { fleetProductLd, breadcrumbLd } from "@/lib/schema";
 export const Route = createFileRoute("/en/fleet")({
   head: () => {
     const base = seo({
-      title: "Hyundai Staria LUXE Fleet in Astana — Private Jet KZ",
+      title: "Chauffeur Fleet in Astana: Staria, Mercedes, Land Cruiser",
       description:
-        "A unified fleet of identical Hyundai Staria LUXE vans with captain's leather seats — our minivan-with-driver fleet for VIP transfer, chauffeur service and group transfer in Astana. Specs, equipment and interior photos.",
+        "Private Jet KZ fleet in Astana: Hyundai Staria LUXE and Mercedes V-Class minivans, Maybach and S-Class sedans, SUVs, a Sprinter minibus and coaches for up to 50 passengers — all with a driver.",
       path: "/fleet",
       locale: "en",
     });

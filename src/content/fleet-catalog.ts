@@ -46,6 +46,9 @@ export type FleetCategory = {
   title: L;
   intro: L;
   models: FleetModel[];
+  /** RU-страница категории (посадочная). */
+  page?: string;
+  pageLabel?: string;
   /** Модели без фото: показываем строкой «Также по запросу». */
   more?: string[];
 };
@@ -96,6 +99,8 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
   },
   {
     id: "sedans",
+    page: "/vip-sedan-s-voditelem",
+    pageLabel: "VIP-седан с водителем",
     title: { ru: "VIP-седаны", kz: "VIP-седандар", en: "VIP sedans" },
     intro: {
       ru: "Представительский класс для встречи первых лиц, деловых поездок и торжеств.",
@@ -127,6 +132,8 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
   },
   {
     id: "suv",
+    page: "/vnedorozhnik-s-voditelem",
+    pageLabel: "Внедорожник с водителем",
     title: { ru: "Внедорожники", kz: "Жол талғамайтын көліктер", en: "SUVs" },
     intro: {
       ru: "Высокая посадка и полный привод — для зимы, загородных поездок и кортежей.",
@@ -170,6 +177,8 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
   },
   {
     id: "minibus",
+    page: "/mikroavtobus-s-voditelem",
+    pageLabel: "Аренда микроавтобуса с водителем",
     title: { ru: "Микроавтобусы", kz: "Шағын автобустар", en: "Minibuses" },
     intro: {
       ru: "Для групп, корпоративных выездов и свадеб: вся группа в одной машине.",
@@ -191,6 +200,8 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
   },
   {
     id: "buses",
+    page: "/arenda-avtobusa",
+    pageLabel: "Аренда автобуса с водителем",
     title: { ru: "Автобусы", kz: "Автобустар", en: "Coaches" },
     intro: {
       ru: "Туристические и междугородние автобусы вместимостью до 50 пассажиров — для конференций, туров и выездов в регионы.",

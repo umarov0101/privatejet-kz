@@ -33,6 +33,10 @@ export const LANDING_SLUGS: readonly string[] = [
   "svadebnyy-kortezh",
   "transfer-vokzal-nurly-zhol",
   "ceny-transfer-astana",
+  "mikroavtobus-s-voditelem",
+  "arenda-avtobusa",
+  "vip-sedan-s-voditelem",
+  "vnedorozhnik-s-voditelem",
 ];
 
 export function directionLocalesBySlug(slug: string): Locale[] | undefined {

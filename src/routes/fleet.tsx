@@ -6,12 +6,12 @@ import { fleetProductLd, breadcrumbLd } from "@/lib/schema";
 export const Route = createFileRoute("/fleet")({
   head: () => {
     const base = seo({
-      title: "Автопарк Hyundai Staria LUXE в Астане | Private Jet KZ",
+      title: "Автопарк в Астане: Staria, Mercedes, Land Cruiser с водителем",
       description:
-        "Единый автопарк идентичных Hyundai Staria LUXE в топовой комплектации для аренды в Астане — от одной машины до кортежа. Капитанские кресла, климат-контроль, тонировка. Фото и характеристики автомобиля.",
-      ogTitle: "Автопарк Hyundai Staria LUXE — Аренда с водителем в Астане | Private Jet KZ",
+        "Автопарк Private Jet KZ в Астане: минивэны Hyundai Staria LUXE и Mercedes V-Class, VIP-седаны Maybach и S-Class, внедорожники, микроавтобус Sprinter и автобусы до 50 мест. С водителем.",
+      ogTitle: "Автопарк Private Jet KZ — авто с водителем в Астане",
       ogDescription:
-        "Идентичные Hyundai Staria LUXE для аренды с водителем в Астане. Капитанские кресла, тонировка, климат-контроль.",
+        "Hyundai Staria LUXE, Mercedes V-Class, Maybach, S-Class, Land Cruiser 300, Tahoe, Sprinter и автобусы — с водителем в Астане.",
       path: "/fleet",
       locale: "ru",
     });

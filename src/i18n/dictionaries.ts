@@ -407,8 +407,8 @@ const ru: Dict = {
     sub: "Снято на наших выездах. Идентичные Hyundai Staria LUXE — всегда в чистоте и готовности.",
   },
   fleetPage: {
-    title: "Аренда Hyundai Staria LUXE с водителем в Астане",
-    sub: "Единый автопарк идентичных Hyundai Staria LUXE в топовой комплектации — от одной машины до кортежа под ваш запрос. Все автомобили — ухоженные, с капитанскими кожаными креслами с оттоманками, тонировкой и шторами. Единый стандарт комфорта в каждой машине.",
+    title: "Автопарк: авто с водителем в Астане",
+    sub: "Основа автопарка — Hyundai Staria LUXE в топовой комплектации: от одной машины до кортежа из одинаковых минивэнов с капитанскими креслами. Для особых задач — VIP-седаны Mercedes, внедорожники, микроавтобус Sprinter и автобусы до 50 мест.",
     specTitle: "Опции трансфера",
     spec: [
       { label: "Мест для пассажиров", value: "до 6" },
@@ -825,8 +825,8 @@ const kz: Dict = {
     sub: "Біздің жұмыс сапарларымыздан түсірілген. Бірдей Hyundai Staria LUXE — әрдайым таза және дайын.",
   },
   fleetPage: {
-    title: "Hyundai Staria LUXE",
-    sub: "Топ комплектация. Барлық көлік бірдей, ұқыпты, капитан орындықтарымен — бір көліктен кортежге дейін.",
+    title: "Private Jet KZ автопаркі",
+    sub: "Негізгі көлік — Hyundai Staria LUXE, топ комплектация. Барлық көлік бірдей, ұқыпты, капитан орындықтарымен — бір көліктен кортежге дейін.",
     specTitle: "Трансфер опциялары",
     spec: [
       { label: "Жолаушы орындары", value: "6 дейін" },
@@ -1236,8 +1236,8 @@ const en: Dict = {
     sub: "Photographed on our actual jobs. Identical Hyundai Staria LUXE — always clean and ready.",
   },
   fleetPage: {
-    title: "Hyundai Staria LUXE",
-    sub: "Top-trim VIP minivan with driver. Every car is identical, well-maintained, with captain seats — for VIP transfer and group transfer in Astana.",
+    title: "Our fleet in Astana",
+    sub: "Our main vehicle: top-trim Hyundai Staria LUXE VIP minivan with driver. Every car is identical, well-maintained, with captain seats — for VIP transfer and group transfer in Astana.",
     specTitle: "Transfer options",
     spec: [
       { label: "Passenger seats", value: "up to 6" },

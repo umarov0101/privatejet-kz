@@ -10,6 +10,8 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as VstrechaDelegaciyRouteImport } from './routes/vstrecha-delegaciy'
+import { Route as VnedorozhnikSVoditelemRouteImport } from './routes/vnedorozhnik-s-voditelem'
+import { Route as VipSedanSVoditelemRouteImport } from './routes/vip-sedan-s-voditelem'
 import { Route as TransferVokzalNurlyZholRouteImport } from './routes/transfer-vokzal-nurly-zhol'
 import { Route as TransferAstanaTemirtauRouteImport } from './routes/transfer-astana-temirtau'
 import { Route as TransferAstanaStepnogorskRouteImport } from './routes/transfer-astana-stepnogorsk'
@@ -28,11 +30,13 @@ import { Route as TransferAstanaBarnaulRouteImport } from './routes/transfer-ast
 import { Route as SvadebnyyKortezhRouteImport } from './routes/svadebnyy-kortezh'
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as MinivenSVoditelemRouteImport } from './routes/miniven-s-voditelem'
+import { Route as MikroavtobusSVoditelemRouteImport } from './routes/mikroavtobus-s-voditelem'
 import { Route as FleetRouteImport } from './routes/fleet'
 import { Route as DirectionsRouteImport } from './routes/directions'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CenyTransferAstanaRouteImport } from './routes/ceny-transfer-astana'
 import { Route as ArendaHyundaiStariaRouteImport } from './routes/arenda-hyundai-staria'
+import { Route as ArendaAvtobusaRouteImport } from './routes/arenda-avtobusa'
 import { Route as AirportRouteImport } from './routes/airport'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as KzIndexRouteImport } from './routes/kz/index'
@@ -85,6 +89,16 @@ import { Route as EnBlogSlugRouteImport } from './routes/en/blog/$slug'
 const VstrechaDelegaciyRoute = VstrechaDelegaciyRouteImport.update({
   id: '/vstrecha-delegaciy',
   path: '/vstrecha-delegaciy',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VnedorozhnikSVoditelemRoute = VnedorozhnikSVoditelemRouteImport.update({
+  id: '/vnedorozhnik-s-voditelem',
+  path: '/vnedorozhnik-s-voditelem',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VipSedanSVoditelemRoute = VipSedanSVoditelemRouteImport.update({
+  id: '/vip-sedan-s-voditelem',
+  path: '/vip-sedan-s-voditelem',
   getParentRoute: () => rootRouteImport,
 } as any)
 const TransferVokzalNurlyZholRoute = TransferVokzalNurlyZholRouteImport.update({
@@ -182,6 +196,11 @@ const MinivenSVoditelemRoute = MinivenSVoditelemRouteImport.update({
   path: '/miniven-s-voditelem',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MikroavtobusSVoditelemRoute = MikroavtobusSVoditelemRouteImport.update({
+  id: '/mikroavtobus-s-voditelem',
+  path: '/mikroavtobus-s-voditelem',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const FleetRoute = FleetRouteImport.update({
   id: '/fleet',
   path: '/fleet',
@@ -205,6 +224,11 @@ const CenyTransferAstanaRoute = CenyTransferAstanaRouteImport.update({
 const ArendaHyundaiStariaRoute = ArendaHyundaiStariaRouteImport.update({
   id: '/arenda-hyundai-staria',
   path: '/arenda-hyundai-staria',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArendaAvtobusaRoute = ArendaAvtobusaRouteImport.update({
+  id: '/arenda-avtobusa',
+  path: '/arenda-avtobusa',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AirportRoute = AirportRouteImport.update({
@@ -473,11 +497,13 @@ const EnBlogSlugRoute = EnBlogSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/airport': typeof AirportRoute
+  '/arenda-avtobusa': typeof ArendaAvtobusaRoute
   '/arenda-hyundai-staria': typeof ArendaHyundaiStariaRoute
   '/ceny-transfer-astana': typeof CenyTransferAstanaRoute
   '/contact': typeof ContactRoute
   '/directions': typeof DirectionsRoute
   '/fleet': typeof FleetRoute
+  '/mikroavtobus-s-voditelem': typeof MikroavtobusSVoditelemRoute
   '/miniven-s-voditelem': typeof MinivenSVoditelemRoute
   '/services': typeof ServicesRoute
   '/svadebnyy-kortezh': typeof SvadebnyyKortezhRoute
@@ -496,6 +522,8 @@ export interface FileRoutesByFullPath {
   '/transfer-astana-stepnogorsk': typeof TransferAstanaStepnogorskRoute
   '/transfer-astana-temirtau': typeof TransferAstanaTemirtauRoute
   '/transfer-vokzal-nurly-zhol': typeof TransferVokzalNurlyZholRoute
+  '/vip-sedan-s-voditelem': typeof VipSedanSVoditelemRoute
+  '/vnedorozhnik-s-voditelem': typeof VnedorozhnikSVoditelemRoute
   '/vstrecha-delegaciy': typeof VstrechaDelegaciyRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/en/airport': typeof EnAirportRoute
@@ -547,11 +575,13 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/airport': typeof AirportRoute
+  '/arenda-avtobusa': typeof ArendaAvtobusaRoute
   '/arenda-hyundai-staria': typeof ArendaHyundaiStariaRoute
   '/ceny-transfer-astana': typeof CenyTransferAstanaRoute
   '/contact': typeof ContactRoute
   '/directions': typeof DirectionsRoute
   '/fleet': typeof FleetRoute
+  '/mikroavtobus-s-voditelem': typeof MikroavtobusSVoditelemRoute
   '/miniven-s-voditelem': typeof MinivenSVoditelemRoute
   '/services': typeof ServicesRoute
   '/svadebnyy-kortezh': typeof SvadebnyyKortezhRoute
@@ -570,6 +600,8 @@ export interface FileRoutesByTo {
   '/transfer-astana-stepnogorsk': typeof TransferAstanaStepnogorskRoute
   '/transfer-astana-temirtau': typeof TransferAstanaTemirtauRoute
   '/transfer-vokzal-nurly-zhol': typeof TransferVokzalNurlyZholRoute
+  '/vip-sedan-s-voditelem': typeof VipSedanSVoditelemRoute
+  '/vnedorozhnik-s-voditelem': typeof VnedorozhnikSVoditelemRoute
   '/vstrecha-delegaciy': typeof VstrechaDelegaciyRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/en/airport': typeof EnAirportRoute
@@ -622,11 +654,13 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/airport': typeof AirportRoute
+  '/arenda-avtobusa': typeof ArendaAvtobusaRoute
   '/arenda-hyundai-staria': typeof ArendaHyundaiStariaRoute
   '/ceny-transfer-astana': typeof CenyTransferAstanaRoute
   '/contact': typeof ContactRoute
   '/directions': typeof DirectionsRoute
   '/fleet': typeof FleetRoute
+  '/mikroavtobus-s-voditelem': typeof MikroavtobusSVoditelemRoute
   '/miniven-s-voditelem': typeof MinivenSVoditelemRoute
   '/services': typeof ServicesRoute
   '/svadebnyy-kortezh': typeof SvadebnyyKortezhRoute
@@ -645,6 +679,8 @@ export interface FileRoutesById {
   '/transfer-astana-stepnogorsk': typeof TransferAstanaStepnogorskRoute
   '/transfer-astana-temirtau': typeof TransferAstanaTemirtauRoute
   '/transfer-vokzal-nurly-zhol': typeof TransferVokzalNurlyZholRoute
+  '/vip-sedan-s-voditelem': typeof VipSedanSVoditelemRoute
+  '/vnedorozhnik-s-voditelem': typeof VnedorozhnikSVoditelemRoute
   '/vstrecha-delegaciy': typeof VstrechaDelegaciyRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/en/airport': typeof EnAirportRoute
@@ -698,11 +734,13 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/airport'
+    | '/arenda-avtobusa'
     | '/arenda-hyundai-staria'
     | '/ceny-transfer-astana'
     | '/contact'
     | '/directions'
     | '/fleet'
+    | '/mikroavtobus-s-voditelem'
     | '/miniven-s-voditelem'
     | '/services'
     | '/svadebnyy-kortezh'
@@ -721,6 +759,8 @@ export interface FileRouteTypes {
     | '/transfer-astana-stepnogorsk'
     | '/transfer-astana-temirtau'
     | '/transfer-vokzal-nurly-zhol'
+    | '/vip-sedan-s-voditelem'
+    | '/vnedorozhnik-s-voditelem'
     | '/vstrecha-delegaciy'
     | '/blog/$slug'
     | '/en/airport'
@@ -772,11 +812,13 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/airport'
+    | '/arenda-avtobusa'
     | '/arenda-hyundai-staria'
     | '/ceny-transfer-astana'
     | '/contact'
     | '/directions'
     | '/fleet'
+    | '/mikroavtobus-s-voditelem'
     | '/miniven-s-voditelem'
     | '/services'
     | '/svadebnyy-kortezh'
@@ -795,6 +837,8 @@ export interface FileRouteTypes {
     | '/transfer-astana-stepnogorsk'
     | '/transfer-astana-temirtau'
     | '/transfer-vokzal-nurly-zhol'
+    | '/vip-sedan-s-voditelem'
+    | '/vnedorozhnik-s-voditelem'
     | '/vstrecha-delegaciy'
     | '/blog/$slug'
     | '/en/airport'
@@ -846,11 +890,13 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/airport'
+    | '/arenda-avtobusa'
     | '/arenda-hyundai-staria'
     | '/ceny-transfer-astana'
     | '/contact'
     | '/directions'
     | '/fleet'
+    | '/mikroavtobus-s-voditelem'
     | '/miniven-s-voditelem'
     | '/services'
     | '/svadebnyy-kortezh'
@@ -869,6 +915,8 @@ export interface FileRouteTypes {
     | '/transfer-astana-stepnogorsk'
     | '/transfer-astana-temirtau'
     | '/transfer-vokzal-nurly-zhol'
+    | '/vip-sedan-s-voditelem'
+    | '/vnedorozhnik-s-voditelem'
     | '/vstrecha-delegaciy'
     | '/blog/$slug'
     | '/en/airport'
@@ -921,11 +969,13 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AirportRoute: typeof AirportRoute
+  ArendaAvtobusaRoute: typeof ArendaAvtobusaRoute
   ArendaHyundaiStariaRoute: typeof ArendaHyundaiStariaRoute
   CenyTransferAstanaRoute: typeof CenyTransferAstanaRoute
   ContactRoute: typeof ContactRoute
   DirectionsRoute: typeof DirectionsRoute
   FleetRoute: typeof FleetRoute
+  MikroavtobusSVoditelemRoute: typeof MikroavtobusSVoditelemRoute
   MinivenSVoditelemRoute: typeof MinivenSVoditelemRoute
   ServicesRoute: typeof ServicesRoute
   SvadebnyyKortezhRoute: typeof SvadebnyyKortezhRoute
@@ -944,6 +994,8 @@ export interface RootRouteChildren {
   TransferAstanaStepnogorskRoute: typeof TransferAstanaStepnogorskRoute
   TransferAstanaTemirtauRoute: typeof TransferAstanaTemirtauRoute
   TransferVokzalNurlyZholRoute: typeof TransferVokzalNurlyZholRoute
+  VipSedanSVoditelemRoute: typeof VipSedanSVoditelemRoute
+  VnedorozhnikSVoditelemRoute: typeof VnedorozhnikSVoditelemRoute
   VstrechaDelegaciyRoute: typeof VstrechaDelegaciyRoute
   BlogSlugRoute: typeof BlogSlugRoute
   EnAirportRoute: typeof EnAirportRoute
@@ -1000,6 +1052,20 @@ declare module '@tanstack/react-router' {
       path: '/vstrecha-delegaciy'
       fullPath: '/vstrecha-delegaciy'
       preLoaderRoute: typeof VstrechaDelegaciyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vnedorozhnik-s-voditelem': {
+      id: '/vnedorozhnik-s-voditelem'
+      path: '/vnedorozhnik-s-voditelem'
+      fullPath: '/vnedorozhnik-s-voditelem'
+      preLoaderRoute: typeof VnedorozhnikSVoditelemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vip-sedan-s-voditelem': {
+      id: '/vip-sedan-s-voditelem'
+      path: '/vip-sedan-s-voditelem'
+      fullPath: '/vip-sedan-s-voditelem'
+      preLoaderRoute: typeof VipSedanSVoditelemRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/transfer-vokzal-nurly-zhol': {
@@ -1128,6 +1194,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MinivenSVoditelemRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/mikroavtobus-s-voditelem': {
+      id: '/mikroavtobus-s-voditelem'
+      path: '/mikroavtobus-s-voditelem'
+      fullPath: '/mikroavtobus-s-voditelem'
+      preLoaderRoute: typeof MikroavtobusSVoditelemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/fleet': {
       id: '/fleet'
       path: '/fleet'
@@ -1161,6 +1234,13 @@ declare module '@tanstack/react-router' {
       path: '/arenda-hyundai-staria'
       fullPath: '/arenda-hyundai-staria'
       preLoaderRoute: typeof ArendaHyundaiStariaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/arenda-avtobusa': {
+      id: '/arenda-avtobusa'
+      path: '/arenda-avtobusa'
+      fullPath: '/arenda-avtobusa'
+      preLoaderRoute: typeof ArendaAvtobusaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/airport': {
@@ -1505,11 +1585,13 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AirportRoute: AirportRoute,
+  ArendaAvtobusaRoute: ArendaAvtobusaRoute,
   ArendaHyundaiStariaRoute: ArendaHyundaiStariaRoute,
   CenyTransferAstanaRoute: CenyTransferAstanaRoute,
   ContactRoute: ContactRoute,
   DirectionsRoute: DirectionsRoute,
   FleetRoute: FleetRoute,
+  MikroavtobusSVoditelemRoute: MikroavtobusSVoditelemRoute,
   MinivenSVoditelemRoute: MinivenSVoditelemRoute,
   ServicesRoute: ServicesRoute,
   SvadebnyyKortezhRoute: SvadebnyyKortezhRoute,
@@ -1528,6 +1610,8 @@ const rootRouteChildren: RootRouteChildren = {
   TransferAstanaStepnogorskRoute: TransferAstanaStepnogorskRoute,
   TransferAstanaTemirtauRoute: TransferAstanaTemirtauRoute,
   TransferVokzalNurlyZholRoute: TransferVokzalNurlyZholRoute,
+  VipSedanSVoditelemRoute: VipSedanSVoditelemRoute,
+  VnedorozhnikSVoditelemRoute: VnedorozhnikSVoditelemRoute,
   VstrechaDelegaciyRoute: VstrechaDelegaciyRoute,
   BlogSlugRoute: BlogSlugRoute,
   EnAirportRoute: EnAirportRoute,

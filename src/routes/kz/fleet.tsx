@@ -6,9 +6,9 @@ import { fleetProductLd, breadcrumbLd } from "@/lib/schema";
 export const Route = createFileRoute("/kz/fleet")({
   head: () => {
     const base = seo({
-      title: "Hyundai Staria LUXE автопаркі — Private Jet KZ",
+      title: "Астанадағы автопарк: Staria, Mercedes, Land Cruiser жүргізушімен",
       description:
-        "Астанадағы VIP трансфер үшін капитан кресілері бар бірдей Hyundai Staria LUXE бірыңғай автопаркі. Жинақталымы, жабдықталуы, салон фотолары.",
+        "Private Jet KZ автопаркі: Hyundai Staria LUXE және Mercedes V-Class минивэндері, Maybach және S-Class седандары, жол талғамайтын көліктер, Sprinter және 50 орынға дейінгі автобустар.",
       path: "/fleet",
       locale: "kz",
     });

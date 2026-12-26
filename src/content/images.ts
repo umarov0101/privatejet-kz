@@ -27,6 +27,10 @@ import imgMountainRoad from "@/assets/staria-mountain-road.webp";
 import imgNightCityFront from "@/assets/staria-night-city-front.webp";
 import imgNightRoadStop from "@/assets/staria-night-road-stop.webp";
 import imgNightRearCity from "@/assets/staria-night-rear-city.webp";
+import imgSprinter from "@/assets/fleet/sprinter.webp";
+import imgSClass from "@/assets/fleet/s-class-w223.webp";
+import imgTahoe from "@/assets/fleet/tahoe.webp";
+import imgSkyline from "@/assets/astana-skyline-night.webp";
 
 /**
  * Реестр смысловых фотографий: файл, размеры и описательный alt на трёх языках.
@@ -184,6 +188,26 @@ export const PHOTOS = {
     ru: "Hyundai Staria LUXE вечером на фоне огней Астаны",
     kz: "Кешкі Астана оттары аясындағы Hyundai Staria LUXE",
     en: "Hyundai Staria LUXE against the evening lights of Astana",
+  }),
+  sprinter: photo(imgSprinter, 1280, 1024, {
+    ru: "Чёрный микроавтобус Mercedes-Benz Sprinter у Акорды в Астане",
+    kz: "Астанадағы Ақорда жанындағы қара Mercedes-Benz Sprinter шағын автобусы",
+    en: "Black Mercedes-Benz Sprinter minibus near Akorda in Astana",
+  }),
+  sClass: photo(imgSClass, 1280, 915, {
+    ru: "Чёрный Mercedes-Benz S-Class W223 в Астане",
+    kz: "Астанадағы қара Mercedes-Benz S-Class W223",
+    en: "Black Mercedes-Benz S-Class W223 in Astana",
+  }),
+  tahoe: photo(imgTahoe, 1280, 720, {
+    ru: "Чёрный Chevrolet Tahoe — внедорожник с водителем в Астане",
+    kz: "Қара Chevrolet Tahoe — Астанада жүргізушімен",
+    en: "Black Chevrolet Tahoe SUV with a driver in Astana",
+  }),
+  skyline: photo(imgSkyline, 1400, 933, {
+    ru: "Вечерняя Астана — трансфер групп на автобусе",
+    kz: "Кешкі Астана — топтарды автобуспен тасымалдау",
+    en: "Astana in the evening — group transport by coach",
   }),
 } as const;
 

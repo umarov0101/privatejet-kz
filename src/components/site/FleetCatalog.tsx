@@ -1,10 +1,11 @@
 import { useState } from "react";
+import { Link } from "@tanstack/react-router";
 import { useLocale } from "@/i18n/context";
 import { wa } from "@/i18n/dictionaries";
 import { Reveal } from "./Reveal";
 import { FLEET_CATEGORIES, FLEET_UI, MORE_I18N, type FleetModel } from "@/content/fleet-catalog";
 
-function ModelCard({ m }: { m: FleetModel }) {
+export function ModelCard({ m }: { m: FleetModel }) {
   const { locale } = useLocale();
   const ui = FLEET_UI[locale];
   const [i, setI] = useState(0);
@@ -107,6 +108,14 @@ export function FleetCatalog() {
           <div key={c.id} id={c.id} className="mt-16 scroll-mt-28">
             <h2 className="font-display text-3xl md:text-4xl">{c.title[locale]}</h2>
             <p className="mt-2 max-w-2xl text-foreground/65">{c.intro[locale]}</p>
+            {c.page && locale === "ru" && (
+              <Link
+                to={c.page}
+                className="mt-2 inline-block text-sm text-gold underline underline-offset-4 decoration-gold/40 hover:text-gold-bright"
+              >
+                {c.pageLabel} — подробнее →
+              </Link>
+            )}
             {c.models.length > 0 && (
               <div className="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
                 {c.models.map((m, k) => (

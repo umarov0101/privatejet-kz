@@ -5,6 +5,9 @@ import { FinalCTA } from "@/components/site/FinalCTA";
 import { PHONE, wa } from "@/i18n/dictionaries";
 import type { Landing, LandingSection } from "@/content/landings";
 import { PHOTOS } from "@/content/images";
+import { rich } from "@/components/site/rich";
+import { ModelCard } from "@/components/site/FleetCatalog";
+import { FLEET_CATEGORIES, FLEET_UI } from "@/content/fleet-catalog";
 
 function Section({ s }: { s: LandingSection }) {
   return (
@@ -12,7 +15,7 @@ function Section({ s }: { s: LandingSection }) {
       <h2 className="font-display text-2xl md:text-3xl mt-10 mb-4 leading-tight">{s.h2}</h2>
       {s.paragraphs?.map((p) => (
         <p key={p} className="text-foreground/80 leading-relaxed mb-5">
-          {p}
+          {rich(p)}
         </p>
       ))}
       {s.list && (
@@ -20,7 +23,7 @@ function Section({ s }: { s: LandingSection }) {
           {s.list.map((it) => (
             <li key={it} className="flex items-start gap-3 text-foreground/80">
               <span className="mt-2.5 w-1.5 h-1.5 rounded-full bg-gold flex-shrink-0" />
-              <span className="leading-relaxed">{it}</span>
+              <span className="leading-relaxed">{rich(it)}</span>
             </li>
           ))}
         </ul>
@@ -39,6 +42,31 @@ function WaButton({ text }: { text: string }) {
     >
       Написать в WhatsApp {PHONE}
     </a>
+  );
+}
+
+function FleetCards({ id }: { id: string }) {
+  const cat = FLEET_CATEGORIES.find((c) => c.id === id);
+  if (!cat) return null;
+  const ui = FLEET_UI.ru;
+  return (
+    <div className="mt-10">
+      <h2 className="font-display text-2xl md:text-3xl mb-4 leading-tight">
+        {cat.models.length > 0 ? `${cat.title.ru}: фото` : `${cat.title.ru} в автопарке`}
+      </h2>
+      {cat.models.length > 0 && (
+        <div className="grid sm:grid-cols-2 gap-5">
+          {cat.models.map((m) => (
+            <ModelCard key={m.id} m={m} />
+          ))}
+        </div>
+      )}
+      {cat.more && cat.more.length > 0 && (
+        <p className="mt-4 text-sm text-foreground/70">
+          {ui.more} {cat.more.join(", ")}.
+        </p>
+      )}
+    </div>
   );
 }
 
@@ -84,6 +112,8 @@ export function LandingPage({ page }: { page: Landing }) {
           {page.sections.map((s) => (
             <Section key={s.h2} s={s} />
           ))}
+
+          {page.fleet && <FleetCards id={page.fleet} />}
 
           <h2 className="font-display text-2xl md:text-3xl mt-12 mb-4 leading-tight">
             {page.priceTitle}
