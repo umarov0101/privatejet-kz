@@ -27,6 +27,8 @@ export function InteriorZoom() {
     <section ref={ref} className="relative h-[180vh] bg-background">
       <div className="sticky top-0 h-screen overflow-hidden">
         <img
+          loading="lazy"
+          decoding="async"
           src={interior}
           width={1400}
           height={1050}
@@ -36,6 +38,8 @@ export function InteriorZoom() {
         />
         <div className="absolute inset-0 bg-gradient-to-r from-background/85 via-background/40 to-background/30" />
         <img
+          loading="lazy"
+          decoding="async"
           src={detail}
           width={1400}
           height={1050}

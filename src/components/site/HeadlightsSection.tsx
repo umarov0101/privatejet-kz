@@ -24,6 +24,8 @@ export function HeadlightsSection() {
       <div className="max-w-7xl mx-auto px-5 md:px-10 grid md:grid-cols-2 gap-12 items-center">
         <div className="relative aspect-video rounded-2xl overflow-hidden border border-gold/20 shadow-luxe">
           <img
+            loading="lazy"
+            decoding="async"
             src={headlightsImg}
             width={1536}
             height={1024}

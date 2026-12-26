@@ -13,9 +13,6 @@ import { localeFromPath } from "@/i18n/path";
 import { ORGANIZATION_GRAPH } from "@/lib/schema";
 
 import appCss from "../styles.css?url";
-import heroImg from "@/assets/hero-staria-astana.webp";
-import hero768 from "@/assets/hero-staria-astana-768.webp";
-import hero1152 from "@/assets/hero-staria-astana-1152.webp";
 import { LocaleProvider } from "@/i18n/context";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
@@ -113,14 +110,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "twitter:image", content: OG_IMAGE },
     ],
     links: [
-      {
-        rel: "preload",
-        as: "image",
-        href: hero768,
-        imagesrcset: `${hero768} 768w, ${hero1152} 1152w, ${heroImg} 1536w`,
-        imagesizes: "100vw",
-        type: "image/webp",
-      },
       { rel: "stylesheet", href: appCss },
       { rel: "icon", href: "/favicon.png", type: "image/png" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },

@@ -15,6 +15,7 @@ export const cenaTransferaAeroportNqz: Post = {
     "vstrecha-delegaciy-korporativnyy-transfer",
     "tur-po-astane-s-voditelem",
   ],
+  orderSlugs: ["airport"],
   service: "airport",
   t: {
     ru: {

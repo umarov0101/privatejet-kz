@@ -48,6 +48,8 @@ export function WhoWeAre() {
           <div className="relative aspect-[16/10] rounded-2xl overflow-hidden border border-gold/20 shadow-luxe">
             {/* Interior backdrop (revealed when door slides) */}
             <img
+              loading="lazy"
+              decoding="async"
               src={interior}
               width={1400}
               height={1050}
@@ -64,6 +66,8 @@ export function WhoWeAre() {
             />
             {/* Door slides right */}
             <img
+              loading="lazy"
+              decoding="async"
               src={sideOpen}
               width={1536}
               height={1024}

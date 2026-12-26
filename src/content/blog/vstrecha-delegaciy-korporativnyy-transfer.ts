@@ -16,7 +16,7 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
     "svadebnyy-kortezh-astana",
   ],
   service: "services",
-  orderSlugs: ["vstrecha-delegaciy"],
+  orderSlugs: ["vstrecha-delegaciy", "mikroavtobus-s-voditelem", "arenda-avtobusa"],
   t: {
     ru: {
       title: "Как организовать транспорт для делегации в Астане",

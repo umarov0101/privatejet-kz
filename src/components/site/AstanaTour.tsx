@@ -156,6 +156,8 @@ export function AstanaTour() {
           }}
         >
           <img
+            loading="lazy"
+            decoding="async"
             src={staria}
             width={1536}
             height={1024}

@@ -15,7 +15,7 @@ export const transferDlyaInostrancevAstana: Post = {
     "vstrecha-delegaciy-korporativnyy-transfer",
   ],
   service: "airport",
-  orderSlugs: ["miniven-s-voditelem", "vstrecha-delegaciy"],
+  orderSlugs: ["airport", "miniven-s-voditelem", "vstrecha-delegaciy"],
   t: {
     ru: {
       title: "Трансфер для иностранцев в Астане: заказ, оплата, язык",

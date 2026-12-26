@@ -15,7 +15,7 @@ export const kakVybratVipMiniven: Post = {
     "arenda-na-polnyy-den",
   ],
   service: "fleet",
-  orderSlugs: ["miniven-s-voditelem", "vstrecha-delegaciy"],
+  orderSlugs: ["miniven-s-voditelem", "vstrecha-delegaciy", "mikroavtobus-s-voditelem"],
   t: {
     ru: {
       title: "Как выбрать VIP-минивэн с водителем в Астане: 8 вопросов",

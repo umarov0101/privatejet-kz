@@ -15,7 +15,7 @@ export const zaderzhkaReysaNochnoyPrilet: Post = {
     "transfer-aeroport-oteli-astany",
   ],
   service: "airport",
-  orderSlugs: ["miniven-s-voditelem", "transfer-vokzal-nurly-zhol"],
+  orderSlugs: ["airport", "miniven-s-voditelem", "transfer-vokzal-nurly-zhol"],
   t: {
     ru: {
       title: "Задержка рейса и ночной прилёт: ожидание при трансфере в Астане",

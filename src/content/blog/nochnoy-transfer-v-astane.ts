@@ -16,7 +16,7 @@ export const nochnoyTransferVAstane: Post = {
     "pochasovaya-arenda-minivena",
   ],
   service: "airport",
-  orderSlugs: ["transfer-vokzal-nurly-zhol"],
+  orderSlugs: ["airport", "transfer-vokzal-nurly-zhol"],
   t: {
     ru: {
       title: "Ночной трансфер в Астане 24/7: аэропорт от 25 000 ₸ без доплаты",

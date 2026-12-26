@@ -15,7 +15,7 @@ export const vipTransferIliTaksiBiznesKlassa: Post = {
     "hyundai-staria-luxe-obzor-salona",
   ],
   service: "fleet",
-  orderSlugs: ["miniven-s-voditelem", "ceny-transfer-astana"],
+  orderSlugs: ["miniven-s-voditelem", "ceny-transfer-astana", "vip-sedan-s-voditelem"],
   t: {
     ru: {
       title: "VIP-трансфер или такси бизнес-класса в Астане: честное сравнение",

@@ -15,7 +15,7 @@ export const transferAeroportOteliAstany: Post = {
     "cena-transfera-aeroport-nqz",
   ],
   service: "airport",
-  orderSlugs: ["miniven-s-voditelem", "vstrecha-delegaciy"],
+  orderSlugs: ["airport", "miniven-s-voditelem", "vstrecha-delegaciy"],
   t: {
     ru: {
       title: "Трансфер из аэропорта в отели Астаны: Ritz-Carlton, Rixos, Hilton",

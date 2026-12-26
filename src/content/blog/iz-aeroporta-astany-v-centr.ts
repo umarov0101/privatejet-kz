@@ -11,7 +11,7 @@ export const izAeroportaAstanyVCentr: Post = {
   minutes: 6,
   related: ["vstrecha-v-aeroportu-nqz", "cena-transfera-aeroport-nqz", "nochnoy-transfer-v-astane"],
   service: "airport",
-  orderSlugs: ["miniven-s-voditelem", "transfer-vokzal-nurly-zhol"],
+  orderSlugs: ["airport", "miniven-s-voditelem", "transfer-vokzal-nurly-zhol"],
   t: {
     ru: {
       title: "Из аэропорта Астаны в центр: LRT, такси или VIP-трансфер",

@@ -15,7 +15,7 @@ export const sedanIliMinivenVipTransfer: Post = {
     "hyundai-staria-luxe-obzor-salona",
   ],
   service: "fleet",
-  orderSlugs: ["miniven-s-voditelem", "vstrecha-delegaciy"],
+  orderSlugs: ["miniven-s-voditelem", "vstrecha-delegaciy", "vip-sedan-s-voditelem"],
   t: {
     ru: {
       title: "Бизнес-седан или VIP-минивэн для встречи гостя в Астане",

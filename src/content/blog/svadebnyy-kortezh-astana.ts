@@ -15,7 +15,7 @@ export const svadebnyyKortezhAstana: Post = {
     "tur-po-astane-s-voditelem",
   ],
   service: "fleet",
-  orderSlugs: ["svadebnyy-kortezh"],
+  orderSlugs: ["svadebnyy-kortezh", "mikroavtobus-s-voditelem"],
   t: {
     ru: {
       title: "Свадебный кортеж: из чего складывается цена и когда бронировать",

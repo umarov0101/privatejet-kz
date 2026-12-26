@@ -11,7 +11,7 @@ export const komandirovkaVAstanuTransport: Post = {
   minutes: 5,
   related: ["arenda-na-polnyy-den", "pochasovaya-arenda-minivena", "transfer-ekspo-kongress-centr"],
   service: "services",
-  orderSlugs: ["miniven-s-voditelem", "ceny-transfer-astana"],
+  orderSlugs: ["airport", "miniven-s-voditelem", "ceny-transfer-astana"],
   t: {
     ru: {
       title: "Командировка в Астану на 2–3 дня: как организовать транспорт",

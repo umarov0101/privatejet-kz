@@ -48,6 +48,12 @@ const WA_ASK: Record<string, string> = {
   en: "Ask on WhatsApp",
 };
 
+const TOP_ORDER: Record<string, string> = {
+  ru: "Нужна поездка?",
+  kz: "Сапар керек пе?",
+  en: "Need a ride?",
+};
+
 const ORDER_TITLE: Record<string, string> = {
   ru: "Готовы заказать?",
   kz: "Тапсырыс беруге дайынсыз ба?",
@@ -205,6 +211,21 @@ export function BlogPostPage({ post }: { post: Post }) {
               </div>
               <p className="text-foreground/85 leading-relaxed">{c.tldr}</p>
             </div>
+          )}
+
+          {orders[0] && (
+            <Link
+              to={orders[0].to}
+              className="mb-10 -mt-4 flex items-center justify-between gap-4 rounded-xl border border-gold/40 bg-gold/[0.06] px-5 py-4 hover:border-gold transition-colors"
+            >
+              <span className="text-sm md:text-[15px] text-foreground/85">
+                <span className="text-foreground/60">{TOP_ORDER[locale]}</span>{" "}
+                <span className="text-gold">{orders[0].label}</span>
+              </span>
+              <span aria-hidden className="text-gold text-lg">
+                →
+              </span>
+            </Link>
           )}
 
           <div className="text-[15px] md:text-base">{c.body.map(renderBlock)}</div>

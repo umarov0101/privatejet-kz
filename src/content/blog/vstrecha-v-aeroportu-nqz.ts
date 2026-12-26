@@ -16,6 +16,7 @@ export const vstrechaAeroportNqz: Post = {
     "vstrecha-delegaciy-korporativnyy-transfer",
     "transfer-dlya-inostrancev-astana",
   ],
+  orderSlugs: ["airport"],
   service: "airport",
   t: {
     ru: {

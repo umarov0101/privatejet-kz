@@ -15,7 +15,7 @@ export const vstrechaInostrannogoGostyaChekList: Post = {
     "vstrecha-delegaciy-korporativnyy-transfer",
   ],
   service: "airport",
-  orderSlugs: ["vstrecha-delegaciy", "miniven-s-voditelem"],
+  orderSlugs: ["airport", "vstrecha-delegaciy", "miniven-s-voditelem"],
   t: {
     ru: {
       title: "Как встретить иностранного гостя в Астане: чек-лист",

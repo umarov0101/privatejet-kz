@@ -15,7 +15,12 @@ export const transportKorporativnoeMeropriyatie: Post = {
     "borovoe-na-odin-den-s-voditelem",
   ],
   service: "services",
-  orderSlugs: ["vstrecha-delegaciy", "miniven-s-voditelem"],
+  orderSlugs: [
+    "vstrecha-delegaciy",
+    "miniven-s-voditelem",
+    "mikroavtobus-s-voditelem",
+    "arenda-avtobusa",
+  ],
   t: {
     ru: {
       title: "Транспорт для корпоративного мероприятия и выездного дня в Астане",
