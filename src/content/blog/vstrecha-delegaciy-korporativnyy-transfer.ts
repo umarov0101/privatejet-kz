@@ -52,7 +52,7 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
         { type: "h2", text: "Почему важен свой автопарк?" },
         {
           type: "p",
-          text: "У нас единый автопарк идентичных Hyundai Staria LUXE и постоянная команда водителей, а число машин оперативно увеличиваем под размер делегации. Это значит, что несколько машин будут действительно одинаковыми, а уровень сервиса — предсказуемым. Для делегации, где всё на виду, это решающий момент.",
+          text: "Основа автопарка — одинаковые Hyundai Staria LUXE и постоянная команда водителей, а число машин оперативно увеличиваем под размер делегации. Это значит, что несколько машин будут действительно одинаковыми, а уровень сервиса — предсказуемым. Для делегации, где всё на виду, это решающий момент.",
         },
         { type: "h2", text: "Как заказать?" },
         {
@@ -109,7 +109,7 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
         { type: "h2", text: "Неге өз автопарк маңызды?" },
         {
           type: "p",
-          text: "Бізде бірдей Hyundai Staria LUXE бірыңғай автопаркі және тұрақты жүргізушілер командасы бар, көлік санын делегация көлеміне қарай жедел көбейтеміз. Бұл бірнеше көлік шынымен бірдей, ал сервис деңгейі болжамды болатынын білдіреді. Бәрі көз алдында болатын делегация үшін бұл шешуші сәт.",
+          text: "Автопарктің негізі — бірдей Hyundai Staria LUXE және тұрақты жүргізушілер командасы, көлік санын делегация көлеміне қарай жедел көбейтеміз. Бұл бірнеше көлік шынымен бірдей, ал сервис деңгейі болжамды болатынын білдіреді. Бәрі көз алдында болатын делегация үшін бұл шешуші сәт.",
         },
         { type: "h2", text: "Қалай тапсырыс беру керек?" },
         {
@@ -166,7 +166,7 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
         { type: "h2", text: "Why does an owned fleet matter?" },
         {
           type: "p",
-          text: "We run a unified fleet of identical Hyundai Staria LUXE with a permanent team of drivers, and quickly add cars to match the size of the delegation. That means several cars are genuinely identical and the service level is predictable. For a delegation, where everything is on show, that's decisive.",
+          text: "Our fleet is built around identical Hyundai Staria LUXE vans and a permanent team of drivers, and quickly add cars to match the size of the delegation. That means several cars are genuinely identical and the service level is predictable. For a delegation, where everything is on show, that's decisive.",
         },
         { type: "h2", text: "A typical delegation day in Astana" },
         {

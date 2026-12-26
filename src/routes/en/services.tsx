@@ -8,7 +8,7 @@ export const Route = createFileRoute("/en/services")({
     const base = seo({
       title: "VIP Transfer & Chauffeur Service Astana — Private Jet KZ",
       description:
-        "Private Jet KZ services in Astana: airport transfer & VIP meet-and-greet at NQZ, executive & corporate transfer, hourly Hyundai Staria chauffeur hire, full-day private car service, delegation transport, group transfer and intercity trips (Astana–Borovoe/Burabay, Karaganda). Prices and WhatsApp booking.",
+        "Chauffeur services in Astana and prices: NQZ airport transfer, hourly and full-day hire, delegations, group and intercity transfers. Book on WhatsApp.",
       path: "/services",
       locale: "en",
     });

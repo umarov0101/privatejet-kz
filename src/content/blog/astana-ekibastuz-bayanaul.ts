@@ -23,7 +23,7 @@ export const astanaEkibastuzBayanaul: Post = {
   orderSlugs: ["transfer-astana-ekibastuz", "transfer-astana-pavlodar"],
   t: {
     ru: {
-      title: `Астана — Экибастуз и Баянаул: расстояние ${EK.km} км, как доехать`,
+      title: `Астана — Экибастуз: расстояние ${EK.km} км и дорога на Баянаул`,
       tldr: `Экибастуз — на трассе Астана — Павлодар, около ${f.km} км и ${f.duration} пути, трансфер от ~${f.oneWay} ₸ за машину до 6 человек. Баянаул — национальный парк с озёрами и скалами в Павлодарской области; туда возим по тарифу 500 ₸/км, точный километраж маршрута называем при бронировании.`,
       description: `Расстояние Астана — Экибастуз ~${EK.km} км, ${EK.duration} на машине; дальше — Баянаул. Поезд, автобус или трансфер с водителем от ${EK.oneWay} ₸.`,
       body: [
@@ -121,7 +121,7 @@ export const astanaEkibastuzBayanaul: Post = {
       ],
     },
     kz: {
-      title: `Астана — Екібастұз және Баянауыл: қашықтығы ${EK.km} км, қалай жетуге`,
+      title: `Астана — Екібастұз: қашықтығы ${EK.km} км және Баянауылға жол`,
       tldr: `Екібастұз Астана — Павлодар трассасында, шамамен ${f.km} км, жолда ${f.durationKz}, көлікке ~${f.oneWay} ₸-ден. Баянауыл ұлттық паркіне 500 ₸/км тарифімен апарамыз, нақты соманы брондау кезінде айтамыз.`,
       description: `Астана — Екібастұз ~${EK.km} км, көлікпен ${EK.durationKz}; әрі қарай — Баянауыл. Пойыз, автобус немесе трансфер ~${EK.oneWay} ₸-ден.`,
       body: [
@@ -175,7 +175,7 @@ export const astanaEkibastuzBayanaul: Post = {
       ],
     },
     en: {
-      title: `Astana to Ekibastuz & Bayanaul: ${EK.km} km, Travel Time & Transfer`,
+      title: `Astana to Ekibastuz: ${EK.km} km, and the Road on to Bayanaul`,
       tldr: `Ekibastuz is on the Astana–Pavlodar highway, about ${f.km} km and ${f.durationEn}, from ~${f.oneWay} ₸ per car. Bayanaul National Park is charged at 500 ₸/km; we confirm the exact price when you book.`,
       description: `Astana to Ekibastuz is ~${EK.km} km, ${EK.durationEn} by car; Bayanaul lies beyond. Train, bus or a private transfer from ${EK.oneWay} ₸.`,
       body: [

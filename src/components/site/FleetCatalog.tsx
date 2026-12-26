@@ -43,14 +43,13 @@ export function ModelCard({ m }: { m: FleetModel }) {
               key={k}
               type="button"
               onClick={() => setI(k)}
-              aria-label={ph.alt[locale]}
               className={`w-14 h-10 rounded-md overflow-hidden border transition-colors ${
                 k === i ? "border-gold" : "border-gold/15 opacity-60 hover:opacity-100"
               }`}
             >
               <img
                 src={ph.src}
-                alt=""
+                alt={ph.alt[locale]}
                 loading="lazy"
                 className="w-full h-full object-cover"
                 style={ph.pos ? { objectPosition: ph.pos } : undefined}

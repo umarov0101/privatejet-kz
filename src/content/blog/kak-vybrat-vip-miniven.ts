@@ -30,7 +30,7 @@ export const kakVybratVipMiniven: Post = {
         { type: "h2", text: "1. Это ваш автопарк или вы передаёте заказ дальше?" },
         {
           type: "p",
-          text: "Агрегатор принимает заказ и ищет свободного водителя. Иногда это работает хорошо, иногда приезжает другая машина, чем на фото. Свой парк означает, что перевозчик отвечает за машину и водителя напрямую. У нас единый автопарк идентичных Hyundai Staria LUXE одной комплектации, и на заказ приезжает именно такая машина.",
+          text: "Агрегатор принимает заказ и ищет свободного водителя. Иногда это работает хорошо, иногда приезжает другая машина, чем на фото. Свой парк означает, что перевозчик отвечает за машину и водителя напрямую. Наши Hyundai Staria LUXE — одной комплектации, и на заказ приезжает именно такая машина; модель другого класса подтверждаем при бронировании.",
         },
         { type: "h2", text: "2. Машины одинаковые, если нужно несколько?" },
         {
@@ -114,7 +114,7 @@ export const kakVybratVipMiniven: Post = {
         {
           type: "ol",
           items: [
-            "Көлік паркі өзіңіздікі ме? — Иә, бізде бір комплектациядағы бірдей Hyundai Staria LUXE бірыңғай автопаркі бар.",
+            "Көлік паркі өзіңіздікі ме? — Біздің Hyundai Staria LUXE көліктері бір комплектацияда; басқа модельдерді брондау кезінде нақтылаймыз.",
             "Бірнеше көлік керек болса, олар бірдей ме? — Қажетінше бірдей қара Staria LUXE береміз, көлік санын жедел көбейтеміз.",
             "Салонда креслолар ма, диван ба? — Оттоманкасы бар былғары капитан креслолары.",
             "Оңашалық бар ма? — Тонировка мен перделер, жүргізуші әңгімеге араласпайды.",
@@ -145,7 +145,7 @@ export const kakVybratVipMiniven: Post = {
         {
           type: "ol",
           items: [
-            "Is it your own fleet? — Yes: a unified fleet of Hyundai Staria LUXE vans with identical trim.",
+            "Is it your own fleet? — Our Hyundai Staria LUXE vans all share one trim; for other models we confirm the exact car when you book.",
             "Will several cars match? — We send as many identical black Staria LUXE as you need and can add cars quickly.",
             "Captain's seats or a bench? — Leather captain's seats with ottomans.",
             "Is there privacy? — Tinted windows and curtains; the driver stays out of your conversations.",
