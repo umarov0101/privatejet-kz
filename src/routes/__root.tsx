@@ -171,7 +171,10 @@ function RootComponent() {
       // Цели без персональных данных: только тип клика
       if (href.includes("wa.me") || href.includes("api.whatsapp.com")) {
         fbq?.("track", "Lead", { content_name: "WhatsApp" });
-        ym?.(METRIKA_ID, "reachGoal", "whatsapp_click");
+        // В каталоге автопарка — ещё и модель, чтобы видеть, какие машины спрашивают
+        const model = a.getAttribute("data-model");
+        if (model) ym?.(METRIKA_ID, "reachGoal", "whatsapp_click", { model });
+        else ym?.(METRIKA_ID, "reachGoal", "whatsapp_click");
       } else if (href.startsWith("tel:")) {
         fbq?.("track", "Contact", { content_name: "Phone" });
         ym?.(METRIKA_ID, "reachGoal", "phone_click");

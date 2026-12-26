@@ -2,6 +2,7 @@ import { useLocale } from "@/i18n/context";
 import { PHOTOS, type PhotoKey } from "@/content/images";
 import { Reveal } from "@/components/site/Reveal";
 import { FinalCTA } from "@/components/site/FinalCTA";
+import { FleetCatalog } from "@/components/site/FleetCatalog";
 import { PageExtraSections } from "@/components/site/PageExtraSections";
 import { FLEET_EXTRA } from "@/content/page-extra";
 import interior from "@/assets/staria-interior-captain.webp";
@@ -107,6 +108,8 @@ export function FleetPage() {
           </div>
         </div>
       </section>
+
+      <FleetCatalog />
 
       <section className="py-20 md:py-28 bg-background">
         {/* Все фото в единой сетке — одинаковый размер, авто целиком в кадре */}

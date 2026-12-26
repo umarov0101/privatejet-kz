@@ -98,7 +98,7 @@ const STATIC = {
     DICT,
   ],
   "/services": [...routeFiles("/services"), "src/pages/ServicesPage.tsx", DICT],
-  "/fleet": [...routeFiles("/fleet"), "src/pages/FleetPage.tsx", DICT],
+  "/fleet": [...routeFiles("/fleet"), "src/pages/FleetPage.tsx", "src/components/site/FleetCatalog.tsx", "src/content/fleet-catalog.ts", DICT],
   "/contact": [...routeFiles("/contact"), "src/pages/ContactPage.tsx", DICT],
   "/blog": [...routeFiles("/blog/index"), "src/pages/BlogIndexPage.tsx", "src/lib/blog.ts"],
   "/directions": [
