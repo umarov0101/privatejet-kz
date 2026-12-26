@@ -965,7 +965,7 @@ export const LANDINGS: Landing[] = [
       },
       {
         q: "Какие седаны есть?",
-        a: "Mercedes-Maybach, Mercedes-Benz S-Class W223 и, по запросу, S-Class W222.",
+        a: "Mercedes-Maybach, Mercedes-Benz S-Class W223 и, по запросу, S-Class W222. В S-Class W222 комфортно размещаются 2 пассажира на заднем ряду и ещё один — рядом с водителем.",
       },
       {
         q: "Можно заказать седан для встречи в аэропорту?",
@@ -1016,7 +1016,7 @@ export const LANDINGS: Landing[] = [
           "Toyota Land Cruiser 300 — флагманский внедорожник Toyota",
           "Chevrolet Tahoe — полноразмерный внедорожник с просторным салоном",
           "Hyundai Palisade — комфортный кроссовер с кожаным салоном",
-          "Toyota Land Cruiser 200 и Lexus LX 600 — по запросу",
+          "Toyota Land Cruiser 200 и Lexus LX 600 — по запросу, 5–7 пассажиров в зависимости от комплектации",
         ],
         paragraphs: [
           "Фото машин — ниже на странице. Точную модель и число мест подтверждаем при бронировании.",

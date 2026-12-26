@@ -261,3 +261,19 @@ export const MORE_I18N: Record<string, { kz: string; en: string }> = {
   "Междугородние автобусы": { kz: "Қалааралық автобустар", en: "Intercity coaches" },
   "Автобусы до 50 мест": { kz: "50 орынға дейінгі автобустар", en: "Coaches up to 50 seats" },
 };
+
+/** Вместимость моделей из строки «Также по запросу» (подтверждено владельцем 27.12.2026). */
+export const MORE_NOTE: Record<string, { ru: string; kz: string; en: string }> = {
+  "Toyota Hiace": {
+    ru: "до 14 пассажиров",
+    kz: "14 жолаушыға дейін",
+    en: "up to 14 passengers",
+  },
+  "Mercedes-Benz S-Class W222": {
+    ru: "2 пассажира сзади + 1 впереди",
+    kz: "артта 2 жолаушы + алдында 1",
+    en: "2 rear passengers + 1 front",
+  },
+  "Toyota Land Cruiser 200": { ru: "5–7 пассажиров", kz: "5–7 жолаушы", en: "5–7 passengers" },
+  "Lexus LX 600": { ru: "5–7 пассажиров", kz: "5–7 жолаушы", en: "5–7 passengers" },
+};

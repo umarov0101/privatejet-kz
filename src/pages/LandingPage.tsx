@@ -7,7 +7,7 @@ import type { Landing, LandingSection } from "@/content/landings";
 import { PHOTOS } from "@/content/images";
 import { rich } from "@/components/site/rich";
 import { ModelCard } from "@/components/site/FleetCatalog";
-import { FLEET_CATEGORIES, FLEET_UI } from "@/content/fleet-catalog";
+import { FLEET_CATEGORIES, FLEET_UI, MORE_NOTE } from "@/content/fleet-catalog";
 
 function Section({ s }: { s: LandingSection }) {
   return (
@@ -63,7 +63,8 @@ function FleetCards({ id }: { id: string }) {
       )}
       {cat.more && cat.more.length > 0 && (
         <p className="mt-4 text-sm text-foreground/70">
-          {ui.more} {cat.more.join(", ")}.
+          {ui.more}{" "}
+          {cat.more.map((s) => (MORE_NOTE[s] ? `${s} (${MORE_NOTE[s].ru})` : s)).join(", ")}.
         </p>
       )}
     </div>

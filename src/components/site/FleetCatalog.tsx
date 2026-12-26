@@ -3,7 +3,13 @@ import { Link } from "@tanstack/react-router";
 import { useLocale } from "@/i18n/context";
 import { wa } from "@/i18n/dictionaries";
 import { Reveal } from "./Reveal";
-import { FLEET_CATEGORIES, FLEET_UI, MORE_I18N, type FleetModel } from "@/content/fleet-catalog";
+import {
+  FLEET_CATEGORIES,
+  FLEET_UI,
+  MORE_I18N,
+  MORE_NOTE,
+  type FleetModel,
+} from "@/content/fleet-catalog";
 
 export function ModelCard({ m }: { m: FleetModel }) {
   const { locale } = useLocale();
@@ -136,7 +142,11 @@ export function FleetCatalog() {
                     rel="noopener noreferrer"
                     className="px-3 py-1 rounded-full border border-gold/20 hover:border-gold text-foreground/80"
                   >
-                    {moreLabel(s)} · <span className="text-gold-bright">{ui.ask}</span>
+                    {moreLabel(s)}
+                    {MORE_NOTE[s] && (
+                      <span className="text-foreground/55"> ({MORE_NOTE[s][locale]})</span>
+                    )}{" "}
+                    · <span className="text-gold-bright">{ui.ask}</span>
                   </a>
                 ))}
               </div>
