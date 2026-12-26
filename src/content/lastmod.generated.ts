@@ -57,7 +57,7 @@ export const LASTMOD: Record<string, string> = {
   "/ceny-transfer-astana": "2026-12-10",
   "/contact": "2026-12-11",
   "/directions": "2026-12-11",
-  "/fleet": "2026-12-11",
+  "/fleet": "2026-12-26",
   "/miniven-s-voditelem": "2026-12-25",
   "/services": "2026-12-11",
   "/svadebnyy-kortezh": "2026-12-10",
