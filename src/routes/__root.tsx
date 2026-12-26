@@ -66,10 +66,17 @@ const OG_IMAGE = `${SITE_URL}/og-cover.jpg`;
 const METRIKA_ID = 109432829;
 const METRIKA_SNIPPET = `(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js?id=${METRIKA_ID}","ym");ym(${METRIKA_ID},"init",{ssr:true,webvisor:true,clickmap:true,accurateTrackBounce:true,trackLinks:true});`;
 
+// Google Analytics 4 — поток данных privatejet.kz.
+// Переходы между страницами без перезагрузки GA4 считает сам
+// (расширенная статистика → «изменения в истории браузера»).
+const GA_ID = "G-GPR9H3WFBJ";
+const GA_SNIPPET = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}');`;
+
 declare global {
   interface Window {
     fbq?: (...args: unknown[]) => void;
     ym?: (...args: unknown[]) => void;
+    gtag?: (...args: unknown[]) => void;
   }
 }
 
@@ -120,6 +127,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     scripts: [
       { type: "application/ld+json", children: JSON_LD },
+      { src: `https://www.googletagmanager.com/gtag/js?id=${GA_ID}`, async: true },
+      { children: GA_SNIPPET },
       { children: METRIKA_SNIPPET },
       { children: META_PIXEL_SNIPPET },
     ],
@@ -168,6 +177,7 @@ function RootComponent() {
       const href = a.getAttribute("href") ?? "";
       const fbq = typeof window.fbq === "function" ? window.fbq : undefined;
       const ym = typeof window.ym === "function" ? window.ym : undefined;
+      const gtag = typeof window.gtag === "function" ? window.gtag : undefined;
       // Цели без персональных данных: только тип клика
       if (href.includes("wa.me") || href.includes("api.whatsapp.com")) {
         fbq?.("track", "Lead", { content_name: "WhatsApp" });
@@ -175,9 +185,11 @@ function RootComponent() {
         const model = a.getAttribute("data-model");
         if (model) ym?.(METRIKA_ID, "reachGoal", "whatsapp_click", { model });
         else ym?.(METRIKA_ID, "reachGoal", "whatsapp_click");
+        gtag?.("event", "whatsapp_click", model ? { model } : {});
       } else if (href.startsWith("tel:")) {
         fbq?.("track", "Contact", { content_name: "Phone" });
         ym?.(METRIKA_ID, "reachGoal", "phone_click");
+        gtag?.("event", "phone_click");
       }
     };
     document.addEventListener("click", onClick, true);
