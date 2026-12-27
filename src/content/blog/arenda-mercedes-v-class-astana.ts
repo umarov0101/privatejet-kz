@@ -94,7 +94,7 @@ export const arendaMercedesVClassAstana: Post = {
     kz: {
       title: "Жүргізушісі бар Mercedes V-Class: бағасы және Viano-дан айырмасы",
       description:
-        "Астанада жүргізушісі бар Mercedes V-Class: трансфер 30 000 ₸, сағаты 20 000 ₸, 12 сағат 200 000 ₸. Mercedes Viano — трансфер 20 000 ₸, сағаты 15 000 ₸. Қайсысын таңдау.",
+        "Астанада жүргізушісі бар Mercedes V-Class: трансфер 30 000 ₸, сағаты 20 000 ₸, 12 сағат 200 000 ₸. Viano — трансфер 20 000 ₸, сағаты 15 000 ₸. Қайсысын таңдау.",
       tldr: "Астанада жүргізушісі бар Mercedes-Benz V-Class трансферге 30 000 ₸, сағатына 20 000 ₸, 12 сағатқа 200 000 ₸ тұрады және 6 жолаушыға дейін сыйғызады. Mercedes Viano — сол кластың алдыңғы моделі: трансфер 20 000 ₸, сағаты 15 000 ₸. V-Class-ты делегациялар мен VIP-қонақтарға, Viano-ны бюджет маңызды болғанда таңдайды.",
       body: [
         {
@@ -168,7 +168,7 @@ export const arendaMercedesVClassAstana: Post = {
     en: {
       title: "Mercedes V-Class with a driver: prices and Viano comparison",
       description:
-        "Mercedes V-Class with a driver in Astana: transfer 30,000 ₸, hour 20,000 ₸, 12 hours 200,000 ₸. Mercedes Viano: transfer 20,000 ₸, hour 15,000 ₸. Which one to choose.",
+        "Mercedes V-Class with a driver in Astana: transfer 30,000 ₸, hour 20,000 ₸, 12 hours 200,000 ₸. Viano: transfer 20,000 ₸, hour 15,000 ₸. Which one to choose.",
       tldr: "A Mercedes-Benz V-Class with a driver in Astana costs 30,000 ₸ per transfer, 20,000 ₸ per hour and 200,000 ₸ for 12 hours and seats up to 6 passengers. The Mercedes Viano is the previous model of the same class: 20,000 ₸ per transfer and 15,000 ₸ per hour. The V-Class suits delegations and VIP guests; the Viano is the budget-friendly option.",
       body: [
         {

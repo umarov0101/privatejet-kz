@@ -20,7 +20,7 @@ export const arendaMinivenaAstanaCeny: Post = {
     ru: {
       title: "Аренда минивэна в Астане: цены на Staria, V-Class, Viano, Granvia",
       description:
-        "Аренда минивэна с водителем в Астане: Hyundai Staria LUXE от 25 000 ₸, Mercedes V-Class 30 000 ₸, Viano 20 000 ₸, Toyota Granvia 50 000 ₸ за трансфер. Все цены за час и 12 часов.",
+        "Аренда минивэна с водителем в Астане, трансфер: Hyundai Staria LUXE от 25 000 ₸, V-Class 30 000 ₸, Viano 20 000 ₸, Toyota Granvia 50 000 ₸. Цены за час и 12 часов.",
       tldr: "Аренда минивэна с водителем в Астане стоит от 20 000 ₸ за трансфер на Mercedes Viano до 50 000 ₸ на Toyota Granvia. Hyundai Staria LUXE — от 25 000 ₸ за трансфер и 15 000 ₸ за час, Mercedes V-Class — 30 000 ₸ и 20 000 ₸. Все минивэны подаются с водителем.",
       body: [
         {
@@ -89,7 +89,7 @@ export const arendaMinivenaAstanaCeny: Post = {
     kz: {
       title: "Астанада минивэн жалдау: Staria, V-Class, Viano, Granvia бағасы",
       description:
-        "Астанада жүргізушісі бар минивэн: Hyundai Staria LUXE 25 000 ₸-ден, Mercedes V-Class 30 000 ₸, Viano 20 000 ₸, Toyota Granvia 50 000 ₸ трансфер. Сағат және 12 сағат бағалары.",
+        "Астанада жүргізушісі бар минивэн, трансфер: Hyundai Staria LUXE 25 000 ₸-ден, V-Class 30 000 ₸, Viano 20 000 ₸, Toyota Granvia 50 000 ₸. Сағат және 12 сағат бағасы.",
       tldr: "Астанада жүргізушісі бар минивэн жалдау Mercedes Viano-да трансферге 20 000 ₸-ден Toyota Granvia-да 50 000 ₸-ге дейін тұрады. Hyundai Staria LUXE — трансфер 25 000 ₸-ден, сағаты 15 000 ₸-ден, Mercedes V-Class — 30 000 ₸ және 20 000 ₸. Барлық минивэндер жүргізушімен беріледі.",
       body: [
         {
@@ -158,7 +158,7 @@ export const arendaMinivenaAstanaCeny: Post = {
     en: {
       title: "Minivan rental in Astana: Staria, V-Class, Viano, Granvia prices",
       description:
-        "Minivan with a driver in Astana: Hyundai Staria LUXE from 25,000 ₸, Mercedes V-Class 30,000 ₸, Viano 20,000 ₸, Toyota Granvia 50,000 ₸ per transfer. Hourly and 12-hour prices.",
+        "Minivan with a driver in Astana, per transfer: Hyundai Staria LUXE from 25,000 ₸, V-Class 30,000 ₸, Viano 20,000 ₸, Toyota Granvia 50,000 ₸. Hour and 12-hour rates.",
       tldr: "Renting a minivan with a driver in Astana costs from 20,000 ₸ per transfer in a Mercedes Viano to 50,000 ₸ in a Toyota Granvia. The Hyundai Staria LUXE costs from 25,000 ₸ per transfer and 15,000 ₸ per hour; the Mercedes V-Class costs 30,000 ₸ and 20,000 ₸. All minivans come with a driver.",
       body: [
         {

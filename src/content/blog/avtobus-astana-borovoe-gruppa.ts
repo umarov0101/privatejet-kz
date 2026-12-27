@@ -172,7 +172,7 @@ export const avtobusAstanaBorovoeGruppa: Post = {
     en: {
       title: "Bus from Astana to Burabay for a group: how to plan the trip",
       description:
-        "Renting a bus or minibus from Astana to Burabay for a group: which vehicle to choose for 10, 20 or 50 people, how long the drive takes and how the price is calculated.",
+        "Bus or minibus from Astana to Burabay for a group: which vehicle for 10, 20 or 50 people, how long the drive takes and how the price is calculated.",
       tldr: "For a group trip from Astana to Burabay (about 240 km, about 2.5–3 hours on the road), Sprinter and Hiace minibuses carry up to 20 people and Yutong and Higer coaches up to 50 — all with a driver. Our manager quotes the price based on the route, number of days and waiting time. For 4–6 people there is the Hyundai Staria LUXE at a fixed rate from 500 ₸/km.",
       body: [
         {

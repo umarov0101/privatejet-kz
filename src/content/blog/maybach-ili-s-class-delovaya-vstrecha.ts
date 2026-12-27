@@ -20,7 +20,7 @@ export const maybachIliSClassDelovayaVstrecha: Post = {
     ru: {
       title: "Майбах или S-Class для деловой встречи в Астане",
       description:
-        "Что заказать для деловой встречи в Астане — Mercedes-Maybach или S-Class с водителем. Сравнение статуса, комфорта и цен: S-Class от 17 000 ₸/час, Maybach от 25 000 ₸/час.",
+        "Maybach или S-Class с водителем для деловой встречи в Астане: статус, комфорт и цены. S-Class от 17 000 ₸/час, Maybach от 25 000 ₸/час.",
       tldr: "Для деловой встречи в Астане обычно хватает Mercedes-Benz S-Class с водителем — от 17 000 ₸ в час. Mercedes-Maybach (от 25 000 ₸ в час) выбирают, когда гость — первое лицо или встреча протокольная. Оба седана подаются с водителем в деловом стиле.",
       body: [
         {
@@ -92,7 +92,7 @@ export const maybachIliSClassDelovayaVstrecha: Post = {
     kz: {
       title: "Астанадағы іскерлік кездесуге Майбах па, S-Class па",
       description:
-        "Астанада іскерлік кездесуге не таңдау керек — жүргізушісі бар Mercedes-Maybach па, S-Class па. Мәртебе, жайлылық және баға: S-Class сағатына 17 000 ₸-ден, Maybach 25 000 ₸-ден.",
+        "Астанада іскерлік кездесуге жүргізушісі бар Maybach па, S-Class па: мәртебе, жайлылық, баға. S-Class сағатына 17 000 ₸-ден, Maybach 25 000 ₸-ден.",
       tldr: "Астанадағы іскерлік кездесуге әдетте жүргізушісі бар Mercedes-Benz S-Class жеткілікті — сағатына 17 000 ₸-ден. Mercedes-Maybach-ты (сағатына 25 000 ₸-ден) қонақ бірінші тұлға болғанда немесе кездесу хаттамалық болғанда таңдайды. Екі седан да іскерлік стильдегі жүргізушімен беріледі.",
       body: [
         {
@@ -164,7 +164,7 @@ export const maybachIliSClassDelovayaVstrecha: Post = {
     en: {
       title: "Maybach or S-Class for a business meeting in Astana",
       description:
-        "What to book for a business meeting in Astana — a Mercedes-Maybach or an S-Class with a driver. Status, comfort and prices: S-Class from 17,000 ₸/hour, Maybach from 25,000 ₸/hour.",
+        "Maybach or S-Class with a driver for a business meeting in Astana: status, comfort and prices. S-Class from 17,000 ₸/hour, Maybach from 25,000 ₸/hour.",
       tldr: "For a business meeting in Astana a Mercedes-Benz S-Class with a driver is usually enough — from 17,000 ₸ per hour. A Mercedes-Maybach (from 25,000 ₸ per hour) is chosen when the guest is a top official or the meeting is formal. Both sedans come with a driver in business attire.",
       body: [
         {

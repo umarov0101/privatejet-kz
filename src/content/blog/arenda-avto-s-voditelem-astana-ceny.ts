@@ -20,7 +20,7 @@ export const arendaAvtoSVoditelemAstanaCeny: Post = {
     ru: {
       title: "Аренда авто с водителем в Астане: сколько стоит в 2027 году",
       description:
-        "Сколько стоит аренда авто с водителем в Астане в 2027 году: седаны от 7 000 ₸/час, минивэны от 15 000 ₸, Maybach от 25 000 ₸, микроавтобусы и автобусы. Таблица цен на весь автопарк.",
+        "Аренда авто с водителем в Астане, цены 2027: седаны от 7 000 ₸/час, минивэны от 15 000 ₸, Maybach от 25 000 ₸, микроавтобусы и автобусы. Таблица на весь автопарк.",
       tldr: "Аренда авто с водителем в Астане в 2027 году стоит от 7 000 ₸ в час на Toyota Camry, от 15 000 ₸ в час на минивэне Hyundai Staria LUXE, от 17 000 ₸ на Mercedes S-Class и от 25 000 ₸ на Mercedes-Maybach. Микроавтобусы — от 10 000 ₸ в час, автобусы — от 16 000 ₸. Все машины подаются только с водителем.",
       body: [
         {
@@ -121,7 +121,7 @@ export const arendaAvtoSVoditelemAstanaCeny: Post = {
     kz: {
       title: "Астанада жүргізушісі бар көлік жалдау: 2027 жылғы бағалар",
       description:
-        "Астанада 2027 жылы жүргізушісі бар көлік жалдау бағасы: седандар сағатына 7 000 ₸-ден, минивэндер 15 000 ₸-ден, Maybach 25 000 ₸-ден, шағын автобустар мен автобустар. Бүкіл автопарк бағасы.",
+        "Астанада жүргізушісі бар көлік жалдау, 2027 бағасы: седандар сағатына 7 000 ₸-ден, минивэндер 15 000 ₸-ден, Maybach 25 000 ₸-ден, шағын автобустар, автобустар.",
       tldr: "Астанада 2027 жылы жүргізушісі бар көлік жалдау Toyota Camry-де сағатына 7 000 ₸-ден, Hyundai Staria LUXE минивэнінде сағатына 15 000 ₸-ден, Mercedes S-Class-та 17 000 ₸-ден және Mercedes-Maybach-та 25 000 ₸-ден басталады. Шағын автобустар — сағатына 10 000 ₸-ден, автобустар — 16 000 ₸-ден. Барлық көліктер тек жүргізушімен беріледі.",
       body: [
         {
@@ -222,7 +222,7 @@ export const arendaAvtoSVoditelemAstanaCeny: Post = {
     en: {
       title: "Car with a driver in Astana: 2027 prices for the whole fleet",
       description:
-        "How much a car with a driver costs in Astana in 2027: sedans from 7,000 ₸/hour, minivans from 15,000 ₸, Maybach from 25,000 ₸, minibuses and coaches. Price table for the whole fleet.",
+        "Car with a driver in Astana, 2027 prices: sedans from 7,000 ₸/hour, minivans from 15,000 ₸, Maybach from 25,000 ₸, minibuses and coaches. Full fleet price table.",
       tldr: "In 2027, a car with a driver in Astana costs from 7,000 ₸ per hour for a Toyota Camry, from 15,000 ₸ per hour for a Hyundai Staria LUXE minivan, from 17,000 ₸ for a Mercedes S-Class and from 25,000 ₸ for a Mercedes-Maybach. Minibuses start at 10,000 ₸ per hour, coaches at 16,000 ₸. All vehicles come only with a driver.",
       body: [
         {

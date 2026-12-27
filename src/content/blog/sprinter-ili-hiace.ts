@@ -94,7 +94,7 @@ export const sprinterIliHiace: Post = {
     kz: {
       title: "Mercedes Sprinter па, Toyota Hiace па: қай шағын автобус",
       description:
-        "Астанада жүргізушісі бар Sprinter немесе Hiace: сыйымдылығы, жайлылығы және бағасы. Toyota Hiace — 14 орын сағатына 10 000 ₸-ден, Mercedes Sprinter — 20 орынға дейін 15 000 ₸-ден.",
+        "Астанада жүргізушісі бар Sprinter немесе Hiace: сыйымдылығы, жайлылығы, бағасы. Hiace — 14 орын, сағатына 10 000 ₸-ден; Sprinter — 20 орынға дейін, 15 000 ₸-ден.",
       tldr: "Toyota Hiace — шағын топтарға арналған қолжетімді шағын автобус: 14 орын сағатына 10 000 ₸ немесе 12 орындық жаңа Hiace 15 000 ₸. Mercedes Sprinter биігірек әрі кеңірек: 20 орынға дейін сағатына 15 000 ₸, ал 8 және 14 орындық VIP нұсқалары жайлылық маңызды қонақтарға арналған. Екеуі де жүргізушімен беріледі.",
       body: [
         {
@@ -168,7 +168,7 @@ export const sprinterIliHiace: Post = {
     en: {
       title: "Mercedes Sprinter or Toyota Hiace: which minibus to book",
       description:
-        "Sprinter or Hiace with a driver in Astana: capacity, comfort and prices. Toyota Hiace — 14 seats from 10,000 ₸/hour; Mercedes Sprinter — up to 20 seats from 15,000 ₸/hour.",
+        "Sprinter or Hiace with a driver in Astana: capacity, comfort, prices. Hiace — 14 seats from 10,000 ₸/hour; Sprinter — up to 20 seats from 15,000 ₸/hour.",
       tldr: "The Toyota Hiace is an affordable minibus for small groups: 14 seats for 10,000 ₸ per hour or the new 12-seat Hiace for 15,000 ₸. The Mercedes Sprinter is taller and roomier: up to 20 seats for 15,000 ₸ per hour, with 8- and 14-seat VIP versions for guests who value comfort. Both come with a driver.",
       body: [
         {

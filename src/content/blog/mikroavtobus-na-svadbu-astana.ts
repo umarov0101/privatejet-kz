@@ -86,7 +86,7 @@ export const mikroavtobusNaSvadbuAstana: Post = {
     kz: {
       title: "Астанада тойға шағын автобус: қонақтар мен туыстарға",
       description:
-        "Астанада тойға жүргізушісі бар шағын автобус: қонақтарға Sprinter және Hiace, бағасы сағатына 10 000 ₸-ден, 12 сағат 100 000 ₸-ден. Қанша көлік керек және күнді қалай жоспарлау.",
+        "Астанада тойға жүргізушісі бар шағын автобус: қонақтарға Sprinter және Hiace, сағатына 10 000 ₸-ден, 12 сағат 100 000 ₸-ден. Қанша көлік керек, күнді жоспарлау.",
       tldr: "Астанада тойға шағын автобусты қонақтар мен туыстарды жас жұбайлармен бірге жеткізу үшін алады. 14 орындық Toyota Hiace сағатына 10 000 ₸-ден, 14 орындық Mercedes Sprinter VIP — сағатына 20 000 ₸, 20 орынға дейінгі жаңа Sprinter — сағатына 15 000 ₸. Толық күнге 12 сағаттық тариф тиімдірек.",
       body: [
         {
@@ -156,7 +156,7 @@ export const mikroavtobusNaSvadbuAstana: Post = {
     en: {
       title: "Minibus for a wedding in Astana: for guests and family",
       description:
-        "Minibus with a driver for a wedding in Astana: Sprinter and Hiace for guests, from 10,000 ₸/hour, 12 hours from 100,000 ₸. How many vehicles you need and how to plan the day.",
+        "Minibus with a driver for a wedding in Astana: Sprinter and Hiace for guests, from 10,000 ₸/hour, 12 hours from 100,000 ₸. How many vehicles and how to plan the day.",
       tldr: "A minibus for a wedding in Astana brings guests and relatives along with the newlyweds. A 14-seat Toyota Hiace costs from 10,000 ₸ per hour, a 14-seat Mercedes Sprinter VIP 20,000 ₸ per hour, and a new Sprinter with up to 20 seats 15,000 ₸ per hour. For a full day, the 12-hour rate is the better choice.",
       body: [
         {

@@ -160,7 +160,7 @@ export const landCruiser300Ili200Borovoe: Post = {
     en: {
       title: "Land Cruiser 300 or 200: which to take to Burabay in winter",
       description:
-        "Land Cruiser 300 or 200 with a driver for a winter trip from Astana to Burabay: differences, capacity and prices — LC 200 from 20,000 ₸/hour, LC 300 from 25,000 ₸/hour.",
+        "Land Cruiser 300 or 200 with a driver for a winter trip from Astana to Burabay: differences, capacity, prices. LC 200 from 20,000 ₸/hour, LC 300 from 25,000 ₸.",
       tldr: "Both Toyota Land Cruisers with a driver suit a winter trip from Astana to Burabay. The Land Cruiser 300 is the new generation: 50,000 ₸ per city transfer, 25,000 ₸ per hour. The Land Cruiser 200 seats 5–7 passengers and costs 35,000 ₸ per transfer and 20,000 ₸ per hour. Our manager quotes the Burabay trip itself.",
       body: [
         {

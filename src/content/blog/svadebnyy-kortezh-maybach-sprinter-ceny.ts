@@ -166,7 +166,7 @@ export const svadebnyyKortezhMaybachSprinterCeny: Post = {
     en: {
       title: "Wedding motorcade in Astana: Maybach, minivans and Sprinter",
       description:
-        "How to put together a wedding motorcade in Astana: a Maybach for the couple, Staria or V-Class minivans for family, a Sprinter for guests. Sample motorcades and 12-hour prices.",
+        "Wedding motorcade in Astana: a Maybach for the couple, Staria or V-Class minivans for family, a Sprinter for guests. Sample motorcades and 12-hour prices.",
       tldr: "A wedding motorcade in Astana is usually made up of a Mercedes-Maybach for the newlyweds (12 hours from 250,000 ₸), Hyundai Staria LUXE or Mercedes V-Class minivans for parents (150,000–200,000 ₸) and a Mercedes Sprinter for guests (from 150,000 ₸). All vehicles with drivers travel as one convoy following the day's schedule.",
       body: [
         {

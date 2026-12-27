@@ -20,7 +20,7 @@ export const toyotaCamrySVoditelemAstana: Post = {
     ru: {
       title: "Toyota Camry с водителем в Астане: бизнес-класс для поездок",
       description:
-        "Аренда Toyota Camry с водителем в Астане: Camry 75 — трансфер 10 000 ₸, час 7 000 ₸; Camry 80 — трансфер 13 000 ₸, час 8 000 ₸. Когда выбрать Camry вместо премиум-седана.",
+        "Аренда Toyota Camry с водителем в Астане: Camry 75 — трансфер 10 000 ₸, час 7 000 ₸; Camry 80 — 13 000 ₸ и 8 000 ₸. Когда выбрать Camry.",
       tldr: "Toyota Camry с водителем в Астане — машина бизнес-класса для командировок и рабочих поездок. Camry 75 стоит 10 000 ₸ за трансфер, 7 000 ₸ за час и 70 000 ₸ за 12 часов, новая Camry 80 — 13 000 ₸, 8 000 ₸ и 80 000 ₸. Для протокольных встреч лучше выбрать Mercedes S-Class или Maybach.",
       body: [
         {
@@ -154,7 +154,7 @@ export const toyotaCamrySVoditelemAstana: Post = {
     en: {
       title: "Toyota Camry with a driver in Astana: business class",
       description:
-        "Toyota Camry with a driver in Astana: Camry 75 — transfer 10,000 ₸, hour 7,000 ₸; Camry 80 — transfer 13,000 ₸, hour 8,000 ₸. When to choose a Camry over an executive sedan.",
+        "Toyota Camry with a driver in Astana: Camry 75 — transfer 10,000 ₸, hour 7,000 ₸; Camry 80 — 13,000 ₸ and 8,000 ₸. When a Camry is the right choice.",
       tldr: "A Toyota Camry with a driver in Astana is a business-class car for business trips and work errands. The Camry 75 costs 10,000 ₸ per transfer, 7,000 ₸ per hour and 70,000 ₸ for 12 hours; the new Camry 80 costs 13,000 ₸, 8,000 ₸ and 80,000 ₸. For formal meetings, a Mercedes S-Class or Maybach is the better choice.",
       body: [
         {

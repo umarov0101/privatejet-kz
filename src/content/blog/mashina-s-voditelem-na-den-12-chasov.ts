@@ -20,7 +20,7 @@ export const mashinaSVoditelemNaDen12Chasov: Post = {
     ru: {
       title: "Машина с водителем на день в Астане: тариф 12 часов",
       description:
-        "Машина с водителем на целый день (12 часов) в Астане: Hyundai Staria LUXE — 150 000 ₸, Camry — от 70 000 ₸, S-Class — 170 000 ₸, Maybach — от 250 000 ₸. Когда тариф выгоднее почасового.",
+        "Машина с водителем на 12 часов в Астане: Hyundai Staria LUXE — 150 000 ₸, Camry — от 70 000 ₸, S-Class — 170 000 ₸, Maybach — от 250 000 ₸. Когда это удобнее.",
       tldr: "Машина с водителем на 12 часов в Астане стоит от 70 000 ₸ на Toyota Camry, 150 000 ₸ на минивэне Hyundai Staria LUXE, 170 000 ₸ на Mercedes S-Class W222 и от 250 000 ₸ на Mercedes-Maybach. Тариф выгоден, когда программа длится 8 часов и больше: водитель весь день рядом и ждёт между адресами.",
       body: [
         {
@@ -97,7 +97,7 @@ export const mashinaSVoditelemNaDen12Chasov: Post = {
     kz: {
       title: "Астанада жүргізушісі бар көлік толық күнге: 12 сағаттық тариф",
       description:
-        "Астанада жүргізушісі бар көлік толық күнге (12 сағат): Hyundai Staria LUXE — 150 000 ₸, Camry — 70 000 ₸-ден, S-Class — 170 000 ₸, Maybach — 250 000 ₸-ден. Қашан тиімді.",
+        "Астанада жүргізушісі бар көлік 12 сағатқа: Hyundai Staria LUXE — 150 000 ₸, Camry — 70 000 ₸-ден, S-Class — 170 000 ₸, Maybach — 250 000 ₸-ден. Қашан тиімді.",
       tldr: "Астанада жүргізушісі бар көлік 12 сағатқа Toyota Camry-де 70 000 ₸-ден, Hyundai Staria LUXE минивэнінде 150 000 ₸, Mercedes S-Class W222-де 170 000 ₸ және Mercedes-Maybach-та 250 000 ₸-ден тұрады. Бағдарлама 8 сағат және одан көп болса, тариф тиімді: жүргізуші күні бойы қасыңызда және мекенжайлар арасында күтеді.",
       body: [
         {
@@ -174,7 +174,7 @@ export const mashinaSVoditelemNaDen12Chasov: Post = {
     en: {
       title: "Car with a driver for a full day in Astana: 12-hour rate",
       description:
-        "Car with a driver for a full day (12 hours) in Astana: Hyundai Staria LUXE — 150,000 ₸, Camry from 70,000 ₸, S-Class 170,000 ₸, Maybach from 250,000 ₸. When it beats hourly.",
+        "Car with a driver for 12 hours in Astana: Hyundai Staria LUXE 150,000 ₸, Camry from 70,000 ₸, S-Class 170,000 ₸, Maybach from 250,000 ₸. When it beats hourly.",
       tldr: "A car with a driver for 12 hours in Astana costs from 70,000 ₸ for a Toyota Camry, 150,000 ₸ for a Hyundai Staria LUXE minivan, 170,000 ₸ for a Mercedes S-Class W222 and from 250,000 ₸ for a Mercedes-Maybach. The rate pays off when your programme lasts 8 hours or more: the driver is with you all day and waits between stops.",
       body: [
         {

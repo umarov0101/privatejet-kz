@@ -20,7 +20,7 @@ export const arendaAvtobusaAstanaCeny: Post = {
     ru: {
       title: "Аренда автобуса в Астане: цены на Yutong и Higer с водителем",
       description:
-        "Аренда автобуса с водителем в Астане: Yutong — трансфер 40 000 ₸, час 16 000 ₸; Higer — 45 000 ₸ и 18 000 ₸. До 50 мест для конференций, свадеб и туров. Как заказать.",
+        "Аренда автобуса с водителем в Астане: Yutong — трансфер 40 000 ₸, час 16 000 ₸; Higer — 45 000 ₸ и 18 000 ₸. До 50 мест для конференций, свадеб и туров.",
       tldr: "Аренда автобуса с водителем в Астане стоит 40 000 ₸ за трансфер и 16 000 ₸ за час на Yutong и 45 000 ₸ и 18 000 ₸ на Higer. Целый день (12 часов) — 160 000 и 180 000 ₸. Автобусы вмещают до 50 пассажиров и подходят для конференций, свадеб, корпоративов и туров.",
       body: [
         {
@@ -166,7 +166,7 @@ export const arendaAvtobusaAstanaCeny: Post = {
     en: {
       title: "Bus rental in Astana: Yutong and Higer with a driver, prices",
       description:
-        "Bus with a driver in Astana: Yutong — transfer 40,000 ₸, hour 16,000 ₸; Higer — 45,000 ₸ and 18,000 ₸. Up to 50 seats for conferences, weddings and tours. How to book.",
+        "Bus with a driver in Astana: Yutong — transfer 40,000 ₸, hour 16,000 ₸; Higer — 45,000 ₸ and 18,000 ₸. Up to 50 seats for conferences, weddings and tours.",
       tldr: "Renting a bus with a driver in Astana costs 40,000 ₸ per transfer and 16,000 ₸ per hour for a Yutong, and 45,000 ₸ and 18,000 ₸ for a Higer. A full day (12 hours) costs 160,000 and 180,000 ₸. The buses seat up to 50 passengers and suit conferences, weddings, corporate events and tours.",
       body: [
         {

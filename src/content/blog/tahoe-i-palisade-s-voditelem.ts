@@ -186,7 +186,7 @@ export const tahoeIPalisadeSVoditelem: Post = {
     en: {
       title: "Chevrolet Tahoe and Hyundai Palisade with a driver in Astana",
       description:
-        "Chevrolet Tahoe with a driver in Astana: transfer 50,000 ₸, hour 28,000 ₸, 12 hours 280,000 ₸, up to 6 passengers. For the Hyundai Palisade, ask our manager for the price.",
+        "Chevrolet Tahoe with a driver in Astana: transfer 50,000 ₸, hour 28,000 ₸, 12 hours 280,000 ₸, up to 6 passengers. Hyundai Palisade price on request.",
       tldr: "A Chevrolet Tahoe with a driver in Astana costs 50,000 ₸ per transfer, 28,000 ₸ per hour and 280,000 ₸ for 12 hours and seats up to 6 passengers. It is a full-size American SUV for motorcades, guest pickups and winter trips. The Hyundai Palisade is a comfortable crossover; ask our manager for its price.",
       body: [
         {

@@ -99,7 +99,7 @@ export const vnedorozhnikIliSedanZimoyAstana: Post = {
     kz: {
       title: "Қыста Астанада жол талғамайтын көлік пе, седан ба",
       description:
-        "Қыста Астанада не тапсырыс беру керек — жүргізушісі бар жол талғамайтын көлік пе, седан ба. S-Class қашан жеткілікті, Land Cruiser, Lexus, Tahoe қашан керек. Бағасы сағатына 17 000 ₸-ден.",
+        "Қыста Астанада жүргізушісі бар жол талғамайтын көлік пе, седан ба? S-Class қашан жеткілікті, Land Cruiser, Lexus, Tahoe қашан керек. Сағатына 17 000 ₸-ден.",
       tldr: "Қыста Астана бойынша седандар да еркін жүреді: тәжірибелі жүргізуші мен қысқы шиналар көп міндетті шешеді, жүргізушісі бар Mercedes S-Class — сағатына 17 000 ₸-ден. Жол талғамайтын көлікті (Land Cruiser сағатына 20 000 ₸-ден, Lexus LX 600 — 30 000 ₸) қала сыртына, боранда және биік клиренс керек кезде таңдайды.",
       body: [
         {
@@ -178,7 +178,7 @@ export const vnedorozhnikIliSedanZimoyAstana: Post = {
     en: {
       title: "SUV or sedan in Astana in winter: what to book",
       description:
-        "What to book in Astana in winter — an SUV or a sedan with a driver. When an S-Class is enough and when you need a Land Cruiser, Lexus or Tahoe. Prices from 17,000 ₸/hour.",
+        "SUV or sedan with a driver in Astana in winter: when an S-Class is enough and when you need a Land Cruiser, Lexus or Tahoe. Prices from 17,000 ₸/hour.",
       tldr: "In winter, sedans handle Astana's streets well: an experienced driver and winter tyres cover most needs, and a Mercedes S-Class with a driver costs from 17,000 ₸ per hour. An SUV (Land Cruiser from 20,000 ₸ per hour, Lexus LX 600 — 30,000 ₸) is the choice for out-of-town trips, blizzards and when you need high ground clearance.",
       body: [
         {

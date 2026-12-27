@@ -20,7 +20,7 @@ export const vClassIliHyundaiStaria: Post = {
     ru: {
       title: "Mercedes V-Class или Hyundai Staria LUXE: какой VIP-минивэн выбрать",
       description:
-        "Сравнение VIP-минивэнов с водителем в Астане: Mercedes V-Class (трансфер 30 000 ₸) и Hyundai Staria LUXE (от 25 000 ₸). Салон, вместимость, цены и для каких поездок подходит.",
+        "VIP-минивэны с водителем в Астане: Mercedes V-Class (трансфер 30 000 ₸) и Hyundai Staria LUXE (от 25 000 ₸). Салон, вместимость, цены и для каких поездок.",
       tldr: "Mercedes V-Class и Hyundai Staria LUXE — VIP-минивэны с водителем до 6 пассажиров. V-Class — классика делового протокола Mercedes: трансфер 30 000 ₸, час 20 000 ₸. Staria LUXE — капитанские кресла с оттоманками и панорамный люк: трансфер от 25 000 ₸, час от 15 000 ₸, а межгород — от 500 ₸/км.",
       body: [
         {

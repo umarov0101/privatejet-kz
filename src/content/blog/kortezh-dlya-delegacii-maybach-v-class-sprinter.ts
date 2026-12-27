@@ -156,7 +156,7 @@ export const kortezhDlyaDelegaciiMaybachVClassSprinter: Post = {
     en: {
       title: "Delegation motorcade in Astana: Maybach, V-Class and Sprinter",
       description:
-        "How to arrange a delegation motorcade in Astana: a Mercedes-Maybach for the head, a Mercedes V-Class for staff, a Sprinter VIP for the group. Line-up, prices and preparation.",
+        "Delegation motorcade in Astana: a Mercedes-Maybach for the head, a Mercedes V-Class for staff, a Sprinter VIP for the group. Line-up, prices and preparation.",
       tldr: "A delegation motorcade in Astana usually includes a Mercedes-Maybach or S-Class for the head of the delegation (Maybach W222 from 25,000 ₸ per hour), a Mercedes V-Class for accompanying staff (20,000 ₸ per hour) and a Mercedes Sprinter VIP for the rest of the group (from 20,000 ₸ per hour). All vehicles come with drivers in business attire who know protocol.",
       body: [
         {

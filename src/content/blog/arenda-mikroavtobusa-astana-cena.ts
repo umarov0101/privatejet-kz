@@ -96,7 +96,7 @@ export const arendaMikroavtobusaAstanaCena: Post = {
     kz: {
       title: "Астанада шағын автобус жалдау: сағаттық және күндік баға",
       description:
-        "Астанада жүргізушісі бар шағын автобус: Toyota Hiace сағатына 10 000 ₸-ден, Mercedes Sprinter 15 000 ₸-ден, 12 сағат 100 000 ₸-ден. Барлық модельдер бағасы және таңдау.",
+        "Астанада жүргізушісі бар шағын автобус: Toyota Hiace сағатына 10 000 ₸-ден, Mercedes Sprinter 15 000 ₸-ден, 12 сағат 100 000 ₸-ден. Бағалар және таңдау.",
       tldr: "Астанада жүргізушісі бар шағын автобус жалдау Toyota Hiace-те (14 орын) сағатына 10 000 ₸-ден, Mercedes Sprinter-де (8–20 орын) сағатына 15 000 ₸-ден басталады. Толық күн (12 сағат) — 100 000 ₸-ден. Қала ішіндегі трансфер — 20 000 ₸-ден. Барлық шағын автобустар жүргізушімен беріледі.",
       body: [
         {
@@ -172,7 +172,7 @@ export const arendaMikroavtobusaAstanaCena: Post = {
     en: {
       title: "Minibus rental in Astana: hourly and daily prices",
       description:
-        "Minibus with a driver in Astana: Toyota Hiace from 10,000 ₸/hour, Mercedes Sprinter from 15,000 ₸/hour, 12 hours from 100,000 ₸. Prices for every model and how to choose.",
+        "Minibus with a driver in Astana: Toyota Hiace from 10,000 ₸/hour, Mercedes Sprinter from 15,000 ₸/hour, 12 hours from 100,000 ₸. All prices and how to choose.",
       tldr: "Renting a minibus with a driver in Astana costs from 10,000 ₸ per hour for a Toyota Hiace (14 seats) and from 15,000 ₸ per hour for a Mercedes Sprinter (8–20 seats). A full day (12 hours) starts at 100,000 ₸. A city transfer starts at 20,000 ₸. All minibuses come with a driver.",
       body: [
         {

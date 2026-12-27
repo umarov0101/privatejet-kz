@@ -20,7 +20,7 @@ export const avtoSVoditelemNaNovyyGod: Post = {
     ru: {
       title: "Авто с водителем на Новый год и праздники в Астане",
       description:
-        "Машина с водителем на Новый год, корпоратив и праздники в Астане: минивэн Hyundai Staria LUXE от 15 000 ₸/час, Maybach, Sprinter для компаний. Почему бронировать заранее.",
+        "Машина с водителем на Новый год и корпоратив в Астане: минивэн Hyundai Staria LUXE от 15 000 ₸/час, Maybach, Sprinter для компаний. Почему бронировать заранее.",
       tldr: "На Новый год и праздники в Астане машину с водителем лучше бронировать заранее: в конце декабря спрос на транспорт резко растёт. Минивэн Hyundai Staria LUXE стоит от 15 000 ₸ в час, Mercedes-Maybach — от 25 000 ₸, Mercedes Sprinter для коллектива — от 15 000 ₸. Водитель отвезёт на праздник и вернёт домой в любое время ночи.",
       body: [
         {
@@ -92,7 +92,7 @@ export const avtoSVoditelemNaNovyyGod: Post = {
     kz: {
       title: "Астанада Жаңа жыл мен мерекелерге жүргізушісі бар көлік",
       description:
-        "Астанада Жаңа жылға, корпоративке және мерекелерге жүргізушісі бар көлік: Hyundai Staria LUXE минивэні сағатына 15 000 ₸-ден, Maybach, компанияларға Sprinter. Неге алдын ала брондау.",
+        "Астанада Жаңа жылға және корпоративке жүргізушісі бар көлік: Hyundai Staria LUXE минивэні сағатына 15 000 ₸-ден, Maybach, компанияларға Sprinter. Ертерек брондаңыз.",
       tldr: "Астанада Жаңа жыл мен мерекелерге жүргізушісі бар көлікті алдын ала брондаған дұрыс: желтоқсан соңында көлікке сұраныс күрт өседі. Hyundai Staria LUXE минивэні сағатына 15 000 ₸-ден, Mercedes-Maybach — 25 000 ₸-ден, ұжымға Mercedes Sprinter — 15 000 ₸-ден. Жүргізуші мерекеге апарып, түннің кез келген уақытында үйге жеткізеді.",
       body: [
         {
@@ -164,7 +164,7 @@ export const avtoSVoditelemNaNovyyGod: Post = {
     en: {
       title: "Car with a driver for New Year and holidays in Astana",
       description:
-        "Car with a driver for New Year, corporate parties and holidays in Astana: Hyundai Staria LUXE minivan from 15,000 ₸/hour, Maybach, Sprinter for companies. Why to book early.",
+        "Car with a driver for New Year and corporate parties in Astana: Hyundai Staria LUXE minivan from 15,000 ₸/hour, Maybach, Sprinter for companies. Why to book early.",
       tldr: "For New Year and holidays in Astana, book a car with a driver in advance: demand for transport jumps at the end of December. The Hyundai Staria LUXE minivan costs from 15,000 ₸ per hour, a Mercedes-Maybach from 25,000 ₸, and a Mercedes Sprinter for a team from 15,000 ₸. The driver takes you to the celebration and brings you home at any time of night.",
       body: [
         {
