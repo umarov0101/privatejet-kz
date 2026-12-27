@@ -10,6 +10,7 @@ export const svadebnyyKortezhAstana: Post = {
   imageHeight: 1000,
   minutes: 5,
   related: [
+    "maybach-na-svadbu-astana",
     "hyundai-staria-luxe-obzor-salona",
     "vstrecha-delegaciy-korporativnyy-transfer",
     "tur-po-astane-s-voditelem",

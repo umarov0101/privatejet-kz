@@ -10,6 +10,7 @@ export const vstrechaDelegaciyKorporativnyyTransfer: Post = {
   imageHeight: 1000,
   minutes: 6,
   related: [
+    "kortezh-dlya-delegacii-maybach-v-class-sprinter",
     "kak-vybrat-vip-miniven",
     "vstrecha-v-aeroportu-nqz",
     "transfer-na-konferentsii-astana",

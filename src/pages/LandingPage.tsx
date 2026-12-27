@@ -1,5 +1,5 @@
 import { Link, useLoaderData } from "@tanstack/react-router";
-import type { LandingData } from "@/lib/route-data";
+import type { LandingData, PostLink } from "@/lib/route-data";
 import { Reveal } from "@/components/site/Reveal";
 import { FinalCTA } from "@/components/site/FinalCTA";
 import { PHONE, wa } from "@/i18n/dictionaries";
@@ -73,7 +73,7 @@ function FleetCards({ id, models }: { id?: string; models?: string[] }) {
   );
 }
 
-export function LandingPage({ page }: { page: Landing }) {
+export function LandingPage({ page, posts = [] }: { page: Landing; posts?: PostLink[] }) {
   const photo = PHOTOS[page.photo];
   return (
     <>
@@ -181,6 +181,24 @@ export function LandingPage({ page }: { page: Landing }) {
             </p>
           )}
 
+          {posts.length > 0 && (
+            <div className="mt-10">
+              <h2 className="font-display text-xl md:text-2xl mb-4">Статьи по теме</h2>
+              <ul className="space-y-2">
+                {posts.map((p) => (
+                  <li key={p.slug}>
+                    <Link
+                      to={`/blog/${p.slug}` as string}
+                      className="text-gold border-b border-gold/30 hover:border-gold transition-colors"
+                    >
+                      {p.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+
           <div className="mt-10">
             <h2 className="font-display text-xl md:text-2xl mb-4">Смотрите также</h2>
             <ul className="grid sm:grid-cols-3 gap-3">
@@ -214,5 +232,5 @@ export function LandingPage({ page }: { page: Landing }) {
 /** Компонент маршрута: данные приходят из loader'а (см. lib/landing-route). */
 export function LandingRouted() {
   const data = useLoaderData({ strict: false }) as LandingData;
-  return <LandingPage page={data.page} />;
+  return <LandingPage page={data.page} posts={data.posts} />;
 }

@@ -10,6 +10,7 @@ export const transferNaKonferentsiiAstana: Post = {
   imageHeight: 933,
   minutes: 7,
   related: [
+    "arenda-avtobusa-astana-ceny",
     "vstrecha-delegaciy-korporativnyy-transfer",
     "pochasovaya-arenda-minivena",
     "arenda-na-polnyy-den",

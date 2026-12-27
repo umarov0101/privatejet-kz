@@ -9,7 +9,11 @@ export const arendaNaPolnyyDen: Post = {
   imageWidth: 750,
   imageHeight: 1000,
   minutes: 5,
-  related: ["pochasovaya-arenda-minivena", "tur-po-astane-s-voditelem"],
+  related: [
+    "mashina-s-voditelem-na-den-12-chasov",
+    "pochasovaya-arenda-minivena",
+    "tur-po-astane-s-voditelem",
+  ],
   service: "services",
   orderSlugs: ["miniven-s-voditelem", "arenda-hyundai-staria"],
   t: {

@@ -13,6 +13,7 @@ export const borovoeNaOdinDenSVoditelem: Post = {
   imageHeight: 1000,
   minutes: 5,
   related: [
+    "land-cruiser-300-ili-200-borovoe",
     "transfer-v-oteli-borovoe",
     "mezhgorod-odna-storona-ili-arenda-na-den",
     "transfer-astana-borovoe",

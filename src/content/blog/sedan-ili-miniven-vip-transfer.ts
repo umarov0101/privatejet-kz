@@ -10,6 +10,7 @@ export const sedanIliMinivenVipTransfer: Post = {
   imageHeight: 866,
   minutes: 5,
   related: [
+    "kak-vybrat-mashinu-po-chislu-passazhirov",
     "kak-vybrat-vip-miniven",
     "vstrecha-v-aeroportu-nqz",
     "hyundai-staria-luxe-obzor-salona",

@@ -10,6 +10,7 @@ export const kakVybratVipMiniven: Post = {
   imageHeight: 1050,
   minutes: 6,
   related: [
+    "v-class-ili-hyundai-staria",
     "hyundai-staria-luxe-obzor-salona",
     "vstrecha-delegaciy-korporativnyy-transfer",
     "arenda-na-polnyy-den",

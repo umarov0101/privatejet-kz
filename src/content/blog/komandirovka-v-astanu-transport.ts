@@ -9,7 +9,12 @@ export const komandirovkaVAstanuTransport: Post = {
   imageWidth: 1800,
   imageHeight: 2400,
   minutes: 5,
-  related: ["arenda-na-polnyy-den", "pochasovaya-arenda-minivena", "transfer-ekspo-kongress-centr"],
+  related: [
+    "toyota-camry-s-voditelem-astana",
+    "arenda-na-polnyy-den",
+    "pochasovaya-arenda-minivena",
+    "transfer-ekspo-kongress-centr",
+  ],
   service: "services",
   orderSlugs: ["airport", "miniven-s-voditelem", "ceny-transfer-astana"],
   t: {

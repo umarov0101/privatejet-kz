@@ -1,3 +1,6 @@
+import { Link, useLoaderData } from "@tanstack/react-router";
+import type { FleetData } from "@/lib/route-data";
+import { withLocale } from "@/i18n/path";
 import { useLocale } from "@/i18n/context";
 import { PHOTOS, type PhotoKey } from "@/content/images";
 import { Reveal } from "@/components/site/Reveal";
@@ -63,8 +66,15 @@ const REAL_PHOTOS = [
   },
 ];
 
+const POSTS_TITLE = {
+  ru: "Статьи об автопарке и ценах",
+  kz: "Автопарк пен бағалар туралы мақалалар",
+  en: "Articles about our fleet and prices",
+} as const;
+
 export function FleetPage() {
   const { t, locale } = useLocale();
+  const posts = (useLoaderData({ strict: false }) as FleetData | undefined)?.posts ?? [];
   const f = t.fleetPage;
   return (
     <>
@@ -203,6 +213,28 @@ export function FleetPage() {
       </section>
 
       <PageExtraSections data={FLEET_EXTRA[locale]} />
+
+      {posts.length > 0 && (
+        <section className="pb-16 md:pb-20 bg-background">
+          <div className="max-w-3xl mx-auto px-5 md:px-10">
+            <h2 className="font-display text-2xl md:text-3xl mb-5 leading-tight">
+              {POSTS_TITLE[locale]}
+            </h2>
+            <ul className="space-y-2">
+              {posts.map((p) => (
+                <li key={p.slug}>
+                  <Link
+                    to={withLocale(locale, `/blog/${p.slug}`)}
+                    className="text-gold border-b border-gold/30 hover:border-gold transition-colors"
+                  >
+                    {p.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <FinalCTA />
     </>

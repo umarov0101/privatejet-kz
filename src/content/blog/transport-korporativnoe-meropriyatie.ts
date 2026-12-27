@@ -10,6 +10,7 @@ export const transportKorporativnoeMeropriyatie: Post = {
   imageHeight: 1000,
   minutes: 5,
   related: [
+    "razvozka-sotrudnikov-mikroavtobus",
     "vstrecha-delegaciy-korporativnyy-transfer",
     "transfer-ekspo-kongress-centr",
     "borovoe-na-odin-den-s-voditelem",

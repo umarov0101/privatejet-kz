@@ -10,6 +10,7 @@ export const vipTransferIliTaksiBiznesKlassa: Post = {
   imageHeight: 1050,
   minutes: 5,
   related: [
+    "mercedes-222-ili-223-s-voditelem",
     "sedan-ili-miniven-vip-transfer",
     "kak-vybrat-vip-miniven",
     "hyundai-staria-luxe-obzor-salona",

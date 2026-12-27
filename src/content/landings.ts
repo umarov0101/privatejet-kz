@@ -34,6 +34,8 @@ export type Landing = {
   offer?: { price: string; unit?: string };
   /** Информационная статья по теме (ссылка «Подробнее»). */
   blog?: { slug: string; label: string };
+  /** Статьи блога по теме страницы (блок «Статьи по теме»). */
+  posts?: string[];
   /** Категория каталога автопарка (fleet-catalog.ts) — карточки машин на странице. */
   fleet?: string;
   /** Конкретные модели каталога (страница модели). */
@@ -50,6 +52,11 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "arenda-hyundai-staria",
+    posts: [
+      "v-class-ili-hyundai-staria",
+      "mashina-s-voditelem-na-den-12-chasov",
+      "arenda-minivena-astana-ceny",
+    ],
     name: "Аренда Hyundai Staria",
     title: "Аренда Hyundai Staria с водителем в Астане — цены",
     description:
@@ -130,6 +137,11 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "miniven-s-voditelem",
+    posts: [
+      "arenda-minivena-astana-ceny",
+      "kak-zakazat-miniven-astana",
+      "v-class-ili-hyundai-staria",
+    ],
     name: "Минивэн с водителем",
     title: "Минивэн и аренда авто с водителем в Астане — Hyundai Staria LUXE",
     description:
@@ -257,6 +269,11 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "vstrecha-delegaciy",
+    posts: [
+      "kortezh-dlya-delegacii-maybach-v-class-sprinter",
+      "avto-s-voditelem-dlya-kompaniy",
+      "vstrecha-vip-gostya-maybach-aeroport",
+    ],
     name: "Встреча делегаций",
     title: "Встреча делегаций и корпоративный трансфер в Астане",
     description:
@@ -381,6 +398,11 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "svadebnyy-kortezh",
+    posts: [
+      "svadebnyy-kortezh-maybach-sprinter-ceny",
+      "maybach-na-svadbu-astana",
+      "mikroavtobus-na-svadbu-astana",
+    ],
     name: "Свадебный кортеж",
     title: "Свадебный кортеж в Астане на Hyundai Staria LUXE | Private Jet KZ",
     description:
@@ -599,6 +621,11 @@ export const LANDINGS: Landing[] = [
   },
   {
     slug: "ceny-transfer-astana",
+    posts: [
+      "arenda-avto-s-voditelem-astana-ceny",
+      "mashina-s-voditelem-na-den-12-chasov",
+      "kak-vybrat-mashinu-po-chislu-passazhirov",
+    ],
     name: "Цены на трансфер",
     title: "Цены на трансфер в Астане 2026: аэропорт, почасовая, межгород",
     description:
@@ -713,6 +740,12 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "mikroavtobus-s-voditelem",
+    posts: [
+      "arenda-mikroavtobusa-astana-cena",
+      "sprinter-ili-hiace",
+      "mikroavtobus-na-svadbu-astana",
+      "razvozka-sotrudnikov-mikroavtobus",
+    ],
     name: "Микроавтобус с водителем",
     title: "Аренда микроавтобуса с водителем в Астане — Sprinter и Hiace",
     description:
@@ -805,6 +838,11 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "arenda-avtobusa",
+    posts: [
+      "arenda-avtobusa-astana-ceny",
+      "avtobus-astana-borovoe-gruppa",
+      "razvozka-sotrudnikov-mikroavtobus",
+    ],
     name: "Аренда автобуса",
     title: "Аренда автобуса с водителем в Астане — до 50 мест",
     description:
@@ -887,6 +925,11 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "vip-sedan-s-voditelem",
+    posts: [
+      "toyota-camry-s-voditelem-astana",
+      "mercedes-222-ili-223-s-voditelem",
+      "maybach-ili-s-class-delovaya-vstrecha",
+    ],
     name: "VIP-седан с водителем",
     title: "VIP-седан с водителем в Астане: Mercedes-Maybach и S-Class",
     description:
@@ -968,6 +1011,12 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "vnedorozhnik-s-voditelem",
+    posts: [
+      "tahoe-i-palisade-s-voditelem",
+      "lexus-lx-600-s-voditelem-astana",
+      "land-cruiser-300-ili-200-borovoe",
+      "vnedorozhnik-ili-sedan-zimoy-astana",
+    ],
     name: "Внедорожник с водителем",
     title: "Внедорожник с водителем в Астане: Land Cruiser, Tahoe, LX",
     description:
@@ -1052,6 +1101,12 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "maybach-s-voditelem",
+    posts: [
+      "maybach-na-svadbu-astana",
+      "skolko-stoit-arenda-maybach-astana",
+      "maybach-w223-ili-w222",
+      "vstrecha-vip-gostya-maybach-aeroport",
+    ],
     name: "Mercedes-Maybach с водителем",
     title: "Аренда Майбах с водителем в Астане — Maybach W223 и W222",
     description:
@@ -1147,6 +1202,11 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "mercedes-s-class-s-voditelem",
+    posts: [
+      "mercedes-222-ili-223-s-voditelem",
+      "maybach-ili-s-class-delovaya-vstrecha",
+      "maybach-w223-ili-w222",
+    ],
     name: "Mercedes S-Class с водителем",
     title: "Аренда Mercedes S-Class с водителем в Астане — 222 и 223, цены",
     description:
@@ -1224,6 +1284,11 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "lexus-lx-600-s-voditelem",
+    posts: [
+      "lexus-lx-600-s-voditelem-astana",
+      "vnedorozhnik-ili-sedan-zimoy-astana",
+      "land-cruiser-300-ili-200-borovoe",
+    ],
     name: "Lexus LX 600 с водителем",
     title: "Lexus LX 600 с водителем в Астане — аренда и цены",
     description:
@@ -1294,6 +1359,11 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "land-cruiser-s-voditelem",
+    posts: [
+      "land-cruiser-300-ili-200-borovoe",
+      "vnedorozhnik-ili-sedan-zimoy-astana",
+      "lexus-lx-600-s-voditelem-astana",
+    ],
     name: "Land Cruiser с водителем",
     title: "Land Cruiser 300 и 200 с водителем в Астане — цены",
     description:
@@ -1367,6 +1437,12 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "arenda-avto-s-voditelem",
+    posts: [
+      "arenda-avto-s-voditelem-astana-ceny",
+      "mashina-s-voditelem-na-den-12-chasov",
+      "kak-vybrat-mashinu-po-chislu-passazhirov",
+      "avto-s-voditelem-dlya-kompaniy",
+    ],
     name: "Аренда авто с водителем",
     title: "Аренда авто с водителем в Астане — цены на весь автопарк",
     description:
@@ -1466,6 +1542,7 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "arenda-sprintera",
+    posts: ["arenda-sprintera-8-14-20-mest", "sprinter-ili-hiace", "mikroavtobus-na-svadbu-astana"],
     name: "Аренда Mercedes Sprinter",
     title: "Аренда Мерседес Спринтер с водителем в Астане — 8–20 мест",
     description:
@@ -1544,6 +1621,11 @@ export const LANDINGS: Landing[] = [
   // ---------------------------------------------------------------------------
   {
     slug: "mercedes-v-class-s-voditelem",
+    posts: [
+      "arenda-mercedes-v-class-astana",
+      "v-class-ili-hyundai-staria",
+      "kortezh-dlya-delegacii-maybach-v-class-sprinter",
+    ],
     name: "Mercedes V-Class с водителем",
     title: "Аренда Mercedes V-Class с водителем в Астане — цены",
     description:

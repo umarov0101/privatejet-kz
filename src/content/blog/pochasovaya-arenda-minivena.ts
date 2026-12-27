@@ -10,6 +10,7 @@ export const pochasovayaArendaMinivena: Post = {
   imageHeight: 1050,
   minutes: 5,
   related: [
+    "arenda-minivena-astana-ceny",
     "arenda-na-polnyy-den",
     "tur-po-astane-s-voditelem",
     "vstrecha-delegaciy-korporativnyy-transfer",

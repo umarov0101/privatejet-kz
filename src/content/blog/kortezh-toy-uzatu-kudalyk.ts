@@ -10,6 +10,7 @@ export const kortezhToyUzatuKudalyk: Post = {
   imageHeight: 1000,
   minutes: 4,
   related: [
+    "mikroavtobus-na-svadbu-astana",
     "svadebnyy-kortezh-astana",
     "transport-korporativnoe-meropriyatie",
     "transfer-pozhilyh-roditeley",
