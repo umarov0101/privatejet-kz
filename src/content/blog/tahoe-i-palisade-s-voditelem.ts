@@ -25,7 +25,7 @@ export const tahoeIPalisadeSVoditelem: Post = {
       body: [
         {
           type: "p",
-          text: "Помимо Land Cruiser и Lexus, в автопарке есть ещё два внедорожника с характером: полноразмерный Chevrolet Tahoe и кроссовер Hyundai Palisade. Расскажем, когда выбрать каждый.",
+          text: "Помимо Land Cruiser и Lexus, в автопарке есть ещё два внедорожника с характером: полноразмерный Chevrolet Tahoe и кроссовер Hyundai Palisade. Аренда Шевроле Тахо и Хендай Палисада в Астане — тоже только с водителем. Расскажем, когда какой выбрать.",
         },
         {
           type: "h2",
@@ -46,7 +46,7 @@ export const tahoeIPalisadeSVoditelem: Post = {
         },
         {
           type: "h2",
-          text: "Chevrolet Tahoe",
+          text: "Аренда Шевроле Тахо (Chevrolet Tahoe)",
         },
         {
           type: "p",
@@ -62,7 +62,7 @@ export const tahoeIPalisadeSVoditelem: Post = {
         },
         {
           type: "h2",
-          text: "Hyundai Palisade",
+          text: "Хендай Палисад (Hyundai Palisade) в аренду",
         },
         {
           type: "p",

@@ -44,7 +44,7 @@ export const sprinterIliHiace: Post = {
         },
         {
           type: "h2",
-          text: "Toyota Hiace: когда выбрать",
+          text: "Тойота Хайс в аренду: когда выбрать",
         },
         {
           type: "ul",
@@ -56,7 +56,7 @@ export const sprinterIliHiace: Post = {
         },
         {
           type: "h2",
-          text: "Mercedes Sprinter: когда выбрать",
+          text: "Мерседес Спринтер в аренду: когда выбрать",
         },
         {
           type: "ul",

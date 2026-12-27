@@ -25,7 +25,7 @@ export const arendaMercedesVClassAstana: Post = {
       body: [
         {
           type: "p",
-          text: "Mercedes V-Class — представительский минивэн, который часто встречает делегации и деловых гостей в Астане. В автопарке есть и его предшественник — Mercedes Viano. Разберём, чем они отличаются и что выбрать.",
+          text: "Mercedes V-Class — представительский минивэн, который часто встречает делегации и деловых гостей в Астане. В автопарке есть и его предшественник — Mercedes Viano. Разберём, чем они отличаются и что выбрать. Аренда Мерседеса V-класса и Виано — только с водителем.",
         },
         {
           type: "h2",
@@ -45,7 +45,7 @@ export const arendaMercedesVClassAstana: Post = {
         },
         {
           type: "h2",
-          text: "V-Class",
+          text: "Мерседес V-класс с водителем",
         },
         {
           type: "p",
@@ -53,7 +53,7 @@ export const arendaMercedesVClassAstana: Post = {
         },
         {
           type: "h2",
-          text: "Viano",
+          text: "Аренда Виано в Астане",
         },
         {
           type: "p",
