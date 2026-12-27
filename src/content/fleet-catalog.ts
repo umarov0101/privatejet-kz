@@ -211,6 +211,16 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
         },
         price: P(30000, 17000, 170000),
       },
+      {
+        name: "Toyota Camry 80",
+        note: { ru: "бизнес-класс", kz: "бизнес-класс", en: "business class" },
+        price: P(13000, 8000, 80000),
+      },
+      {
+        name: "Toyota Camry 75",
+        note: { ru: "бизнес-класс", kz: "бизнес-класс", en: "business class" },
+        price: P(10000, 7000, 70000),
+      },
     ],
   },
   {
