@@ -121,13 +121,13 @@ function renderBlock(block: Block, i: number) {
     case "table":
       return (
         <div key={i} className="my-6 overflow-x-auto rounded-xl border border-gold/15">
-          <table className="w-full text-sm">
+          <table className="w-full text-[13px] sm:text-sm">
             <thead>
               <tr className="bg-[var(--surface)]">
                 {block.head.map((h) => (
                   <th
                     key={h}
-                    className="text-left font-display text-gold px-4 py-3 border-b border-gold/15"
+                    className="text-left font-display text-gold px-2.5 sm:px-4 py-3 border-b border-gold/15"
                   >
                     {h}
                   </th>
@@ -138,8 +138,8 @@ function renderBlock(block: Block, i: number) {
               {block.rows.map((r, ri) => (
                 <tr key={ri} className="border-b border-gold/10 last:border-0">
                   {r.map((cell, ci) => (
-                    <td key={ci} className="px-4 py-3 text-foreground/80">
-                      {cell}
+                    <td key={ci} className="px-2.5 sm:px-4 py-3 text-foreground/80">
+                      {cell.replace(/(\d) (?=\d|₸)/g, "$1\u00a0")}
                     </td>
                   ))}
                 </tr>
@@ -153,7 +153,7 @@ function renderBlock(block: Block, i: number) {
 
 export function BlogPostPage({ post }: { post: Post }) {
   const { t, locale } = useLocale();
-  const c = post.t[locale];
+  const c = post.t[locale] ?? post.t.ru;
   // Взаимная перелинковка: из информационной статьи — на коммерческие страницы заказа
   const orders = (post.orderSlugs ?? [])
     .map((slug) => orderLink(slug, locale))
@@ -279,8 +279,8 @@ export function BlogPostPage({ post }: { post: Post }) {
               <div className="grid gap-4 sm:grid-cols-3">
                 {post.related.map((slug) => {
                   const rp = getPost(slug);
-                  if (!rp) return null;
-                  const rc = rp.t[locale];
+                  const rc = rp?.t[locale];
+                  if (!rp || !rc) return null;
                   return (
                     <Link
                       key={slug}

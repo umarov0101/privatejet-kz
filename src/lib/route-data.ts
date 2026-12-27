@@ -8,7 +8,7 @@ import { seo, seoStandalone, SITE_URL } from "@/lib/site";
 import { getDirection, type Direction, type DirectionText } from "@/content/directions";
 import { directionLocales, getDirectionText } from "@/content/directions-i18n";
 import { getLanding, type Landing } from "@/content/landings";
-import { getPost, type Post } from "@/lib/blog";
+import { getPost, postLocales, type Post } from "@/lib/blog";
 import { PHOTOS } from "@/content/images";
 import {
   blogPostBreadcrumbLd,
@@ -77,6 +77,7 @@ export function postData(slug: string, locale: Locale): PostData | null {
   const post = getPost(slug);
   if (!post) return null;
   const c = post.t[locale];
+  if (!c) return null;
   const scripts = [
     ld(blogPostingLd(locale, post)),
     ld(blogPostBreadcrumbLd(locale, post.slug, c.title)),
@@ -90,6 +91,7 @@ export function postData(slug: string, locale: Locale): PostData | null {
       ogType: "article",
       path: `/blog/${post.slug}`,
       locale,
+      locales: postLocales(post),
     }),
     scripts,
   };

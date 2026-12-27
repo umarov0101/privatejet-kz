@@ -351,7 +351,7 @@ export function blogPostBreadcrumbLd(locale: Locale, slug: string, title: string
 }
 
 export function blogPostingLd(locale: Locale, post: Post): string {
-  const c = post.t[locale];
+  const c = post.t[locale] ?? post.t.ru;
   const url = `${SITE_URL}${withLocale(locale, `/blog/${post.slug}`)}`;
   return JSON.stringify({
     "@context": "https://schema.org",

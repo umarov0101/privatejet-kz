@@ -1,7 +1,7 @@
 import { SITE_URL } from "./site";
 import { withLocale } from "../i18n/path";
 import { LOCALES, type Locale } from "../i18n/dictionaries";
-import { allPosts } from "./blog";
+import { allPosts, postLocales } from "./blog";
 import { allDirections } from "../content/directions";
 import { directionLocales } from "../content/directions-i18n";
 import { allLandings } from "../content/landings";
@@ -93,8 +93,9 @@ export function buildSitemap(): string {
 
   for (const post of allPosts()) {
     const lastmod = lm(`/blog/${post.slug}`, post.updated ?? post.date);
-    for (const locale of LOCALES) {
-      entries.push(urlEntry(`/blog/${post.slug}`, locale, lastmod, "monthly", 0.6));
+    const locales = postLocales(post);
+    for (const locale of locales) {
+      entries.push(urlEntry(`/blog/${post.slug}`, locale, lastmod, "monthly", 0.6, locales));
     }
   }
 

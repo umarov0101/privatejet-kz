@@ -22,6 +22,11 @@ const STATIC_ORDER: Record<string, Record<Locale, string>> = {
     kz: "Астана әуежайынан (NQZ) трансфер: 25 000 ₸-ден",
     en: "Astana airport (NQZ) transfer: from 25,000 ₸",
   },
+  fleet: {
+    ru: "Весь автопарк: фото и цены",
+    kz: "Барлық автопарк: фото және бағалар",
+    en: "Full fleet: photos and prices",
+  },
 };
 
 export function orderLink(slug: string, locale: Locale): OrderLink | null {

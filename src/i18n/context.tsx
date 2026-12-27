@@ -28,7 +28,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
   const setLocale = (l: Locale) => {
     const base = stripLocale(pathname);
     // Если страницы нет на выбранном языке — ведём на главную этого языка, а не на 404
-    const target = pageLocales(base).includes(l) ? base : "/";
+    const target = pageLocales(base).includes(l) ? base : base.startsWith("/blog/") ? "/blog" : "/";
     navigate({ to: withLocale(l, target) });
   };
 

@@ -26,6 +26,9 @@ export const DIRECTION_SLUGS = [
 /** Направления, у которых есть английская версия (сейчас — все). */
 export const DIRECTION_EN_SLUGS: readonly string[] = DIRECTION_SLUGS;
 
+/** Статьи блога только на русском (нет KZ/EN): переключатель языка ведёт в блог. */
+export const RU_ONLY_POST_SLUGS: readonly string[] = [];
+
 export const LANDING_SLUGS: readonly string[] = [
   "arenda-hyundai-staria",
   "miniven-s-voditelem",

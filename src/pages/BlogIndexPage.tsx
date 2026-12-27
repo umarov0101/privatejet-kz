@@ -13,7 +13,7 @@ function formatDate(iso: string, locale: string) {
 
 export function BlogIndexPage() {
   const { t, locale } = useLocale();
-  const posts = allPosts();
+  const posts = allPosts(locale);
 
   return (
     <>
@@ -33,7 +33,7 @@ export function BlogIndexPage() {
         <div className="max-w-7xl mx-auto px-5 md:px-10">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {posts.map((p, i) => {
-              const c = p.t[locale];
+              const c = p.t[locale] ?? p.t.ru;
               return (
                 <Reveal key={p.slug} delay={i * 90}>
                   <Link
