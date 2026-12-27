@@ -133,6 +133,12 @@ export default {
   },
 };
 
+const MOVED: Record<string, string> = {
+  "/blog/arenda-staria-bez-voditelya": "/arenda-hyundai-staria",
+  "/kz/blog/arenda-staria-bez-voditelya": "/kz/fleet",
+  "/en/blog/arenda-staria-bez-voditelya": "/en/fleet",
+};
+
 async function handle(request: Request, env: unknown, ctx: unknown): Promise<Response> {
   const url = new URL(request.url);
   const host = request.headers.get("host") ?? url.hostname;
@@ -146,6 +152,15 @@ async function handle(request: Request, env: unknown, ctx: unknown): Promise<Res
         Location: `https://${apex}${url.pathname}${url.search}`,
         ...SECURITY_HEADERS,
       },
+    });
+  }
+
+  // Снятые страницы → ближайшая по смыслу (аренда без водителя больше не оказывается).
+  const moved = MOVED[url.pathname.replace(/\/+$/, "")];
+  if (moved) {
+    return new Response(null, {
+      status: 301,
+      headers: { Location: `${moved}${url.search}`, ...SECURITY_HEADERS },
     });
   }
 

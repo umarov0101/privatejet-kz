@@ -101,12 +101,6 @@ export const ORGANIZATION_GRAPH = JSON.stringify({
           },
           {
             "@type": "Offer",
-            name: "Аренда Hyundai Staria без водителя (сутки)",
-            price: "80000",
-            priceCurrency: "KZT",
-          },
-          {
-            "@type": "Offer",
             name: "Междугородние поездки (Боровое, Караганда)",
             price: "500",
             priceCurrency: "KZT",
@@ -209,14 +203,6 @@ const T = {
     },
     unit: { ru: "км", kz: "км", en: "km" },
   },
-  selfdrive: {
-    name: {
-      ru: "Аренда Hyundai Staria без водителя в Астане (8–11 мест)",
-      kz: "Астанада Hyundai Staria жүргізушісіз жалдау (8–11 орын)",
-      en: "Hyundai Staria self-drive rental in Astana (8–11 seats)",
-    },
-    unit: { ru: "сутки", kz: "тәулік", en: "day" },
-  },
 } as const;
 
 function service(
@@ -265,7 +251,6 @@ export function servicesLd(locale: Locale): string {
     service(locale, T.hourly.name[locale], "city", "15000", T.hourly.unit[locale]),
     service(locale, T.fullday.name[locale], "city", "150000"),
     service(locale, T.intercity.name[locale], "country", "500", T.intercity.unit[locale]),
-    service(locale, T.selfdrive.name[locale], "city", "80000", T.selfdrive.unit[locale]),
   ]);
 }
 

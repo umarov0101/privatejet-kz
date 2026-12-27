@@ -14,7 +14,6 @@ Private Jet KZ — сервис VIP-трансфера в Астане на Hyun
 - VIP трансфер по Астане: от 25 000 ₸ / поездка
 - Аренда по часам (мин. 3 часа): от 15 000 ₸ / час
 - Аренда на полный день (12 ч): от 150 000 ₸
-- Аренда без водителя (8–11 мест): от 80 000 ₸/сутки (от 10 суток — 69 000 ₸)
 - Межгород в одну сторону (Боровое, Караганда, Кокшетау и ещё 11 городов): 500 ₸/км за машину, топливо и платные трассы включены
 - Аренда на день с выездом за город: 150 000 ₸ за 12 часов + 200 ₸/км в обе стороны; многодневные поездки — оплата за каждый день
 - Встреча делегаций (от 2 машин): индивидуально
@@ -71,7 +70,7 @@ Hyundai Staria LUXE (топовая комплектация):
 - Встреча делегаций: https://privatejet.kz/vstrecha-delegaciy
 - Свадебный кортеж: https://privatejet.kz/svadebnyy-kortezh
 - Трансфер с вокзала Нурлы Жол: https://privatejet.kz/transfer-vokzal-nurly-zhol
-- Аренда Hyundai Staria без водителя: https://privatejet.kz/arenda-hyundai-staria
+- Аренда Hyundai Staria с водителем: https://privatejet.kz/arenda-hyundai-staria
 - Аренда микроавтобуса Mercedes Sprinter: https://privatejet.kz/mikroavtobus-s-voditelem
 - Аренда автобуса до 50 мест: https://privatejet.kz/arenda-avtobusa
 - VIP-седан с водителем (Maybach, S-Class): https://privatejet.kz/vip-sedan-s-voditelem
@@ -80,6 +79,9 @@ Hyundai Staria LUXE (топовая комплектация):
 - Mercedes-Benz S-Class с водителем: https://privatejet.kz/mercedes-s-class-s-voditelem
 - Lexus LX 600 с водителем: https://privatejet.kz/lexus-lx-600-s-voditelem
 - Toyota Land Cruiser 300 и 200 с водителем: https://privatejet.kz/land-cruiser-s-voditelem
+- Аренда авто с водителем (все модели и цены): https://privatejet.kz/arenda-avto-s-voditelem
+- Аренда Mercedes-Benz Sprinter с водителем: https://privatejet.kz/arenda-sprintera
+- Mercedes-Benz V-Class с водителем: https://privatejet.kz/mercedes-v-class-s-voditelem
 - Все направления межгорода: https://privatejet.kz/directions
 - Блог (46 статей): https://privatejet.kz/blog
 - Қазақша: https://privatejet.kz/kz

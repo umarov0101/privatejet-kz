@@ -35,6 +35,7 @@ import imgMaybach from "@/assets/fleet/maybach-w223-side.webp";
 import imgLexus from "@/assets/fleet/lexus-lx600-wide.webp";
 import imgLc200 from "@/assets/fleet/land-cruiser-200.webp";
 import imgHiger from "@/assets/fleet/bus-higer-salon.webp";
+import imgVClass from "@/assets/fleet/v-class-wide.webp";
 
 /**
  * Реестр смысловых фотографий: файл, размеры и описательный alt на трёх языках.
@@ -232,6 +233,11 @@ export const PHOTOS = {
     ru: "Салон туристического автобуса Higer",
     kz: "Higer туристік автобусының салоны",
     en: "Interior of a Higer tour coach",
+  }),
+  vClass: photo(imgVClass, 1024, 576, {
+    ru: "Чёрный Mercedes-Benz V-Class с водителем в Астане",
+    kz: "Астанадағы жүргізушісі бар қара Mercedes-Benz V-Class",
+    en: "Black Mercedes-Benz V-Class with a driver in Astana",
   }),
 } as const;
 

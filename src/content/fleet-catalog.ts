@@ -133,6 +133,7 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
       {
         id: "v-class",
         name: "Mercedes-Benz V-Class",
+        page: "/mercedes-v-class-s-voditelem",
         seats: upTo(6),
         price: P(30000, 20000, 200000),
         cls: { ru: "VIP-минивэн", kz: "VIP-минивэн", en: "VIP minivan" },
@@ -312,6 +313,7 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
       {
         id: "sprinter",
         name: "Mercedes-Benz Sprinter VIP",
+        page: "/arenda-sprintera",
         seats: { ru: "от 8 до 20 мест", kz: "8-ден 20 орынға дейін", en: "8 to 20 seats" },
         price: P(25000, 15000, 150000, true),
         cls: { ru: "VIP-микроавтобус", kz: "VIP шағын автобус", en: "VIP minibus" },

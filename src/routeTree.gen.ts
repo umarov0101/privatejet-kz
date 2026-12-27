@@ -31,6 +31,7 @@ import { Route as SvadebnyyKortezhRouteImport } from './routes/svadebnyy-kortezh
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as MinivenSVoditelemRouteImport } from './routes/miniven-s-voditelem'
 import { Route as MikroavtobusSVoditelemRouteImport } from './routes/mikroavtobus-s-voditelem'
+import { Route as MercedesVClassSVoditelemRouteImport } from './routes/mercedes-v-class-s-voditelem'
 import { Route as MercedesSClassSVoditelemRouteImport } from './routes/mercedes-s-class-s-voditelem'
 import { Route as MaybachSVoditelemRouteImport } from './routes/maybach-s-voditelem'
 import { Route as LexusLx600SVoditelemRouteImport } from './routes/lexus-lx-600-s-voditelem'
@@ -39,8 +40,10 @@ import { Route as FleetRouteImport } from './routes/fleet'
 import { Route as DirectionsRouteImport } from './routes/directions'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as CenyTransferAstanaRouteImport } from './routes/ceny-transfer-astana'
+import { Route as ArendaSprinteraRouteImport } from './routes/arenda-sprintera'
 import { Route as ArendaHyundaiStariaRouteImport } from './routes/arenda-hyundai-staria'
 import { Route as ArendaAvtobusaRouteImport } from './routes/arenda-avtobusa'
+import { Route as ArendaAvtoSVoditelemRouteImport } from './routes/arenda-avto-s-voditelem'
 import { Route as AirportRouteImport } from './routes/airport'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as KzIndexRouteImport } from './routes/kz/index'
@@ -205,6 +208,12 @@ const MikroavtobusSVoditelemRoute = MikroavtobusSVoditelemRouteImport.update({
   path: '/mikroavtobus-s-voditelem',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MercedesVClassSVoditelemRoute =
+  MercedesVClassSVoditelemRouteImport.update({
+    id: '/mercedes-v-class-s-voditelem',
+    path: '/mercedes-v-class-s-voditelem',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const MercedesSClassSVoditelemRoute =
   MercedesSClassSVoditelemRouteImport.update({
     id: '/mercedes-s-class-s-voditelem',
@@ -246,6 +255,11 @@ const CenyTransferAstanaRoute = CenyTransferAstanaRouteImport.update({
   path: '/ceny-transfer-astana',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ArendaSprinteraRoute = ArendaSprinteraRouteImport.update({
+  id: '/arenda-sprintera',
+  path: '/arenda-sprintera',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ArendaHyundaiStariaRoute = ArendaHyundaiStariaRouteImport.update({
   id: '/arenda-hyundai-staria',
   path: '/arenda-hyundai-staria',
@@ -254,6 +268,11 @@ const ArendaHyundaiStariaRoute = ArendaHyundaiStariaRouteImport.update({
 const ArendaAvtobusaRoute = ArendaAvtobusaRouteImport.update({
   id: '/arenda-avtobusa',
   path: '/arenda-avtobusa',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArendaAvtoSVoditelemRoute = ArendaAvtoSVoditelemRouteImport.update({
+  id: '/arenda-avto-s-voditelem',
+  path: '/arenda-avto-s-voditelem',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AirportRoute = AirportRouteImport.update({
@@ -522,8 +541,10 @@ const EnBlogSlugRoute = EnBlogSlugRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/airport': typeof AirportRoute
+  '/arenda-avto-s-voditelem': typeof ArendaAvtoSVoditelemRoute
   '/arenda-avtobusa': typeof ArendaAvtobusaRoute
   '/arenda-hyundai-staria': typeof ArendaHyundaiStariaRoute
+  '/arenda-sprintera': typeof ArendaSprinteraRoute
   '/ceny-transfer-astana': typeof CenyTransferAstanaRoute
   '/contact': typeof ContactRoute
   '/directions': typeof DirectionsRoute
@@ -532,6 +553,7 @@ export interface FileRoutesByFullPath {
   '/lexus-lx-600-s-voditelem': typeof LexusLx600SVoditelemRoute
   '/maybach-s-voditelem': typeof MaybachSVoditelemRoute
   '/mercedes-s-class-s-voditelem': typeof MercedesSClassSVoditelemRoute
+  '/mercedes-v-class-s-voditelem': typeof MercedesVClassSVoditelemRoute
   '/mikroavtobus-s-voditelem': typeof MikroavtobusSVoditelemRoute
   '/miniven-s-voditelem': typeof MinivenSVoditelemRoute
   '/services': typeof ServicesRoute
@@ -604,8 +626,10 @@ export interface FileRoutesByFullPath {
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/airport': typeof AirportRoute
+  '/arenda-avto-s-voditelem': typeof ArendaAvtoSVoditelemRoute
   '/arenda-avtobusa': typeof ArendaAvtobusaRoute
   '/arenda-hyundai-staria': typeof ArendaHyundaiStariaRoute
+  '/arenda-sprintera': typeof ArendaSprinteraRoute
   '/ceny-transfer-astana': typeof CenyTransferAstanaRoute
   '/contact': typeof ContactRoute
   '/directions': typeof DirectionsRoute
@@ -614,6 +638,7 @@ export interface FileRoutesByTo {
   '/lexus-lx-600-s-voditelem': typeof LexusLx600SVoditelemRoute
   '/maybach-s-voditelem': typeof MaybachSVoditelemRoute
   '/mercedes-s-class-s-voditelem': typeof MercedesSClassSVoditelemRoute
+  '/mercedes-v-class-s-voditelem': typeof MercedesVClassSVoditelemRoute
   '/mikroavtobus-s-voditelem': typeof MikroavtobusSVoditelemRoute
   '/miniven-s-voditelem': typeof MinivenSVoditelemRoute
   '/services': typeof ServicesRoute
@@ -687,8 +712,10 @@ export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/airport': typeof AirportRoute
+  '/arenda-avto-s-voditelem': typeof ArendaAvtoSVoditelemRoute
   '/arenda-avtobusa': typeof ArendaAvtobusaRoute
   '/arenda-hyundai-staria': typeof ArendaHyundaiStariaRoute
+  '/arenda-sprintera': typeof ArendaSprinteraRoute
   '/ceny-transfer-astana': typeof CenyTransferAstanaRoute
   '/contact': typeof ContactRoute
   '/directions': typeof DirectionsRoute
@@ -697,6 +724,7 @@ export interface FileRoutesById {
   '/lexus-lx-600-s-voditelem': typeof LexusLx600SVoditelemRoute
   '/maybach-s-voditelem': typeof MaybachSVoditelemRoute
   '/mercedes-s-class-s-voditelem': typeof MercedesSClassSVoditelemRoute
+  '/mercedes-v-class-s-voditelem': typeof MercedesVClassSVoditelemRoute
   '/mikroavtobus-s-voditelem': typeof MikroavtobusSVoditelemRoute
   '/miniven-s-voditelem': typeof MinivenSVoditelemRoute
   '/services': typeof ServicesRoute
@@ -771,8 +799,10 @@ export interface FileRouteTypes {
   fullPaths:
     | '/'
     | '/airport'
+    | '/arenda-avto-s-voditelem'
     | '/arenda-avtobusa'
     | '/arenda-hyundai-staria'
+    | '/arenda-sprintera'
     | '/ceny-transfer-astana'
     | '/contact'
     | '/directions'
@@ -781,6 +811,7 @@ export interface FileRouteTypes {
     | '/lexus-lx-600-s-voditelem'
     | '/maybach-s-voditelem'
     | '/mercedes-s-class-s-voditelem'
+    | '/mercedes-v-class-s-voditelem'
     | '/mikroavtobus-s-voditelem'
     | '/miniven-s-voditelem'
     | '/services'
@@ -853,8 +884,10 @@ export interface FileRouteTypes {
   to:
     | '/'
     | '/airport'
+    | '/arenda-avto-s-voditelem'
     | '/arenda-avtobusa'
     | '/arenda-hyundai-staria'
+    | '/arenda-sprintera'
     | '/ceny-transfer-astana'
     | '/contact'
     | '/directions'
@@ -863,6 +896,7 @@ export interface FileRouteTypes {
     | '/lexus-lx-600-s-voditelem'
     | '/maybach-s-voditelem'
     | '/mercedes-s-class-s-voditelem'
+    | '/mercedes-v-class-s-voditelem'
     | '/mikroavtobus-s-voditelem'
     | '/miniven-s-voditelem'
     | '/services'
@@ -935,8 +969,10 @@ export interface FileRouteTypes {
     | '__root__'
     | '/'
     | '/airport'
+    | '/arenda-avto-s-voditelem'
     | '/arenda-avtobusa'
     | '/arenda-hyundai-staria'
+    | '/arenda-sprintera'
     | '/ceny-transfer-astana'
     | '/contact'
     | '/directions'
@@ -945,6 +981,7 @@ export interface FileRouteTypes {
     | '/lexus-lx-600-s-voditelem'
     | '/maybach-s-voditelem'
     | '/mercedes-s-class-s-voditelem'
+    | '/mercedes-v-class-s-voditelem'
     | '/mikroavtobus-s-voditelem'
     | '/miniven-s-voditelem'
     | '/services'
@@ -1018,8 +1055,10 @@ export interface FileRouteTypes {
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AirportRoute: typeof AirportRoute
+  ArendaAvtoSVoditelemRoute: typeof ArendaAvtoSVoditelemRoute
   ArendaAvtobusaRoute: typeof ArendaAvtobusaRoute
   ArendaHyundaiStariaRoute: typeof ArendaHyundaiStariaRoute
+  ArendaSprinteraRoute: typeof ArendaSprinteraRoute
   CenyTransferAstanaRoute: typeof CenyTransferAstanaRoute
   ContactRoute: typeof ContactRoute
   DirectionsRoute: typeof DirectionsRoute
@@ -1028,6 +1067,7 @@ export interface RootRouteChildren {
   LexusLx600SVoditelemRoute: typeof LexusLx600SVoditelemRoute
   MaybachSVoditelemRoute: typeof MaybachSVoditelemRoute
   MercedesSClassSVoditelemRoute: typeof MercedesSClassSVoditelemRoute
+  MercedesVClassSVoditelemRoute: typeof MercedesVClassSVoditelemRoute
   MikroavtobusSVoditelemRoute: typeof MikroavtobusSVoditelemRoute
   MinivenSVoditelemRoute: typeof MinivenSVoditelemRoute
   ServicesRoute: typeof ServicesRoute
@@ -1254,6 +1294,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof MikroavtobusSVoditelemRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/mercedes-v-class-s-voditelem': {
+      id: '/mercedes-v-class-s-voditelem'
+      path: '/mercedes-v-class-s-voditelem'
+      fullPath: '/mercedes-v-class-s-voditelem'
+      preLoaderRoute: typeof MercedesVClassSVoditelemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/mercedes-s-class-s-voditelem': {
       id: '/mercedes-s-class-s-voditelem'
       path: '/mercedes-s-class-s-voditelem'
@@ -1310,6 +1357,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CenyTransferAstanaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/arenda-sprintera': {
+      id: '/arenda-sprintera'
+      path: '/arenda-sprintera'
+      fullPath: '/arenda-sprintera'
+      preLoaderRoute: typeof ArendaSprinteraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/arenda-hyundai-staria': {
       id: '/arenda-hyundai-staria'
       path: '/arenda-hyundai-staria'
@@ -1322,6 +1376,13 @@ declare module '@tanstack/react-router' {
       path: '/arenda-avtobusa'
       fullPath: '/arenda-avtobusa'
       preLoaderRoute: typeof ArendaAvtobusaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/arenda-avto-s-voditelem': {
+      id: '/arenda-avto-s-voditelem'
+      path: '/arenda-avto-s-voditelem'
+      fullPath: '/arenda-avto-s-voditelem'
+      preLoaderRoute: typeof ArendaAvtoSVoditelemRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/airport': {
@@ -1666,8 +1727,10 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AirportRoute: AirportRoute,
+  ArendaAvtoSVoditelemRoute: ArendaAvtoSVoditelemRoute,
   ArendaAvtobusaRoute: ArendaAvtobusaRoute,
   ArendaHyundaiStariaRoute: ArendaHyundaiStariaRoute,
+  ArendaSprinteraRoute: ArendaSprinteraRoute,
   CenyTransferAstanaRoute: CenyTransferAstanaRoute,
   ContactRoute: ContactRoute,
   DirectionsRoute: DirectionsRoute,
@@ -1676,6 +1739,7 @@ const rootRouteChildren: RootRouteChildren = {
   LexusLx600SVoditelemRoute: LexusLx600SVoditelemRoute,
   MaybachSVoditelemRoute: MaybachSVoditelemRoute,
   MercedesSClassSVoditelemRoute: MercedesSClassSVoditelemRoute,
+  MercedesVClassSVoditelemRoute: MercedesVClassSVoditelemRoute,
   MikroavtobusSVoditelemRoute: MikroavtobusSVoditelemRoute,
   MinivenSVoditelemRoute: MinivenSVoditelemRoute,
   ServicesRoute: ServicesRoute,

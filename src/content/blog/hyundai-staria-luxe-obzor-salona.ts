@@ -9,12 +9,7 @@ export const hyundaiStariaLuxeObzorSalona: Post = {
   imageWidth: 1800,
   imageHeight: 2400,
   minutes: 5,
-  related: [
-    "kak-vybrat-vip-miniven",
-    "sedan-ili-miniven-vip-transfer",
-    "arenda-staria-bez-voditelya",
-    "svadebnyy-kortezh-astana",
-  ],
+  related: ["kak-vybrat-vip-miniven", "sedan-ili-miniven-vip-transfer", "svadebnyy-kortezh-astana"],
   service: "fleet",
   orderSlugs: ["arenda-hyundai-staria"],
   t: {

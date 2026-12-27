@@ -58,10 +58,6 @@ const faqs = {
       q: "Подходит ли Staria для свадьбы или мероприятия?",
       a: "Да. Hyundai Staria LUXE — представительный минивэн для свадеб, фотосессий и деловых мероприятий. Можем подать несколько одинаковых авто для кортежа.",
     },
-    {
-      q: "Можно ли арендовать Staria без водителя?",
-      a: "Да. Сдаём Hyundai Staria на 8–11 мест без водителя: от 1 суток — 80 000 ₸, от 3 суток — 75 000 ₸, от 10 суток — 69 000 ₸ в сутки. Условия: возраст от 21 года, стаж от 3 лет (страховой класс от 8), суточный лимит 200 км, залог 50 000 ₸. При необходимости доставим машину по городу.",
-    },
   ],
   kz: [
     {
@@ -112,10 +108,6 @@ const faqs = {
       q: "Staria той немесе іс-шараға жарай ма?",
       a: "Иә. Hyundai Staria LUXE — той, фотосессия және іскерлік іс-шаралар үшін өкілді минивэн. Кортеж үшін бірнеше бірдей көлік бере аламыз.",
     },
-    {
-      q: "Staria-ны жүргізушісіз жалдауға бола ма?",
-      a: "Иә. 8–11 орындық Hyundai Staria-ны жүргізушісіз береміз: 1 тәуліктен — 80 000 ₸, 3 тәуліктен — 75 000 ₸, 10 тәуліктен — тәулігіне 69 000 ₸. Шарттар: 21 жастан, өтілі 3 жылдан (сақтандыру класы 8-ден), тәуліктік лимит 200 км, кепіл 50 000 ₸. Қажет болса көлікті қала бойынша жеткіземіз.",
-    },
   ],
   en: [
     {
@@ -165,10 +157,6 @@ const faqs = {
     {
       q: "Is the Staria suitable for a wedding or event?",
       a: "Yes. The Hyundai Staria LUXE is a representative minivan for weddings, photo shoots and business events. We can provide several identical cars for a motorcade.",
-    },
-    {
-      q: "Can I rent the Staria without a driver?",
-      a: "Yes. We rent the Hyundai Staria (8–11 seats) without a driver: from 1 day — 80,000 ₸, from 3 days — 75,000 ₸, from 10 days — 69,000 ₸ per day. Conditions: age 21+, 3+ years of driving experience (insurance class 8+), daily limit 200 km, deposit 50,000 ₸. We can deliver the car within the city if needed.",
     },
   ],
 };

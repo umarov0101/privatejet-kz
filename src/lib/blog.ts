@@ -1,7 +1,6 @@
 import type { Locale } from "@/i18n/dictionaries";
 import { transferAstanaBorovoe } from "@/content/blog/transfer-astana-borovoe";
 import { vstrechaAeroportNqz } from "@/content/blog/vstrecha-v-aeroportu-nqz";
-import { arendaStariaBezVoditelya } from "@/content/blog/arenda-staria-bez-voditelya";
 import { cenaTransferaAeroportNqz } from "@/content/blog/cena-transfera-aeroport-nqz";
 import { pochasovayaArendaMinivena } from "@/content/blog/pochasovaya-arenda-minivena";
 import { vstrechaDelegaciyKorporativnyyTransfer } from "@/content/blog/vstrecha-delegaciy-korporativnyy-transfer";
@@ -96,7 +95,6 @@ export type Post = {
 export const POSTS: Post[] = [
   transferAstanaBorovoe,
   vstrechaAeroportNqz,
-  arendaStariaBezVoditelya,
   cenaTransferaAeroportNqz,
   pochasovayaArendaMinivena,
   vstrechaDelegaciyKorporativnyyTransfer,
