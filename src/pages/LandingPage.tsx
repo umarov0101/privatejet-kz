@@ -124,13 +124,13 @@ export function LandingPage({ page }: { page: Landing }) {
             {page.priceTitle}
           </h2>
           <div className="overflow-x-auto rounded-xl border border-gold/15">
-            <table className="w-full text-sm">
+            <table className="w-full text-[13px] sm:text-sm">
               <thead>
                 <tr className="bg-[var(--surface)]">
                   {page.priceHead.map((h) => (
                     <th
                       key={h}
-                      className="text-left font-display text-gold px-4 py-3 border-b border-gold/15"
+                      className="text-left font-display text-gold px-2.5 sm:px-4 py-3 border-b border-gold/15"
                     >
                       {h}
                     </th>
@@ -141,8 +141,9 @@ export function LandingPage({ page }: { page: Landing }) {
                 {page.priceRows.map((r) => (
                   <tr key={r[0]} className="border-b border-gold/10 last:border-0">
                     {r.map((cell, ci) => (
-                      <td key={ci} className="px-4 py-3 text-foreground/80">
-                        {cell}
+                      <td key={ci} className="px-2.5 sm:px-4 py-3 text-foreground/80">
+                        {/* число и ₸ не разрываем, «от» может уйти на строку выше */}
+                        {cell.replace(/(\d) (?=\d|₸)/g, "$1\u00a0")}
                       </td>
                     ))}
                   </tr>
