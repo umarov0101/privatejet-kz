@@ -6,8 +6,8 @@ import { PHONE, wa } from "@/i18n/dictionaries";
 import type { Landing, LandingSection } from "@/content/landings";
 import { PHOTOS } from "@/content/images";
 import { rich } from "@/components/site/rich";
-import { ModelCard } from "@/components/site/FleetCatalog";
-import { FLEET_CATEGORIES, FLEET_UI, MORE_NOTE } from "@/content/fleet-catalog";
+import { ModelCard, MoreChips } from "@/components/site/FleetCatalog";
+import { FLEET_CATEGORIES, FLEET_UI, fleetModel } from "@/content/fleet-catalog";
 
 function Section({ s }: { s: LandingSection }) {
   return (
@@ -45,28 +45,30 @@ function WaButton({ text }: { text: string }) {
   );
 }
 
-function FleetCards({ id }: { id: string }) {
-  const cat = FLEET_CATEGORIES.find((c) => c.id === id);
-  if (!cat) return null;
-  const ui = FLEET_UI.ru;
+function FleetCards({ id, models }: { id?: string; models?: string[] }) {
+  const cat = id ? FLEET_CATEGORIES.find((c) => c.id === id) : undefined;
+  const list = models
+    ? models.map(fleetModel).filter((m): m is NonNullable<typeof m> => !!m)
+    : (cat?.models ?? []);
+  const more = models ? [] : (cat?.more ?? []);
+  if (list.length === 0 && more.length === 0) return null;
+  const title = cat
+    ? list.length > 0
+      ? `${cat.title.ru}: фото и цены`
+      : `${cat.title.ru} в автопарке`
+    : "Фото и цены";
   return (
     <div className="mt-10">
-      <h2 className="font-display text-2xl md:text-3xl mb-4 leading-tight">
-        {cat.models.length > 0 ? `${cat.title.ru}: фото` : `${cat.title.ru} в автопарке`}
-      </h2>
-      {cat.models.length > 0 && (
+      <h2 className="font-display text-2xl md:text-3xl mb-4 leading-tight">{title}</h2>
+      {list.length > 0 && (
         <div className="grid sm:grid-cols-2 gap-5">
-          {cat.models.map((m) => (
+          {list.map((m) => (
             <ModelCard key={m.id} m={m} />
           ))}
         </div>
       )}
-      {cat.more && cat.more.length > 0 && (
-        <p className="mt-4 text-sm text-foreground/70">
-          {ui.more}{" "}
-          {cat.more.map((s) => (MORE_NOTE[s] ? `${s} (${MORE_NOTE[s].ru})` : s)).join(", ")}.
-        </p>
-      )}
+      {more.length > 0 && <MoreChips items={more} />}
+      <p className="mt-4 text-sm text-foreground/55">{FLEET_UI.ru.note}</p>
     </div>
   );
 }
@@ -114,7 +116,9 @@ export function LandingPage({ page }: { page: Landing }) {
             <Section key={s.h2} s={s} />
           ))}
 
-          {page.fleet && <FleetCards id={page.fleet} />}
+          {(page.fleet || page.fleetModels) && (
+            <FleetCards id={page.fleet} models={page.fleetModels} />
+          )}
 
           <h2 className="font-display text-2xl md:text-3xl mt-12 mb-4 leading-tight">
             {page.priceTitle}

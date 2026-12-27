@@ -31,6 +31,10 @@ import { Route as SvadebnyyKortezhRouteImport } from './routes/svadebnyy-kortezh
 import { Route as ServicesRouteImport } from './routes/services'
 import { Route as MinivenSVoditelemRouteImport } from './routes/miniven-s-voditelem'
 import { Route as MikroavtobusSVoditelemRouteImport } from './routes/mikroavtobus-s-voditelem'
+import { Route as MercedesSClassSVoditelemRouteImport } from './routes/mercedes-s-class-s-voditelem'
+import { Route as MaybachSVoditelemRouteImport } from './routes/maybach-s-voditelem'
+import { Route as LexusLx600SVoditelemRouteImport } from './routes/lexus-lx-600-s-voditelem'
+import { Route as LandCruiserSVoditelemRouteImport } from './routes/land-cruiser-s-voditelem'
 import { Route as FleetRouteImport } from './routes/fleet'
 import { Route as DirectionsRouteImport } from './routes/directions'
 import { Route as ContactRouteImport } from './routes/contact'
@@ -199,6 +203,27 @@ const MinivenSVoditelemRoute = MinivenSVoditelemRouteImport.update({
 const MikroavtobusSVoditelemRoute = MikroavtobusSVoditelemRouteImport.update({
   id: '/mikroavtobus-s-voditelem',
   path: '/mikroavtobus-s-voditelem',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MercedesSClassSVoditelemRoute =
+  MercedesSClassSVoditelemRouteImport.update({
+    id: '/mercedes-s-class-s-voditelem',
+    path: '/mercedes-s-class-s-voditelem',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MaybachSVoditelemRoute = MaybachSVoditelemRouteImport.update({
+  id: '/maybach-s-voditelem',
+  path: '/maybach-s-voditelem',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LexusLx600SVoditelemRoute = LexusLx600SVoditelemRouteImport.update({
+  id: '/lexus-lx-600-s-voditelem',
+  path: '/lexus-lx-600-s-voditelem',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LandCruiserSVoditelemRoute = LandCruiserSVoditelemRouteImport.update({
+  id: '/land-cruiser-s-voditelem',
+  path: '/land-cruiser-s-voditelem',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FleetRoute = FleetRouteImport.update({
@@ -503,6 +528,10 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/directions': typeof DirectionsRoute
   '/fleet': typeof FleetRoute
+  '/land-cruiser-s-voditelem': typeof LandCruiserSVoditelemRoute
+  '/lexus-lx-600-s-voditelem': typeof LexusLx600SVoditelemRoute
+  '/maybach-s-voditelem': typeof MaybachSVoditelemRoute
+  '/mercedes-s-class-s-voditelem': typeof MercedesSClassSVoditelemRoute
   '/mikroavtobus-s-voditelem': typeof MikroavtobusSVoditelemRoute
   '/miniven-s-voditelem': typeof MinivenSVoditelemRoute
   '/services': typeof ServicesRoute
@@ -581,6 +610,10 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/directions': typeof DirectionsRoute
   '/fleet': typeof FleetRoute
+  '/land-cruiser-s-voditelem': typeof LandCruiserSVoditelemRoute
+  '/lexus-lx-600-s-voditelem': typeof LexusLx600SVoditelemRoute
+  '/maybach-s-voditelem': typeof MaybachSVoditelemRoute
+  '/mercedes-s-class-s-voditelem': typeof MercedesSClassSVoditelemRoute
   '/mikroavtobus-s-voditelem': typeof MikroavtobusSVoditelemRoute
   '/miniven-s-voditelem': typeof MinivenSVoditelemRoute
   '/services': typeof ServicesRoute
@@ -660,6 +693,10 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/directions': typeof DirectionsRoute
   '/fleet': typeof FleetRoute
+  '/land-cruiser-s-voditelem': typeof LandCruiserSVoditelemRoute
+  '/lexus-lx-600-s-voditelem': typeof LexusLx600SVoditelemRoute
+  '/maybach-s-voditelem': typeof MaybachSVoditelemRoute
+  '/mercedes-s-class-s-voditelem': typeof MercedesSClassSVoditelemRoute
   '/mikroavtobus-s-voditelem': typeof MikroavtobusSVoditelemRoute
   '/miniven-s-voditelem': typeof MinivenSVoditelemRoute
   '/services': typeof ServicesRoute
@@ -740,6 +777,10 @@ export interface FileRouteTypes {
     | '/contact'
     | '/directions'
     | '/fleet'
+    | '/land-cruiser-s-voditelem'
+    | '/lexus-lx-600-s-voditelem'
+    | '/maybach-s-voditelem'
+    | '/mercedes-s-class-s-voditelem'
     | '/mikroavtobus-s-voditelem'
     | '/miniven-s-voditelem'
     | '/services'
@@ -818,6 +859,10 @@ export interface FileRouteTypes {
     | '/contact'
     | '/directions'
     | '/fleet'
+    | '/land-cruiser-s-voditelem'
+    | '/lexus-lx-600-s-voditelem'
+    | '/maybach-s-voditelem'
+    | '/mercedes-s-class-s-voditelem'
     | '/mikroavtobus-s-voditelem'
     | '/miniven-s-voditelem'
     | '/services'
@@ -896,6 +941,10 @@ export interface FileRouteTypes {
     | '/contact'
     | '/directions'
     | '/fleet'
+    | '/land-cruiser-s-voditelem'
+    | '/lexus-lx-600-s-voditelem'
+    | '/maybach-s-voditelem'
+    | '/mercedes-s-class-s-voditelem'
     | '/mikroavtobus-s-voditelem'
     | '/miniven-s-voditelem'
     | '/services'
@@ -975,6 +1024,10 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   DirectionsRoute: typeof DirectionsRoute
   FleetRoute: typeof FleetRoute
+  LandCruiserSVoditelemRoute: typeof LandCruiserSVoditelemRoute
+  LexusLx600SVoditelemRoute: typeof LexusLx600SVoditelemRoute
+  MaybachSVoditelemRoute: typeof MaybachSVoditelemRoute
+  MercedesSClassSVoditelemRoute: typeof MercedesSClassSVoditelemRoute
   MikroavtobusSVoditelemRoute: typeof MikroavtobusSVoditelemRoute
   MinivenSVoditelemRoute: typeof MinivenSVoditelemRoute
   ServicesRoute: typeof ServicesRoute
@@ -1199,6 +1252,34 @@ declare module '@tanstack/react-router' {
       path: '/mikroavtobus-s-voditelem'
       fullPath: '/mikroavtobus-s-voditelem'
       preLoaderRoute: typeof MikroavtobusSVoditelemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mercedes-s-class-s-voditelem': {
+      id: '/mercedes-s-class-s-voditelem'
+      path: '/mercedes-s-class-s-voditelem'
+      fullPath: '/mercedes-s-class-s-voditelem'
+      preLoaderRoute: typeof MercedesSClassSVoditelemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/maybach-s-voditelem': {
+      id: '/maybach-s-voditelem'
+      path: '/maybach-s-voditelem'
+      fullPath: '/maybach-s-voditelem'
+      preLoaderRoute: typeof MaybachSVoditelemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/lexus-lx-600-s-voditelem': {
+      id: '/lexus-lx-600-s-voditelem'
+      path: '/lexus-lx-600-s-voditelem'
+      fullPath: '/lexus-lx-600-s-voditelem'
+      preLoaderRoute: typeof LexusLx600SVoditelemRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/land-cruiser-s-voditelem': {
+      id: '/land-cruiser-s-voditelem'
+      path: '/land-cruiser-s-voditelem'
+      fullPath: '/land-cruiser-s-voditelem'
+      preLoaderRoute: typeof LandCruiserSVoditelemRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/fleet': {
@@ -1591,6 +1672,10 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   DirectionsRoute: DirectionsRoute,
   FleetRoute: FleetRoute,
+  LandCruiserSVoditelemRoute: LandCruiserSVoditelemRoute,
+  LexusLx600SVoditelemRoute: LexusLx600SVoditelemRoute,
+  MaybachSVoditelemRoute: MaybachSVoditelemRoute,
+  MercedesSClassSVoditelemRoute: MercedesSClassSVoditelemRoute,
   MikroavtobusSVoditelemRoute: MikroavtobusSVoditelemRoute,
   MinivenSVoditelemRoute: MinivenSVoditelemRoute,
   ServicesRoute: ServicesRoute,

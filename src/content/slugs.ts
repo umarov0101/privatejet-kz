@@ -37,6 +37,10 @@ export const LANDING_SLUGS: readonly string[] = [
   "arenda-avtobusa",
   "vip-sedan-s-voditelem",
   "vnedorozhnik-s-voditelem",
+  "maybach-s-voditelem",
+  "mercedes-s-class-s-voditelem",
+  "lexus-lx-600-s-voditelem",
+  "land-cruiser-s-voditelem",
 ];
 
 export function directionLocalesBySlug(slug: string): Locale[] | undefined {

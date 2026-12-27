@@ -31,6 +31,10 @@ import imgSprinter from "@/assets/fleet/sprinter.webp";
 import imgSClass from "@/assets/fleet/s-class-w223.webp";
 import imgTahoe from "@/assets/fleet/tahoe.webp";
 import imgSkyline from "@/assets/astana-skyline-night.webp";
+import imgMaybach from "@/assets/fleet/maybach-w223-side.webp";
+import imgLexus from "@/assets/fleet/lexus-lx600-wide.webp";
+import imgLc200 from "@/assets/fleet/land-cruiser-200.webp";
+import imgHiger from "@/assets/fleet/bus-higer-salon.webp";
 
 /**
  * Реестр смысловых фотографий: файл, размеры и описательный alt на трёх языках.
@@ -208,6 +212,26 @@ export const PHOTOS = {
     ru: "Вечерняя Астана — трансфер групп на автобусе",
     kz: "Кешкі Астана — топтарды автобуспен тасымалдау",
     en: "Astana in the evening — group transport by coach",
+  }),
+  maybach: photo(imgMaybach, 1280, 852, {
+    ru: "Чёрный Mercedes-Maybach W223 с водителем в Астане",
+    kz: "Астанадағы жүргізушісі бар қара Mercedes-Maybach W223",
+    en: "Black Mercedes-Maybach W223 with a driver in Astana",
+  }),
+  lexus: photo(imgLexus, 960, 540, {
+    ru: "Чёрный Lexus LX 600 у Байтерека в Астане",
+    kz: "Астанадағы Бәйтерек жанындағы қара Lexus LX 600",
+    en: "Black Lexus LX 600 by the Baiterek tower in Astana",
+  }),
+  landCruiser: photo(imgLc200, 1280, 703, {
+    ru: "Чёрный Toyota Land Cruiser 200 с водителем в Астане",
+    kz: "Астанадағы жүргізушісі бар қара Toyota Land Cruiser 200",
+    en: "Black Toyota Land Cruiser 200 with a driver in Astana",
+  }),
+  higer: photo(imgHiger, 960, 1280, {
+    ru: "Салон туристического автобуса Higer",
+    kz: "Higer туристік автобусының салоны",
+    en: "Interior of a Higer tour coach",
   }),
 } as const;
 

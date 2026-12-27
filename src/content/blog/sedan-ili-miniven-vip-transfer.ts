@@ -92,7 +92,7 @@ export const sedanIliMinivenVipTransfer: Post = {
       faq: [
         {
           q: "У вас есть седаны?",
-          a: "Да: Mercedes-Maybach и Mercedes-Benz S-Class с водителем, стоимость по запросу. Подробнее — на странице [VIP-седан с водителем](/vip-sedan-s-voditelem).",
+          a: "Да: Mercedes-Maybach и Mercedes-Benz S-Class с водителем: трансфер по Астане от 30 000 ₸ (S-Class W222) до 100 000 ₸ (Maybach W223). Подробнее — на странице [VIP-седан с водителем](/vip-sedan-s-voditelem).",
         },
         {
           q: "Сколько человек помещается в Staria LUXE?",
@@ -148,7 +148,7 @@ export const sedanIliMinivenVipTransfer: Post = {
       faq: [
         {
           q: "Сіздерде седан бар ма?",
-          a: "Иә: жүргізушісі бар Mercedes-Maybach және Mercedes-Benz S-Class, бағасы сұрау бойынша.",
+          a: "Иә: жүргізушісі бар Mercedes-Maybach және Mercedes-Benz S-Class: Астана бойынша трансфер 30 000 ₸-ден (S-Class W222) 100 000 ₸-ге дейін (Maybach W223).",
         },
       ],
     },
@@ -200,7 +200,7 @@ export const sedanIliMinivenVipTransfer: Post = {
       faq: [
         {
           q: "Do you have sedans?",
-          a: "Yes: Mercedes-Maybach and Mercedes-Benz S-Class with a driver, price on request.",
+          a: "Yes: Mercedes-Maybach and Mercedes-Benz S-Class with a driver: a transfer within Astana costs from 30,000 ₸ (S-Class W222) to 100,000 ₸ (Maybach W223).",
         },
       ],
     },

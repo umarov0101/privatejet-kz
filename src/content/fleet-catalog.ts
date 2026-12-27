@@ -1,6 +1,8 @@
 // Каталог автопарка: весь транспорт, доступный для заказа через Private Jet KZ.
 // Hyundai Staria LUXE — основное предложение, идёт первым (featured).
-// У остальных моделей цена «по запросу»; seats — только подтверждённые владельцем значения.
+// Цены — по прайсу партнёров (декабрь 2026), за машину с водителем по Астане.
+// Модели без цены показываем с текстом «Уточнить у менеджера».
+// Число мест — только подтверждённые владельцем значения.
 import type { Locale } from "@/i18n/dictionaries";
 import staria from "@/assets/staria-front-headlights.webp";
 import stariaSalon from "@/assets/staria-interior-captain.webp";
@@ -26,20 +28,47 @@ import palisade from "@/assets/fleet/palisade.webp";
 import palisadeRear from "@/assets/fleet/palisade-rear.webp";
 import palisadeSalon from "@/assets/fleet/palisade-salon.webp";
 import palisadeSalon2 from "@/assets/fleet/palisade-salon-2.webp";
+import mb223Front from "@/assets/fleet/maybach-w223-front.webp";
+import mb223Side from "@/assets/fleet/maybach-w223-side.webp";
+import mb223Rear from "@/assets/fleet/maybach-w223-rear.webp";
+import mb223Salon from "@/assets/fleet/maybach-w223-salon.webp";
+import mb223RearSeat from "@/assets/fleet/maybach-w223-rear-seat.webp";
+import mb222Front from "@/assets/fleet/maybach-w222-front.webp";
+import mb222Rear from "@/assets/fleet/maybach-w222-rear.webp";
+import mb222Salon from "@/assets/fleet/maybach-w222-salon.webp";
+import mb222Salon2 from "@/assets/fleet/maybach-w222-salon-2.webp";
+import lxFront from "@/assets/fleet/lexus-lx600-front.webp";
+import lxRear from "@/assets/fleet/lexus-lx600-rear.webp";
+import lxSalon from "@/assets/fleet/lexus-lx600-salon.webp";
+import lxRearSeat from "@/assets/fleet/lexus-lx600-rear-seat.webp";
+import lc200 from "@/assets/fleet/land-cruiser-200.webp";
+import lc200SalonFront from "@/assets/fleet/land-cruiser-200-salon-front.webp";
+import lc200Salon from "@/assets/fleet/land-cruiser-200-salon.webp";
+import higerSalon from "@/assets/fleet/bus-higer-salon.webp";
 
 type L = Record<Locale, string>;
 
 export type FleetPhoto = { src: string; alt: L; pos?: string };
 
+/** Цена за машину с водителем, ₸: трансфер, 1 час, 12 часов. from — «от» (несколько вариантов модели). */
+export type FleetPrice = { transfer: number; hour: number; day: number; from?: boolean };
+
 export type FleetModel = {
   id: string;
   name: string;
   cls: L;
-  /** Пассажирских мест — только подтверждённое число. */
-  seats?: number;
+  /** Вместимость — только подтверждённая. */
+  seats?: L;
   photos: FleetPhoto[];
+  /** Без цены — «Уточнить у менеджера». */
+  price?: FleetPrice;
+  /** RU-страница модели. */
+  page?: string;
   featured?: boolean;
 };
+
+/** Модель без фото: строка «Также в автопарке». */
+export type FleetMore = { name: string; note?: L; price?: FleetPrice };
 
 export type FleetCategory = {
   id: string;
@@ -49,8 +78,7 @@ export type FleetCategory = {
   /** RU-страница категории (посадочная). */
   page?: string;
   pageLabel?: string;
-  /** Модели без фото: показываем строкой «Также по запросу». */
-  more?: string[];
+  more?: FleetMore[];
 };
 
 const alt = (name: string, ru: string, kz: string, en: string): L => ({
@@ -61,6 +89,24 @@ const alt = (name: string, ru: string, kz: string, en: string): L => ({
 const ext = (n: string) =>
   alt(n, "аренда с водителем в Астане", "Астанада жүргізушімен", "with driver in Astana");
 const sal = (n: string) => alt(n, "салон", "салоны", "interior");
+const rear = (n: string) => alt(n, "задний ряд", "артқы қатар", "rear seats");
+const upTo = (n: number): L => ({
+  ru: `до ${n} пассажиров`,
+  kz: `${n} жолаушыға дейін`,
+  en: `up to ${n} passengers`,
+});
+const seatsN = (n: number): L => ({ ru: `${n} мест`, kz: `${n} орын`, en: `${n} seats` });
+const range = (a: number, b: number): L => ({
+  ru: `${a}–${b} пассажиров`,
+  kz: `${a}–${b} жолаушы`,
+  en: `${a}–${b} passengers`,
+});
+const P = (transfer: number, hour: number, day: number, from?: boolean): FleetPrice => ({
+  transfer,
+  hour,
+  day,
+  from,
+});
 
 export const FLEET_CATEGORIES: FleetCategory[] = [
   {
@@ -76,7 +122,8 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
         id: "staria",
         name: "Hyundai Staria LUXE",
         featured: true,
-        seats: 6,
+        seats: upTo(6),
+        price: P(25000, 15000, 150000),
         cls: { ru: "VIP-минивэн", kz: "VIP-минивэн", en: "VIP minivan" },
         photos: [
           { src: staria, alt: ext("Hyundai Staria LUXE") },
@@ -86,16 +133,21 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
       {
         id: "v-class",
         name: "Mercedes-Benz V-Class",
+        seats: upTo(6),
+        price: P(30000, 20000, 200000),
         cls: { ru: "VIP-минивэн", kz: "VIP-минивэн", en: "VIP minivan" },
         photos: [
-          { src: vRear, alt: ext("Mercedes-Benz V-Class") },
           { src: vFront, alt: ext("Mercedes-Benz V-Class"), pos: "center 60%" },
+          { src: vRear, alt: ext("Mercedes-Benz V-Class") },
           { src: vSalon, alt: sal("Mercedes-Benz V-Class") },
           { src: vSalon2, alt: sal("Mercedes-Benz V-Class") },
         ],
       },
     ],
-    more: ["Toyota Hiace"],
+    more: [
+      { name: "Toyota Granvia", price: P(50000, 30000, 300000) },
+      { name: "Mercedes-Benz Viano", price: P(20000, 15000, 150000) },
+    ],
   },
   {
     id: "sedans",
@@ -109,17 +161,38 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
     },
     models: [
       {
-        id: "maybach",
-        name: "Mercedes-Maybach",
+        id: "maybach-w223",
+        name: "Mercedes-Maybach W223",
+        page: "/maybach-s-voditelem",
+        price: P(100000, 60000, 600000),
         cls: { ru: "Люкс-седан", kz: "Люкс-седан", en: "Luxury sedan" },
         photos: [
-          { src: maybach, alt: ext("Mercedes-Maybach"), pos: "center 60%" },
-          { src: maybachDoor, alt: sal("Mercedes-Maybach") },
+          { src: mb223Front, alt: ext("Mercedes-Maybach W223"), pos: "center 65%" },
+          { src: maybach, alt: ext("Mercedes-Maybach W223"), pos: "center 60%" },
+          { src: mb223Side, alt: ext("Mercedes-Maybach W223") },
+          { src: mb223Rear, alt: ext("Mercedes-Maybach W223") },
+          { src: mb223RearSeat, alt: rear("Mercedes-Maybach W223") },
+          { src: mb223Salon, alt: sal("Mercedes-Maybach W223") },
+        ],
+      },
+      {
+        id: "maybach-w222",
+        name: "Mercedes-Maybach W222",
+        page: "/maybach-s-voditelem",
+        price: P(40000, 25000, 250000),
+        cls: { ru: "Люкс-седан", kz: "Люкс-седан", en: "Luxury sedan" },
+        photos: [
+          { src: mb222Front, alt: ext("Mercedes-Maybach W222"), pos: "center 70%" },
+          { src: mb222Rear, alt: ext("Mercedes-Maybach W222"), pos: "center 65%" },
+          { src: mb222Salon, alt: rear("Mercedes-Maybach W222") },
+          { src: mb222Salon2, alt: sal("Mercedes-Maybach W222") },
         ],
       },
       {
         id: "s-class-w223",
         name: "Mercedes-Benz S-Class W223",
+        page: "/mercedes-s-class-s-voditelem",
+        price: P(60000, 35000, 350000),
         cls: { ru: "Бизнес-седан", kz: "Бизнес-седан", en: "Executive sedan" },
         photos: [
           { src: s223, alt: ext("Mercedes-Benz S-Class W223") },
@@ -128,7 +201,17 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
         ],
       },
     ],
-    more: ["Mercedes-Benz S-Class W222"],
+    more: [
+      {
+        name: "Mercedes-Benz S-Class W222",
+        note: {
+          ru: "2 пассажира сзади + 1 впереди",
+          kz: "артта 2 жолаушы + алдында 1",
+          en: "2 rear passengers + 1 front",
+        },
+        price: P(30000, 17000, 170000),
+      },
+    ],
   },
   {
     id: "suv",
@@ -142,8 +225,24 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
     },
     models: [
       {
+        id: "lexus-lx600",
+        name: "Lexus LX 600",
+        page: "/lexus-lx-600-s-voditelem",
+        seats: range(5, 7),
+        price: P(50000, 30000, 300000),
+        cls: { ru: "Внедорожник", kz: "Жол талғамайтын", en: "SUV" },
+        photos: [
+          { src: lxFront, alt: ext("Lexus LX 600"), pos: "center 75%" },
+          { src: lxRear, alt: ext("Lexus LX 600"), pos: "center 65%" },
+          { src: lxRearSeat, alt: rear("Lexus LX 600") },
+          { src: lxSalon, alt: sal("Lexus LX 600") },
+        ],
+      },
+      {
         id: "land-cruiser-300",
         name: "Toyota Land Cruiser 300",
+        page: "/land-cruiser-s-voditelem",
+        price: P(50000, 25000, 250000),
         cls: { ru: "Внедорожник", kz: "Жол талғамайтын", en: "SUV" },
         photos: [
           { src: lc300, alt: ext("Toyota Land Cruiser 300"), pos: "center 70%" },
@@ -154,11 +253,26 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
       {
         id: "tahoe",
         name: "Chevrolet Tahoe",
+        seats: upTo(6),
+        price: P(50000, 28000, 280000),
         cls: { ru: "Внедорожник", kz: "Жол талғамайтын", en: "SUV" },
         photos: [
           { src: tahoe, alt: ext("Chevrolet Tahoe") },
           { src: tahoeRear, alt: ext("Chevrolet Tahoe") },
           { src: tahoeSalon, alt: sal("Chevrolet Tahoe") },
+        ],
+      },
+      {
+        id: "land-cruiser-200",
+        name: "Toyota Land Cruiser 200",
+        page: "/land-cruiser-s-voditelem",
+        seats: range(5, 7),
+        price: P(35000, 20000, 200000),
+        cls: { ru: "Внедорожник", kz: "Жол талғамайтын", en: "SUV" },
+        photos: [
+          { src: lc200, alt: ext("Toyota Land Cruiser 200") },
+          { src: lc200Salon, alt: rear("Toyota Land Cruiser 200") },
+          { src: lc200SalonFront, alt: sal("Toyota Land Cruiser 200") },
         ],
       },
       {
@@ -173,7 +287,6 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
         ],
       },
     ],
-    more: ["Toyota Land Cruiser 200", "Lexus LX 600"],
   },
   {
     id: "minibus",
@@ -188,7 +301,9 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
     models: [
       {
         id: "sprinter",
-        name: "Mercedes-Benz Sprinter",
+        name: "Mercedes-Benz Sprinter VIP",
+        seats: { ru: "от 8 до 20 мест", kz: "8-ден 20 орынға дейін", en: "8 to 20 seats" },
+        price: P(25000, 15000, 150000, true),
         cls: { ru: "VIP-микроавтобус", kz: "VIP шағын автобус", en: "VIP minibus" },
         photos: [
           { src: sprinter, alt: ext("Mercedes-Benz Sprinter") },
@@ -196,6 +311,17 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
           { src: sprinterSalon2, alt: sal("Mercedes-Benz Sprinter") },
         ],
       },
+    ],
+    more: [
+      { name: "Mercedes-Benz Sprinter VIP", note: seatsN(8), price: P(40000, 25000, 250000) },
+      { name: "Mercedes-Benz Sprinter VIP", note: seatsN(14), price: P(30000, 20000, 200000) },
+      {
+        name: "Mercedes-Benz Sprinter NEW",
+        note: { ru: "белый", kz: "ақ", en: "white" },
+        price: P(25000, 15000, 150000),
+      },
+      { name: "Toyota Hiace", note: upTo(14), price: P(20000, 10000, 100000) },
+      { name: "Toyota Hiace NEW", note: seatsN(12), price: P(25000, 15000, 150000) },
     ],
   },
   {
@@ -208,10 +334,30 @@ export const FLEET_CATEGORIES: FleetCategory[] = [
       kz: "Сыйымдылығы 50 жолаушыға дейінгі туристік және қалааралық автобустар — конференциялар, турлар мен өңірлерге сапарлар үшін.",
       en: "Tour and intercity coaches for up to 50 passengers — for conferences, tours and regional trips.",
     },
-    models: [],
-    more: ["Туристические автобусы", "Междугородние автобусы", "Автобусы до 50 мест"],
+    models: [
+      {
+        id: "higer",
+        name: "Higer",
+        price: P(45000, 18000, 180000),
+        cls: { ru: "Туристический автобус", kz: "Туристік автобус", en: "Tour coach" },
+        photos: [{ src: higerSalon, alt: sal("Higer") }],
+      },
+    ],
+    more: [{ name: "Yutong", price: P(40000, 16000, 160000) }],
   },
 ];
+
+export const fmtPrice = (n: number) =>
+  `${n.toLocaleString("ru-RU").replace(/\s/g, "\u00a0")}\u00a0₸`;
+
+/** Все модели с фото: id → модель (для страниц моделей). */
+export function fleetModel(id: string): FleetModel | undefined {
+  for (const c of FLEET_CATEGORIES) {
+    const m = c.models.find((x) => x.id === id);
+    if (m) return m;
+  }
+  return undefined;
+}
 
 export const FLEET_UI = {
   ru: {
@@ -219,12 +365,16 @@ export const FLEET_UI = {
     h2: "Автопарк Private Jet KZ: минивэны, седаны, внедорожники и автобусы",
     sub: "Hyundai Staria LUXE — наше основное предложение. Для особых задач подберём VIP-седан, внедорожник, микроавтобус или автобус — все с профессиональным водителем.",
     main: "Основной автомобиль",
-    seats: (n: number) => `до ${n} пассажиров`,
-    price: "Стоимость по запросу",
-    stariaPrice: "от 25 000 ₸ · трансфер",
-    ask: "Уточнить стоимость",
+    transfer: "Трансфер",
+    hour: "1 час",
+    day: "12 часов",
+    from: "от",
+    noPrice: "Стоимость — уточните у менеджера",
+    ask: "Уточнить у менеджера",
     order: "Заказать",
-    more: "Также по запросу:",
+    details: "Подробнее о модели →",
+    more: "Также в автопарке:",
+    note: "Цены за машину с водителем по Астане. Межгород и выезд за город — уточните у менеджера.",
     wa: (m: string) => `Здравствуйте! Хочу заказать ${m}. Дата: , маршрут: `,
   },
   kz: {
@@ -232,12 +382,16 @@ export const FLEET_UI = {
     h2: "Private Jet KZ автопаркі: минивэндер, седандар, жол талғамайтын көліктер және автобустар",
     sub: "Hyundai Staria LUXE — біздің негізгі ұсынысымыз. Ерекше міндеттерге VIP-седан, жол талғамайтын көлік, шағын автобус немесе автобус таңдаймыз — бәрі кәсіби жүргізушімен.",
     main: "Негізгі көлік",
-    seats: (n: number) => `${n} жолаушыға дейін`,
-    price: "Бағасы сұрау бойынша",
-    stariaPrice: "25 000 ₸ бастап · трансфер",
-    ask: "Бағасын білу",
+    transfer: "Трансфер",
+    hour: "1 сағат",
+    day: "12 сағат",
+    from: "бастап",
+    noPrice: "Бағасын менеджерден нақтылаңыз",
+    ask: "Менеджерден нақтылау",
     order: "Тапсырыс беру",
-    more: "Сондай-ақ сұрау бойынша:",
+    details: "Толығырақ →",
+    more: "Автопаркте тағы:",
+    note: "Бағалар Астана бойынша жүргізушісі бар көлік үшін. Қалааралық және қала сыртына сапарды менеджерден нақтылаңыз.",
     wa: (m: string) => `Сәлеметсіз бе! ${m} тапсырыс бергім келеді. Күні: , бағыты: `,
   },
   en: {
@@ -245,35 +399,16 @@ export const FLEET_UI = {
     h2: "Private Jet KZ fleet: minivans, sedans, SUVs and coaches",
     sub: "Hyundai Staria LUXE is our main offer. For special needs we provide a VIP sedan, SUV, minibus or coach — always with a professional driver.",
     main: "Main vehicle",
-    seats: (n: number) => `up to ${n} passengers`,
-    price: "Price on request",
-    stariaPrice: "from 25,000 ₸ · transfer",
-    ask: "Ask for price",
+    transfer: "Transfer",
+    hour: "1 hour",
+    day: "12 hours",
+    from: "from",
+    noPrice: "Price: ask our manager",
+    ask: "Ask our manager",
     order: "Book",
-    more: "Also on request:",
+    details: "More about this car →",
+    more: "Also in the fleet:",
+    note: "Prices per car with driver within Astana. For intercity and out-of-town trips, ask our manager.",
     wa: (m: string) => `Hello! I'd like to book a ${m}. Date: , route: `,
   },
 } as const;
-
-/** Подписи строки «Также по запросу» для автобусов на KZ/EN. */
-export const MORE_I18N: Record<string, { kz: string; en: string }> = {
-  "Туристические автобусы": { kz: "Туристік автобустар", en: "Tour coaches" },
-  "Междугородние автобусы": { kz: "Қалааралық автобустар", en: "Intercity coaches" },
-  "Автобусы до 50 мест": { kz: "50 орынға дейінгі автобустар", en: "Coaches up to 50 seats" },
-};
-
-/** Вместимость моделей из строки «Также по запросу» (подтверждено владельцем 27.12.2026). */
-export const MORE_NOTE: Record<string, { ru: string; kz: string; en: string }> = {
-  "Toyota Hiace": {
-    ru: "до 14 пассажиров",
-    kz: "14 жолаушыға дейін",
-    en: "up to 14 passengers",
-  },
-  "Mercedes-Benz S-Class W222": {
-    ru: "2 пассажира сзади + 1 впереди",
-    kz: "артта 2 жолаушы + алдында 1",
-    en: "2 rear passengers + 1 front",
-  },
-  "Toyota Land Cruiser 200": { ru: "5–7 пассажиров", kz: "5–7 жолаушы", en: "5–7 passengers" },
-  "Lexus LX 600": { ru: "5–7 пассажиров", kz: "5–7 жолаушы", en: "5–7 passengers" },
-};
