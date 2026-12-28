@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { FleetPage } from "@/pages/FleetPage";
 import { fleetData } from "@/lib/route-data";
 import { seo } from "@/lib/site";
-import { fleetProductLd, breadcrumbLd } from "@/lib/schema";
+import { fleetServiceLd, breadcrumbLd } from "@/lib/schema";
 
 export const Route = createFileRoute("/fleet")({
   head: () => {
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/fleet")({
     return {
       ...base,
       scripts: [
-        { type: "application/ld+json", children: fleetProductLd("ru") },
+        { type: "application/ld+json", children: fleetServiceLd("ru") },
         { type: "application/ld+json", children: breadcrumbLd("ru", "fleet") },
       ],
     };

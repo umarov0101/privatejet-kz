@@ -265,52 +265,17 @@ const FLEET = {
     kz: "Топ жинақтағы VIP Hyundai Staria LUXE минивэні: капитан былғары кресілері, панорамалық люк, тонировка. Астана мен Қазақстан бойынша VIP трансфер үшін жүргізушімен жалдау.",
     en: "Top-trim VIP Hyundai Staria LUXE minivan with captain's leather seats, panoramic roof and tint. Chauffeur hire for VIP transfer across Astana and Kazakhstan.",
   },
-  props: {
-    ru: [
-      ["Пассажиры", "до 6"],
-      ["Тип кресел", "Капитанские с оттоманками, кожа, подогрев"],
-      ["Люк", "Панорамный, 2 ряда"],
-      ["Тонировка", "Задние стёкла со шторами"],
-      ["Климат", "Многозонный климат-контроль"],
-    ],
-    kz: [
-      ["Жолаушылар", "6-ға дейін"],
-      ["Кресло түрі", "Оттоманкасы бар капитан, былғары, жылыту"],
-      ["Люк", "Панорамалық, 2 қатар"],
-      ["Тонировка", "Артқы әйнектер перделермен"],
-      ["Климат", "Көп аймақты климат-бақылау"],
-    ],
-    en: [
-      ["Passengers", "up to 6"],
-      ["Seats", "Captain's with ottomans, leather, heated"],
-      ["Roof", "Panoramic, 2 rows"],
-      ["Tint", "Rear windows with curtains"],
-      ["Climate", "Multi-zone climate control"],
-    ],
-  },
 } as const;
 
-export function fleetProductLd(locale: Locale): string {
+/**
+ * Автопарк — это аренда с водителем, то есть услуга, а не продажа машины.
+ * Узел Product с ценой 15 000–150 000 ₸ Google может принять за товар
+ * «Hyundai» по этой цене. Поэтому Service с ценой за час — она видна на странице.
+ */
+export function fleetServiceLd(locale: Locale): string {
   return JSON.stringify({
-    "@context": "https://schema.org",
-    "@type": "Product",
-    name: FLEET.name[locale],
+    ...service(locale, FLEET.name[locale], "city", "15000", T.hourly.unit[locale]),
     description: FLEET.desc[locale],
-    image: OG_IMAGE,
-    brand: { "@type": "Brand", name: "Hyundai" },
-    offers: {
-      "@type": "AggregateOffer",
-      lowPrice: "15000",
-      highPrice: "150000",
-      priceCurrency: "KZT",
-      offerCount: "5",
-      seller: { "@type": "LocalBusiness", "@id": BUSINESS_ID, name: "Private Jet KZ" },
-    },
-    additionalProperty: FLEET.props[locale].map(([name, value]) => ({
-      "@type": "PropertyValue",
-      name,
-      value,
-    })),
   });
 }
 
